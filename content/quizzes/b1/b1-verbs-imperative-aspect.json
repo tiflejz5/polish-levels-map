@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-verbs-imperative-aspect",
+  "topic": "b1-verbs-imperative-aspect",
+  "level": "B1",
+  "title": "Stop: commands and aspect",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-verbs-imperative-aspect-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Proszę pani, niech pani ___. (Do sit down, madam.)",
+      "options": [
+        "usiądź",
+        "usiąść",
+        "usiądzie",
+        "siadaj"
+      ],
+      "correct": 2,
+      "explanation": "After niech comes the 3rd person form: niech pani usiądzie.",
+      "optionNotes": [
+        "Usiądź is the ty command; it does not go with niech pani.",
+        "The infinitive goes with proszę, not niech.",
+        null,
+        "Siadaj is the ty command."
+      ]
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Nie ___ nikomu, to tajemnica! (Don't tell anyone, it's a secret!)",
+      "options": [
+        "powiedz",
+        "mów",
+        "powiedzieć",
+        "mówisz"
+      ],
+      "correct": 1,
+      "explanation": "A ban (\"don't\") takes the imperfective: Nie mów.",
+      "optionNotes": [
+        "Nie + perfective is only a warning against an accident.",
+        null,
+        "The infinitive is not a command to a friend.",
+        "Mówisz is the present, not a command."
+      ]
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Uważaj, nie ___ kluczy! (Careful, don't lose the keys!)",
+      "options": [
+        "zgub",
+        "gubisz",
+        "zgubić",
+        "zgubisz"
+      ],
+      "correct": 0,
+      "explanation": "A warning against an accident takes nie + perfective: Nie zgub!",
+      "optionNotes": [
+        null,
+        "Gubisz is the present: \"you lose\".",
+        "The infinitive is not a command to a friend.",
+        "Zgubisz is the future: \"you will lose\"."
+      ]
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Jesteśmy zmęczeni. ___ przerwę! (Let's take a break!)",
+      "options": [
+        "Zrobimy",
+        "Zrób",
+        "Zróbmy",
+        "Pozwól nam zrobić"
+      ],
+      "correct": 2,
+      "explanation": "\"Let's\" is the -my form: zróbmy.",
+      "optionNotes": [
+        "Zrobimy is the future (\"we will do\"); for \"let's\" use the -my imperative.",
+        "Zrób is a command to one person.",
+        null,
+        "Pozwól means \"allow\": a word-for-word copy of English."
+      ]
+    }
+  ]
+}

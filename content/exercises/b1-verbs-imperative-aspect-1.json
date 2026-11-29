@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "id": "b1-verbs-imperative-aspect-1",
+  "topic": "b1-verbs-imperative-aspect",
+  "level": "B1",
+  "title": "Commands and aspect: check yourself",
+  "intro": "10 tasks: niech pan / pani, bans and warnings, let's, and the perfective commands.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b1-verbs-imperative-aspect-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "imperative",
+        "niech",
+        "formal"
+      ],
+      "prompt": "Niech pan ___ chwilę. (Please wait a moment, sir.)",
+      "options": [
+        "poczekaj",
+        "poczeka",
+        "poczekać",
+        "czekasz"
+      ],
+      "correct": 1,
+      "explanation": "After niech comes the 3rd person form: niech pan poczeka.",
+      "optionNotes": [
+        "Poczekaj is the ty command; it does not go with pan.",
+        null,
+        "The infinitive goes with proszę, not niech.",
+        "Czekasz is the ty present."
+      ]
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "imperative",
+        "aspect",
+        "ban"
+      ],
+      "prompt": "Nie ___ tego listu! To nie do ciebie.",
+      "options": [
+        "otwórz",
+        "otwieraj",
+        "otwierasz",
+        "otworzyć"
+      ],
+      "correct": 1,
+      "explanation": "A ban (\"don't\") takes the imperfective: nie otwieraj.",
+      "optionNotes": [
+        "Nie + perfective is a warning against an accident, not a ban.",
+        null,
+        "Otwierasz is the present, not a command.",
+        "The infinitive is not a command to a friend."
+      ]
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-03",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "imperative",
+        "aspect",
+        "warning"
+      ],
+      "prompt": "Uważaj, nie ___ się! Jest bardzo ślisko. (Careful, don't fall over! It's very slippery.)",
+      "options": [
+        "przewracaj",
+        "przewróć",
+        "przewrócisz",
+        "przewrócić"
+      ],
+      "correct": 1,
+      "explanation": "A warning against an accident takes nie + perfective: nie przewróć się.",
+      "optionNotes": [
+        "Nie przewracaj się sounds like \"stop falling over\", a ban on something done on purpose.",
+        null,
+        "Przewrócisz się is the future: \"you'll fall over\".",
+        "The infinitive is not a command to a friend."
+      ]
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-04",
+      "type": "paradigm",
+      "tags": [
+        "imperative",
+        "niech",
+        "powiedziec"
+      ],
+      "prompt": "Write the commands of powiedzieć (say, tell).",
+      "lemma": "powiedzieć",
+      "gloss": "to say, to tell (perfective, commands)",
+      "cells": [
+        {
+          "label": "ty",
+          "accepted": [
+            "powiedz"
+          ]
+        },
+        {
+          "label": "wy",
+          "accepted": [
+            "powiedzcie"
+          ]
+        },
+        {
+          "label": "my (let's)",
+          "accepted": [
+            "powiedzmy"
+          ]
+        },
+        {
+          "label": "niech pan…",
+          "accepted": [
+            "powie",
+            "niech pan powie"
+          ]
+        },
+        {
+          "label": "niech państwo…",
+          "accepted": [
+            "powiedzą",
+            "niech państwo powiedzą"
+          ]
+        }
+      ],
+      "explanation": "Powiedz, powiedzcie, powiedzmy come from the stem powiedz-. After niech comes the 3rd person future: powie, powiedzą."
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-05",
+      "type": "gap-fill",
+      "tags": [
+        "imperative",
+        "aspect"
+      ],
+      "context": "Darling, show me what you bought! — No, don't look! It's a present for you.",
+      "text": "Kochanie, {{1}} mi, co kupiłaś! — Nie, nie {{2}}! To prezent dla ciebie.",
+      "gaps": [
+        {
+          "accepted": [
+            "pokaż"
+          ],
+          "hint": "(pokazać)"
+        },
+        {
+          "accepted": [
+            "patrz"
+          ],
+          "hint": "(patrzeć)"
+        }
+      ],
+      "explanation": "One request with a result: the perfective pokaż (pokażą → pokaż). A ban: nie + imperfective, nie patrz."
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-06",
+      "type": "find-error",
+      "tags": [
+        "imperative",
+        "niech"
+      ],
+      "tokens": [
+        "Niech",
+        "pani",
+        "usiądź",
+        "tutaj."
+      ],
+      "errorRange": [
+        2,
+        2
+      ],
+      "fixes": [
+        "usiądzie"
+      ],
+      "explanation": "After niech comes the 3rd person form, not the ty command: niech pani usiądzie."
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-07",
+      "type": "reorder",
+      "tags": [
+        "imperative",
+        "lets",
+        "sie"
+      ],
+      "context": "Let's not argue.",
+      "answers": [
+        "Nie kłóćmy się."
+      ],
+      "explanation": "\"Let's\" is the -my form: kłóćmy. A ban takes the imperfective, and się follows the verb."
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-08",
+      "type": "translate",
+      "tags": [
+        "imperative",
+        "aspect",
+        "ban",
+        "double-negation"
+      ],
+      "source": "Don't tell anyone! (to a friend)",
+      "accepted": [
+        "Nie mów nikomu!",
+        "Nikomu nie mów!",
+        "Nie mów o tym nikomu!",
+        "Nikomu o tym nie mów!",
+        "Nie mów nikomu o tym!"
+      ],
+      "hint": "anyone = nikomu",
+      "explanation": "A ban takes the imperfective: nie mów. Polish needs a double negative: nikomu nie mów."
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-09",
+      "type": "translate",
+      "tags": [
+        "imperative",
+        "formal",
+        "niech"
+      ],
+      "source": "Please take a seat. (to a man you don't know)",
+      "accepted": [
+        "Niech pan usiądzie.",
+        "Proszę usiąść.",
+        "Proszę, niech pan usiądzie.",
+        "Proszę pana, niech pan usiądzie.",
+        "Niech pan siada.",
+        "Proszę, niech pan siada.",
+        "Proszę siadać.",
+        "Proszę zająć miejsce."
+      ],
+      "hint": "sit down = usiąść",
+      "explanation": "To a stranger: niech pan + 3rd person (usiądzie) or proszę + infinitive (usiąść)."
+    },
+    {
+      "id": "b1-verbs-imperative-aspect-1-10",
+      "type": "multiple-choice",
+      "kind": "function",
+      "tags": [
+        "imperative",
+        "aspect",
+        "encourage"
+      ],
+      "prompt": "Your friend stops talking in the middle of a story. Encourage her to go on.",
+      "options": [
+        "Mów dalej!",
+        "Powiedz dalej!",
+        "Nie mów!",
+        "Pozwól ci mówić!"
+      ],
+      "correct": 0,
+      "explanation": "\"Go on, keep doing it\" takes the imperfective: Mów dalej!",
+      "optionNotes": [
+        null,
+        "Dalej (go on) goes with the imperfective: a process, not one result.",
+        "This means \"Don't talk!\"",
+        "A word-for-word copy of English; pozwolić means \"allow\"."
+      ]
+    }
+  ]
+}

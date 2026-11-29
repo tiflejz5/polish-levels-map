@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-functions-storytelling",
+  "topic": "b1-functions-storytelling",
+  "level": "B1",
+  "title": "Stop: telling a story",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-functions-storytelling-q1",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "Your friend says: \"Zgubiłam telefon w pociągu.\" What do you say?",
+      "options": [
+        "Ale pech!",
+        "Ale się uśmiałem!",
+        "Krótko mówiąc…",
+        "Nie uwierzysz, co się stało!"
+      ],
+      "correct": 0,
+      "explanation": "Ale pech! (What bad luck!) reacts with sympathy to a small disaster.",
+      "optionNotes": [
+        null,
+        "This says the story made you laugh.",
+        "This shortens your own story.",
+        "This starts your own story."
+      ]
+    },
+    {
+      "id": "b1-functions-storytelling-q2",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "Your friend stops in the middle of a story. How do you ask her to go on?",
+      "options": [
+        "Co stało?",
+        "I co dalej?",
+        "Na końcu?",
+        "Współczuję."
+      ],
+      "correct": 1,
+      "explanation": "I co dalej? (And then what?) asks the speaker to go on.",
+      "optionNotes": [
+        "Not correct Polish: stać się needs się (Co się stało?).",
+        null,
+        "Na końcu means \"at the end (of a street, a list, a film)\".",
+        "This expresses sympathy, not interest."
+      ]
+    },
+    {
+      "id": "b1-functions-storytelling-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Siedziałam w domu i czytałam. Nagle ktoś ___ do drzwi.",
+      "options": [
+        "pukał",
+        "zapukał",
+        "puka",
+        "zapuka"
+      ],
+      "correct": 1,
+      "explanation": "Nagle brings in one event that breaks into the background: perfective, zapukał.",
+      "optionNotes": [
+        "The imperfective is for the background, not a sudden event.",
+        null,
+        "The story is in the past.",
+        "Zapuka is the future."
+      ]
+    },
+    {
+      "id": "b1-functions-storytelling-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Szukaliśmy hotelu godzinę. ___ się, że był tuż obok dworca. (It turned out that…)",
+      "options": [
+        "Okazało",
+        "Okazał",
+        "Okazuje",
+        "Wydawało"
+      ],
+      "correct": 0,
+      "explanation": "Okazało się, że… (it turned out that…) uses the neuter past form.",
+      "optionNotes": [
+        null,
+        "The neuter form is needed: \"it\" turned out.",
+        "The story is in the past.",
+        "Wydawało się means \"it seemed\", not \"it turned out\"."
+      ]
+    }
+  ]
+}

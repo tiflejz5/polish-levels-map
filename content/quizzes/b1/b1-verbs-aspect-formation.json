@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-verbs-aspect-formation",
+  "topic": "b1-verbs-aspect-formation",
+  "level": "B1",
+  "title": "Stop: forming aspect pairs",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-verbs-aspect-formation-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "What is the imperfective partner of zamówić (order)?",
+      "options": [
+        "zamówiać",
+        "zamawiać",
+        "mówić",
+        "zamówywać"
+      ],
+      "correct": 1,
+      "explanation": "Zamawiać / zamówić: the imperfective is longer and ó changes to a.",
+      "optionNotes": [
+        "Not a word: the stem vowel changes to a.",
+        null,
+        "Mówić is a different verb: \"speak\".",
+        "Not a word: this pair uses -awiać, not -ywać."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-formation-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Zawsze ___ nowe słowa w zeszycie. (I always write new words down.)",
+      "options": [
+        "zapiszę",
+        "zapisałem",
+        "zapisuję",
+        "napiszę"
+      ],
+      "correct": 2,
+      "explanation": "A habit needs the imperfective. Zapisać is perfective, so the habit takes zapisywać: zapisuję.",
+      "optionNotes": [
+        "Zapiszę is the future of the perfective zapisać.",
+        "Zapisałem is one finished act in the past.",
+        null,
+        "Napiszę is the future of napisać: \"I'll write\"."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-formation-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "W weekend ___ całą książkę. (I read the whole book.)",
+      "options": [
+        "poczytałem",
+        "czytam",
+        "przeczytałem",
+        "przeczytam"
+      ],
+      "correct": 2,
+      "explanation": "The whole book, finished: przeczytać. Prze- is the prefix of the pair czytać / przeczytać.",
+      "optionNotes": [
+        "Po- means \"for a while\", not \"to the end\".",
+        "Czytam is the present.",
+        null,
+        "Przeczytam is the future."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-formation-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Which verb is perfective?",
+      "options": [
+        "dawać",
+        "sprzedawać",
+        "otwierać",
+        "pokazać"
+      ],
+      "correct": 3,
+      "explanation": "Pokazać is perfective; its imperfective is the longer pokazywać.",
+      "optionNotes": [
+        "Dawać is the longer, imperfective partner of dać.",
+        "Sprzedawać is the longer, imperfective partner of sprzedać.",
+        "Otwierać is the longer, imperfective partner of otworzyć.",
+        null
+      ]
+    }
+  ]
+}
