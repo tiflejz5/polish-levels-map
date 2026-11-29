@@ -137,6 +137,32 @@
       ]
     },
     {
+      "id": "mix-b1-u1",
+      "title": "Unit review: Aspect in action",
+      "description": "Choosing the aspect, how the pairs are formed, and aspect in commands, mixed.",
+      "level": "B1",
+      "count": 15,
+      "mode": "learn",
+      "topics": [
+        "b1-verbs-aspect-choice",
+        "b1-verbs-aspect-formation",
+        "b1-verbs-imperative-aspect"
+      ]
+    },
+    {
+      "id": "mix-b1-u2",
+      "title": "Unit review: Hypotheticals and wishes",
+      "description": "The conditional, jeśli and gdyby, and żeby clauses, mixed.",
+      "level": "B1",
+      "count": 15,
+      "mode": "learn",
+      "topics": [
+        "b1-verbs-conditional-mood",
+        "b1-grammar-conditionals-jesli-gdyby",
+        "b1-grammar-zeby-clauses"
+      ]
+    },
+    {
       "id": "mix-a1-cases",
       "title": "All five A1 cases",
       "description": "Nominative, instrumental, accusative, genitive and locative side by side: choose the ending each little word or verb asks for.",

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-functions-plans-hopes",
+  "topic": "b1-functions-plans-hopes",
+  "level": "B1",
+  "title": "Stop: plans and hopes",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-functions-plans-hopes-q1",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "You hope you'll pass the exam. What do you say?",
+      "options": [
+        "Spodziewam się zdać egzamin.",
+        "Mam nadzieję, że zdam egzamin.",
+        "Mam nadzieja, że zdam egzamin.",
+        "Nadzieję mam zdać."
+      ],
+      "correct": 1,
+      "explanation": "Mam nadzieję, że… + future: Mam nadzieję, że zdam.",
+      "optionNotes": [
+        "Spodziewać się means \"expect\", not \"hope\".",
+        null,
+        "After mam the noun takes the accusative: nadzieję.",
+        "Not natural Polish."
+      ]
+    },
+    {
+      "id": "b1-functions-plans-hopes-q2",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "Your friend has a job interview tomorrow. What do you say?",
+      "options": [
+        "Trzymam palce!",
+        "Trzymam kciuki!",
+        "Mam nadzieję!",
+        "Zamierzam!"
+      ],
+      "correct": 1,
+      "explanation": "Trzymam kciuki! (literally \"I'm holding my thumbs\") wishes good luck.",
+      "optionNotes": [
+        "A word-for-word copy of \"fingers crossed\".",
+        null,
+        "Mam nadzieję needs more: Mam nadzieję, że ci się uda.",
+        "Zamierzam means \"I intend\"."
+      ]
+    },
+    {
+      "id": "b1-functions-plans-hopes-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Chcę zostać ___. (I want to become a doctor.)",
+      "options": [
+        "lekarz",
+        "lekarza",
+        "lekarzem",
+        "lekarzu"
+      ],
+      "correct": 2,
+      "explanation": "Zostać (become) takes the instrumental: lekarzem.",
+      "optionNotes": [
+        "Zostać needs the instrumental, not the nominative.",
+        "Lekarza is the genitive / accusative.",
+        null,
+        "Lekarzu is the locative / vocative."
+      ]
+    },
+    {
+      "id": "b1-functions-plans-hopes-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Marzę ___ własnym domu.",
+      "options": [
+        "o",
+        "na",
+        "za",
+        "w"
+      ],
+      "correct": 0,
+      "explanation": "Marzyć o + locative: marzę o własnym domu.",
+      "optionNotes": [
+        null,
+        "Na does not go with marzyć.",
+        "Za does not go with marzyć.",
+        "W does not go with marzyć."
+      ]
+    }
+  ]
+}

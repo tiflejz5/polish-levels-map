@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-verbs-conditional-mood",
+  "topic": "b1-verbs-conditional-mood",
+  "level": "B1",
+  "title": "Stop: the conditional",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-verbs-conditional-mood-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ kawę z mlekiem. (I'd like a white coffee, a woman speaking)",
+      "options": [
+        "Chciałbym",
+        "Będę chciała",
+        "Chciałabym",
+        "Chcę by"
+      ],
+      "correct": 2,
+      "explanation": "A woman's conditional: past form chciała + by + m = chciałabym.",
+      "optionNotes": [
+        "Chciałbym is a man's form.",
+        "\"I'd like\" is the conditional, not the future.",
+        null,
+        "Not Polish: by takes a person ending and follows the past form."
+      ]
+    },
+    {
+      "id": "b1-verbs-conditional-mood-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Czy ___ pan otworzyć okno? (Could you open the window?)",
+      "options": [
+        "mógłbyś",
+        "mógłby",
+        "możesz",
+        "mogłaby"
+      ],
+      "correct": 1,
+      "explanation": "With pan the verb is in the 3rd person: Czy mógłby pan…?",
+      "optionNotes": [
+        "Mógłbyś is the ty form; it does not go with pan.",
+        null,
+        "Możesz is the ty form; it does not go with pan.",
+        "Mogłaby goes with pani."
+      ]
+    },
+    {
+      "id": "b1-verbs-conditional-mood-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Ja bym chciał herbatę.",
+        "Ja bym chciałbym herbatę.",
+        "Ja chciałbym bym herbatę.",
+        "Ja bym chcę herbatę."
+      ],
+      "correct": 0,
+      "explanation": "By goes in only once: Ja bym chciał or Chciałbym.",
+      "optionNotes": [
+        null,
+        "By appears twice.",
+        "By appears twice.",
+        "After by comes the past form, not the present."
+      ]
+    },
+    {
+      "id": "b1-verbs-conditional-mood-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ ci pomóc, ale jestem chory. (I could help you, a man speaking)",
+      "options": [
+        "Mogłbym",
+        "Mogę",
+        "Mógłbyś",
+        "Mógłbym"
+      ],
+      "correct": 3,
+      "explanation": "A man's forms of móc have ó: mógł → mógłbym.",
+      "optionNotes": [
+        "Spelling: a man's forms are written with ó.",
+        "Mogę means \"I can\"; \"I could\" is the conditional.",
+        "Mógłbyś means \"you could\".",
+        null
+      ]
+    }
+  ]
+}

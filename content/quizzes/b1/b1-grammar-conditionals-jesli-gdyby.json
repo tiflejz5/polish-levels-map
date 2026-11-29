@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-grammar-conditionals-jesli-gdyby",
+  "topic": "b1-grammar-conditionals-jesli-gdyby",
+  "level": "B1",
+  "title": "Stop: jeśli or gdyby",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-grammar-conditionals-jesli-gdyby-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ jutro będzie ładnie, pojedziemy nad jezioro.",
+      "options": [
+        "Gdyby",
+        "Jeśli",
+        "Gdybym",
+        "Żeby"
+      ],
+      "correct": 1,
+      "explanation": "A real, possible condition: jeśli + future.",
+      "optionNotes": [
+        "Gdyby is for unreal conditions and takes a past form.",
+        null,
+        "Gdybym is unreal and means \"if I\".",
+        "Żeby means \"so that\", not \"if\"."
+      ]
+    },
+    {
+      "id": "b1-grammar-conditionals-jesli-gdyby-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Gdybym ___ więcej czasu, częściej bym czytał książki.",
+      "options": [
+        "mam",
+        "miałbym",
+        "miał",
+        "będę miał"
+      ],
+      "correct": 2,
+      "explanation": "After gdyby comes a plain past form: gdybym miał.",
+      "optionNotes": [
+        "After gdyby the present is wrong.",
+        "Gdyby already contains by: miałbym would repeat it.",
+        null,
+        "After gdyby the future is wrong."
+      ]
+    },
+    {
+      "id": "b1-grammar-conditionals-jesli-gdyby-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Jeśli ___ pracę wcześniej, zadzwonię do ciebie. (If I finish work early…)",
+      "options": [
+        "kończę",
+        "skończę",
+        "skończyłbym",
+        "skończyć"
+      ],
+      "correct": 1,
+      "explanation": "A future condition takes the future in Polish: jeśli skończę (English uses the present).",
+      "optionNotes": [
+        "The present is a word-for-word copy of English \"if I finish\".",
+        null,
+        "Jeśli does not take the conditional.",
+        "The infinitive cannot follow jeśli here."
+      ]
+    },
+    {
+      "id": "b1-grammar-conditionals-jesli-gdyby-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Gdybym miała czas, ___ z tobą do kina.",
+      "options": [
+        "pójdę",
+        "poszłabym",
+        "poszłam",
+        "pójdę by"
+      ],
+      "correct": 1,
+      "explanation": "An unreal condition takes the conditional in the result: poszłabym.",
+      "optionNotes": [
+        "The future does not fit an unreal condition.",
+        null,
+        "The past does not fit: it is not about what happened.",
+        "Not Polish: by does not go with the future."
+      ]
+    }
+  ]
+}

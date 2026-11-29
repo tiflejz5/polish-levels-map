@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-vocabulary-life-events-relationships",
+  "topic": "b1-vocabulary-life-events-relationships",
+  "level": "B1",
+  "title": "Stop: life and feelings",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-vocabulary-life-events-relationships-q1",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Kasia ___ za mąż za Michała. (Kasia married Michał.)",
+      "options": [
+        "ożeniła się",
+        "wyszła",
+        "wzięła",
+        "została"
+      ],
+      "correct": 1,
+      "explanation": "A woman wychodzi / wyszła za mąż za kogoś.",
+      "optionNotes": [
+        "Ożenić się is said of a man.",
+        null,
+        "Wziąć goes with ślub: wzięli ślub.",
+        "Zostać means \"become\"; it is not used in this phrase."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-life-events-relationships-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Bardzo tęsknię za ___. (I miss you very much.)",
+      "options": [
+        "ciebie",
+        "ty",
+        "tobą",
+        "tobie"
+      ],
+      "correct": 2,
+      "explanation": "Tęsknić za + instrumental: za tobą.",
+      "optionNotes": [
+        "Ciebie is the genitive / accusative.",
+        "Ty is the nominative.",
+        null,
+        "Tobie is the dative / locative."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-life-events-relationships-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Mama jest dumna ___ syna.",
+      "options": [
+        "o",
+        "na",
+        "z",
+        "za"
+      ],
+      "correct": 2,
+      "explanation": "Dumny z + genitive: dumna z syna.",
+      "optionNotes": [
+        "O is a calque of English \"of\" / \"about\".",
+        "Zły na is \"angry with\", not \"proud of\".",
+        null,
+        "Za is not used with dumny."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-life-events-relationships-q4",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Dobrze ___ się z teściową. (I get on well with my mother-in-law.)",
+      "options": [
+        "dogaduję",
+        "kłócę",
+        "rozstaję",
+        "zakochuję"
+      ],
+      "correct": 0,
+      "explanation": "Dogadywać się z kimś means \"get on with someone\".",
+      "optionNotes": [
+        null,
+        "Kłócić się means \"argue\".",
+        "Rozstawać się means \"break up\".",
+        "Zakochiwać się means \"fall in love\"."
+      ]
+    }
+  ]
+}

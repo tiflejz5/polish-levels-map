@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-verbs-aspect-choice",
+  "topic": "b1-verbs-aspect-choice",
+  "level": "B1",
+  "title": "Stop: choosing the aspect",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-verbs-aspect-choice-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Przez godzinę ___ ten e-mail. (I spent an hour writing this email.)",
+      "options": [
+        "pisałam",
+        "napisałam",
+        "napiszę",
+        "piszę"
+      ],
+      "correct": 0,
+      "explanation": "Przez + time is about how long: imperfective, pisałam.",
+      "optionNotes": [
+        null,
+        "The perfective shows the finished email, not how long it took.",
+        "Napiszę is the future.",
+        "Piszę is the present."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-choice-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Skończyłem ___ raport i poszedłem do domu.",
+      "options": [
+        "napisać",
+        "napisałem",
+        "pisać",
+        "piszę"
+      ],
+      "correct": 2,
+      "explanation": "After zacząć, skończyć, przestać the infinitive is always imperfective: pisać.",
+      "optionNotes": [
+        "Skończyć never takes a perfective infinitive.",
+        "Two finite verbs side by side: skończyć needs an infinitive.",
+        null,
+        "Skończyć needs an infinitive, not the present."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-choice-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Wczoraj ___ egzamin, ale niestety nie zdałam. (I took the exam yesterday.)",
+      "options": [
+        "zdałam",
+        "zdawałam",
+        "zdam",
+        "zdaję"
+      ],
+      "correct": 1,
+      "explanation": "Zdawać is taking the exam (the attempt); zdać is passing it (the success).",
+      "optionNotes": [
+        "Zdałam means \"I passed\", which contradicts \"nie zdałam\".",
+        null,
+        "Zdam is the future.",
+        "Wczoraj needs the past."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-choice-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ kiedyś pierogi z jagodami? (Have you ever eaten blueberry pierogi? to a man)",
+      "options": [
+        "Zjadłeś",
+        "Zjesz",
+        "Jadłeś",
+        "Jesz"
+      ],
+      "correct": 2,
+      "explanation": "Experience (\"have you ever…?\") takes the imperfective: Jadłeś kiedyś…?",
+      "optionNotes": [
+        "The perfective asks about one specific, finished portion, not about experience.",
+        "Zjesz is the future: \"will you eat it up?\"",
+        null,
+        "Jesz is the present: \"do you eat?\""
+      ]
+    }
+  ]
+}

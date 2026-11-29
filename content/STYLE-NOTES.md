@@ -21,3 +21,12 @@ The owner reviewed A2 unit 1 (Past and future) and had **no corrections**. The u
 8. **Closed practice items need context.** If a second option is also correct Polish in some situation, add an English gloss that fixes the meaning (*Kiedy (jadłem / zjadłem) obiad… (While I was eating…)*).
 9. **find-error** items have exactly one fix range; if a mistake can be fixed in two places, use another task type.
 10. **Colloquial is not wrong.** A mistakes line shows a real learner error, not a colloquial native form (*wychodzę z autobusu* is not listed as a mistake).
+
+## B1 calibration (unit 1, 29 Nov 2026)
+
+The owner reviewed B1 unit 1 (Aspect in action) and had **no corrections**. The unit 1 choices stand, in addition to the A1 and A2 rules:
+
+11. **Strangers in typed answers.** For a request to a stranger accept both *niech pan / pani* + 3rd person and *proszę* + infinitive, plus the inviting imperfective (*Niech pan siada.*).
+12. **Government in speech.** Where natives commonly use another case in speech (*zapomniałem parasol* for *parasola*), accept it in typed answers and say in the explanation which form is the norm. Never put it in a mistakes line.
+13. **Topic links** stand at the end of a clause (*…infinitive: [[topic-id]].*), never inside parentheses: the app renders them as pills.
+14. **Pronoun and *się* before the verb** in model sentences when that is the natural order (*Bardzo za tobą tęsknię.*, *Dobrze się dogaduję…*); typed answers accept both orders.

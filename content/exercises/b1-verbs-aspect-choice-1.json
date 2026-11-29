@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "id": "b1-verbs-aspect-choice-1",
+  "topic": "b1-verbs-aspect-choice",
+  "level": "B1",
+  "title": "Choosing the aspect: check yourself",
+  "intro": "10 tasks: activity or result, try or succeed, how long or how fast, and the verbs that always take the imperfective.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b1-verbs-aspect-choice-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "aspect",
+        "attempt-success"
+      ],
+      "prompt": "Przez dwie godziny ___ to zadanie, ale go nie rozwiązałem.",
+      "options": [
+        "rozwiązałem",
+        "rozwiązywałem",
+        "rozwiążę",
+        "rozwiązuję"
+      ],
+      "correct": 1,
+      "explanation": "The attempt, for two hours and without success: imperfective, rozwiązywałem.",
+      "optionNotes": [
+        "Rozwiązałem means \"I solved it\", which contradicts the end of the sentence.",
+        null,
+        "Rozwiążę is the future.",
+        "Przez dwie godziny… nie rozwiązałem is in the past."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "aspect",
+        "result"
+      ],
+      "prompt": "Właśnie ___ obiad. Chodźcie jeść! (I've just made lunch.)",
+      "options": [
+        "robiłam",
+        "zrobiłam",
+        "zrobię",
+        "robię"
+      ],
+      "correct": 1,
+      "explanation": "Właśnie (just) with a finished result: perfective, zrobiłam.",
+      "optionNotes": [
+        "Robiłam is the activity; lunch would not be ready.",
+        null,
+        "Zrobię is the future.",
+        "Robię means \"I'm making\": lunch is not ready yet."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-03",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "aspect",
+        "negation",
+        "experience"
+      ],
+      "prompt": "Nigdy nie ___ tego filmu. O czym jest? (I've never seen this film.)",
+      "options": [
+        "obejrzałem",
+        "oglądałem",
+        "obejrzę",
+        "oglądam"
+      ],
+      "correct": 1,
+      "explanation": "\"Not at all\" takes the imperfective: Nie oglądałem tego filmu.",
+      "optionNotes": [
+        "Nie obejrzałem means you didn't finish it or didn't get round to it; with nigdy (never) only the imperfective works.",
+        null,
+        "Obejrzę is the future.",
+        "Oglądam is the present."
+      ]
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "aspect",
+        "duration",
+        "result"
+      ],
+      "context": "(a woman speaking) Yesterday I spent an hour cleaning the kitchen, and today I cleaned the whole flat in twenty minutes!",
+      "text": "Wczoraj przez godzinę {{1}} kuchnię, a dzisiaj {{2}} całe mieszkanie w dwadzieścia minut!",
+      "gaps": [
+        {
+          "accepted": [
+            "sprzątałam"
+          ],
+          "hint": "(sprzątać)"
+        },
+        {
+          "accepted": [
+            "posprzątałam"
+          ],
+          "hint": "(posprzątać)"
+        }
+      ],
+      "explanation": "Przez + time is how long: imperfective, sprzątałam. W + time is how fast, with a result: perfective, posprzątałam."
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-05",
+      "type": "gap-fill",
+      "tags": [
+        "aspect",
+        "zaczac-skonczyc"
+      ],
+      "context": "Kasia finished eating and started washing up.",
+      "text": "Kasia skończyła {{1}} i zaczęła {{2}}.",
+      "gaps": [
+        {
+          "accepted": [
+            "jeść"
+          ],
+          "hint": "(jeść / zjeść)"
+        },
+        {
+          "accepted": [
+            "zmywać"
+          ],
+          "hint": "(zmywać / pozmywać)"
+        }
+      ],
+      "explanation": "After skończyć and zacząć the infinitive is always imperfective: jeść, zmywać."
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-06",
+      "type": "find-error",
+      "tags": [
+        "aspect",
+        "duration"
+      ],
+      "tokens": [
+        "Przez",
+        "godzinę",
+        "napisałem",
+        "ten",
+        "e-mail."
+      ],
+      "errorRange": [
+        2,
+        2
+      ],
+      "fixes": [
+        "pisałem",
+        "pisałam"
+      ],
+      "explanation": "Przez godzinę is about how long: imperfective, pisałem."
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-07",
+      "type": "match",
+      "tags": [
+        "aspect",
+        "attempt-success",
+        "negation"
+      ],
+      "mode": "translation",
+      "prompt": "Match the English with the Polish.",
+      "pairs": [
+        [
+          "I took the exam.",
+          "Zdawałem egzamin."
+        ],
+        [
+          "I passed the exam.",
+          "Zdałem egzamin."
+        ],
+        [
+          "I've never read this book.",
+          "Nie czytałem tej książki."
+        ],
+        [
+          "I didn't finish this book.",
+          "Nie przeczytałem tej książki."
+        ],
+        [
+          "I was working on the problem.",
+          "Rozwiązywałem zadanie."
+        ],
+        [
+          "I solved the problem.",
+          "Rozwiązałem zadanie."
+        ]
+      ],
+      "explanation": "The imperfective is the activity or the attempt; the perfective is the result or the success. In the negative, the imperfective means \"not at all\"."
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-08",
+      "type": "translate",
+      "tags": [
+        "aspect",
+        "zaczac-skonczyc",
+        "result"
+      ],
+      "source": "I've just finished cooking. (a woman speaking)",
+      "accepted": [
+        "Właśnie skończyłam gotować.",
+        "Skończyłam właśnie gotować.",
+        "Właśnie skończyłam gotowanie.",
+        "Właśnie ugotowałam obiad."
+      ],
+      "hint": "just = właśnie",
+      "explanation": "Skończyć takes the imperfective infinitive: gotować. Właśnie goes with the perfective skończyłam."
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-09",
+      "type": "translate",
+      "tags": [
+        "aspect",
+        "future",
+        "habit"
+      ],
+      "source": "From tomorrow I'm going to get up at six.",
+      "accepted": [
+        "Od jutra będę wstawać o szóstej.",
+        "Od jutra będę wstawał o szóstej.",
+        "Od jutra będę wstawała o szóstej.",
+        "Od jutra wstaję o szóstej.",
+        "Od jutra będę wstawać o szóstej rano.",
+        "Od jutra będę wstawać o 6.",
+        "Od jutra zamierzam wstawać o szóstej.",
+        "Od jutra mam zamiar wstawać o szóstej."
+      ],
+      "hint": "get up = wstawać / wstać",
+      "explanation": "A new habit in the future: the imperfective future, będę wstawać (or the present wstaję for a fixed plan)."
+    },
+    {
+      "id": "b1-verbs-aspect-choice-1-10",
+      "type": "short-answer",
+      "tags": [
+        "aspect",
+        "attempt-success"
+      ],
+      "prompt": "Michał cztery razy ___ egzamin na prawo jazdy i w końcu zdał. (zdawać / zdać)",
+      "accepted": [
+        "zdawał"
+      ],
+      "explanation": "Four attempts: the imperfective zdawał. The success at the end: the perfective zdał."
+    }
+  ]
+}
