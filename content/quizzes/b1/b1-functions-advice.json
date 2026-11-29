@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-functions-advice",
+  "topic": "b1-functions-advice",
+  "level": "B1",
+  "title": "Stop: giving advice",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-functions-advice-q1",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "How do you say \"If I were you, I'd go to the doctor.\" (a man speaking)?",
+      "options": [
+        "Gdybym był tobą, pójdę do lekarza.",
+        "Jestem tobą, idę do lekarza.",
+        "Na twoim miejscu pójdę do lekarza.",
+        "Na twoim miejscu poszedłbym do lekarza."
+      ],
+      "correct": 3,
+      "explanation": "\"If I were you\" is Na twoim miejscu + conditional.",
+      "optionNotes": [
+        "A word-for-word copy of English, and pójdę is the future.",
+        "Not Polish: this means \"I am you, I'm going…\".",
+        "Advice in your place takes the conditional, not the future.",
+        null
+      ]
+    },
+    {
+      "id": "b1-functions-advice-q2",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "You need advice from a friend. What do you say?",
+      "options": [
+        "Daj mi radę.",
+        "Co mi radzisz?",
+        "Dam radę.",
+        "Radzisz mnie?"
+      ],
+      "correct": 1,
+      "explanation": "Co mi radzisz? (What do you advise me?) asks for advice.",
+      "optionNotes": [
+        "Dać radę means \"manage, cope\", not \"give advice\".",
+        null,
+        "Dam radę means \"I'll manage\".",
+        "Radzić takes the dative: mi, not mnie."
+      ]
+    },
+    {
+      "id": "b1-functions-advice-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Radzę ___, żebyś więcej spał.",
+      "options": [
+        "ci",
+        "cię",
+        "ciebie",
+        "ty"
+      ],
+      "correct": 0,
+      "explanation": "Radzić takes the dative: radzę ci.",
+      "optionNotes": [
+        null,
+        "Cię is the accusative.",
+        "Ciebie is the stressed accusative / genitive.",
+        "Ty is the nominative."
+      ]
+    },
+    {
+      "id": "b1-functions-advice-q4",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "Your doctor gives you advice. What does the doctor say to you (an adult patient, formal)?",
+      "options": [
+        "Powinieneś więcej spać.",
+        "Powinniście więcej spać.",
+        "Powinien pan więcej spać.",
+        "Powinno pan więcej spać."
+      ],
+      "correct": 2,
+      "explanation": "With a stranger: Powinien pan + infinitive.",
+      "optionNotes": [
+        "Powinieneś is the ty form, too familiar for a doctor.",
+        "Powinniście is for a group.",
+        null,
+        "Not Polish: the form for pan is powinien."
+      ]
+    }
+  ]
+}

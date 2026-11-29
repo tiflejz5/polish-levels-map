@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-grammar-zeby-clauses",
+  "topic": "b1-grammar-zeby-clauses",
+  "level": "B1",
+  "title": "Stop: żeby",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-grammar-zeby-clauses-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Chcę, ___ przyszedł na moje urodziny. (I want you to come to my birthday.)",
+      "options": [
+        "że",
+        "żebyś",
+        "żebym",
+        "żeby"
+      ],
+      "correct": 1,
+      "explanation": "Wanting someone else to act: żeby + ending (here ty: żebyś) + past form.",
+      "optionNotes": [
+        "Że reports a fact; a wish takes żeby.",
+        null,
+        "Żebym means \"that I\", but przyszedł here is about you.",
+        "Without the ending this would be \"that he\"; the sentence is about you."
+      ]
+    },
+    {
+      "id": "b1-grammar-zeby-clauses-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Uczę się polskiego, ___ rozmawiać z teściową.",
+      "options": [
+        "dla",
+        "że",
+        "żeby",
+        "bo"
+      ],
+      "correct": 2,
+      "explanation": "Purpose with the same person: żeby + infinitive.",
+      "optionNotes": [
+        "Dla is a preposition (for someone), not \"in order to\".",
+        "Że reports a fact.",
+        null,
+        "Bo means \"because\" and needs a full verb form."
+      ]
+    },
+    {
+      "id": "b1-grammar-zeby-clauses-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Powiedziała, ___ jutro przyjdzie. (She said she would come tomorrow.)",
+      "options": [
+        "że",
+        "żeby",
+        "żebym",
+        "aby"
+      ],
+      "correct": 0,
+      "explanation": "A fact being reported takes że. Żeby would make it a request.",
+      "optionNotes": [
+        null,
+        "Żeby would turn it into a request and needs a past form.",
+        "Żebym means \"that I\".",
+        "Aby is a formal żeby: a request, not a fact."
+      ]
+    },
+    {
+      "id": "b1-grammar-zeby-clauses-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Poprosiłem kelnera, żeby ___ rachunek.",
+      "options": [
+        "przyniesie",
+        "przynieść",
+        "przyniósł",
+        "przynosi"
+      ],
+      "correct": 2,
+      "explanation": "After żeby + another person comes the past form: przyniósł.",
+      "optionNotes": [
+        "The future does not follow żeby.",
+        "The infinitive is for the same person only.",
+        null,
+        "The present does not follow żeby."
+      ]
+    }
+  ]
+}
