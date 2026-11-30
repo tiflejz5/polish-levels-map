@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-functions-agree-disagree",
+  "topic": "b1-functions-agree-disagree",
+  "level": "B1",
+  "title": "Stop: agreeing and disagreeing",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-functions-agree-disagree-q1",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "A friend makes a good point. How do you say \"You're right\"?",
+      "options": [
+        "Jesteś prawy.",
+        "Masz prawo.",
+        "Masz rację.",
+        "Jesteś racja."
+      ],
+      "correct": 2,
+      "explanation": "\"Be right\" is mieć rację: Masz rację.",
+      "optionNotes": [
+        "A word-for-word copy of \"you are right\".",
+        "Masz prawo means \"you have the right (to)\".",
+        null,
+        "Racja is a noun; you \"have\" it: masz rację."
+      ]
+    },
+    {
+      "id": "b1-functions-agree-disagree-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Zgadzam się z ___. (I agree with you; formal, to a woman)",
+      "options": [
+        "pani",
+        "panią",
+        "panu",
+        "pana"
+      ],
+      "correct": 1,
+      "explanation": "Zgadzać się z takes the instrumental: z panią.",
+      "optionNotes": [
+        "Pani is not the instrumental; after z you need panią.",
+        null,
+        "Panu is the dative, for a man.",
+        "Pana is the genitive or accusative, for a man."
+      ]
+    },
+    {
+      "id": "b1-functions-agree-disagree-q3",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "A friend says: \"Nie lubię horrorów.\" You don't like them either. What do you say?",
+      "options": [
+        "Ja też.",
+        "Ja też nie.",
+        "Ja nie też.",
+        "Ja tak."
+      ],
+      "correct": 1,
+      "explanation": "After a negative sentence \"me neither\" is Ja też nie.",
+      "optionNotes": [
+        "Ja też after a negative sounds like \"I do too\".",
+        null,
+        "The word order is wrong.",
+        "Ja tak means \"I do\": you disagree."
+      ]
+    },
+    {
+      "id": "b1-functions-agree-disagree-q4",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "Which is the politest way to disagree with your boss?",
+      "options": [
+        "Nie masz racji.",
+        "To nieprawda.",
+        "Nie do końca się zgadzam.",
+        "Bzdura!"
+      ],
+      "correct": 2,
+      "explanation": "Nie do końca się zgadzam (I don't quite agree) is soft and polite.",
+      "optionNotes": [
+        "Direct, and it uses ty with your boss.",
+        "Direct: \"That's not true.\"",
+        null,
+        "Rude: \"Nonsense!\""
+      ]
+    }
+  ]
+}

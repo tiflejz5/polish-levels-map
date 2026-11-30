@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-vocabulary-work-education",
+  "topic": "b1-vocabulary-work-education",
+  "level": "B1",
+  "title": "Stop: work and education",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-vocabulary-work-education-q1",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "What does \"pensja\" mean?",
+      "options": [
+        "pension",
+        "salary",
+        "retirement",
+        "promotion"
+      ],
+      "correct": 1,
+      "explanation": "Pensja is a false friend: it means salary. A pension is emerytura.",
+      "optionNotes": [
+        "A pension is emerytura.",
+        null,
+        "Retirement is emerytura.",
+        "Promotion is awans."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-work-education-q2",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "W tym tygodniu ___ do egzaminu. (This week I'm studying for the exam.)",
+      "options": [
+        "studiuję",
+        "uczę",
+        "uczę się",
+        "biorę"
+      ],
+      "correct": 2,
+      "explanation": "Studying or revising for an exam is uczyć się.",
+      "optionNotes": [
+        "Studiować means being a university student.",
+        "Uczyć without się means \"teach\".",
+        null,
+        "Brać means \"take\"; it does not go with egzamin."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-work-education-q3",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Michał ___ egzamin z matematyki, więc we wrześniu musi go zdawać jeszcze raz.",
+      "options": [
+        "zdał",
+        "oblał",
+        "zdobył",
+        "wziął"
+      ],
+      "correct": 1,
+      "explanation": "Oblać egzamin (informal) means fail it.",
+      "optionNotes": [
+        "Zdał means \"passed\".",
+        null,
+        "Zdobyć means \"win, gain\".",
+        "Brać / wziąć does not go with egzamin."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-work-education-q4",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Who works in a restaurant kitchen and cooks?",
+      "options": [
+        "szef",
+        "kucharz",
+        "kelner",
+        "kierownik"
+      ],
+      "correct": 1,
+      "explanation": "A cook is kucharz (a head chef is szef kuchni); szef on its own is a false friend: boss.",
+      "optionNotes": [
+        "Szef means \"boss\".",
+        null,
+        "Kelner is a waiter.",
+        "Kierownik is a manager."
+      ]
+    }
+  ]
+}
