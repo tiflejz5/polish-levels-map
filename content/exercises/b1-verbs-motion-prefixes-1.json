@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "id": "b1-verbs-motion-prefixes-1",
+  "topic": "b1-verbs-motion-prefixes",
+  "level": "B1",
+  "title": "Prefixed verbs of motion: check yourself",
+  "intro": "10 tasks: the meaning of the prefixes, perfective or imperfective, and the irregular past.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b1-verbs-motion-prefixes-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "motion-prefixes",
+        "aspect",
+        "habit"
+      ],
+      "prompt": "Codziennie ___ do domu o szóstej. (I come home at six every day; on foot.)",
+      "options": [
+        "przyjdę",
+        "przychodzę",
+        "przyszedłem",
+        "przyjść"
+      ],
+      "correct": 1,
+      "explanation": "A habit takes the imperfective partner: przychodzić, przychodzę.",
+      "optionNotes": [
+        "Przyjdę is the perfective future: one arrival.",
+        null,
+        "Przyszedłem is one arrival in the past.",
+        "The infinitive needs a verb before it."
+      ]
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "motion-prefixes",
+        "foot-vehicle"
+      ],
+      "prompt": "Jutro rano ___ do Krakowa na konferencję. (I'm leaving for Kraków tomorrow morning.)",
+      "options": [
+        "wychodzę",
+        "odchodzę",
+        "wyjeżdżam",
+        "wyjdę"
+      ],
+      "correct": 2,
+      "explanation": "A trip to another city is by vehicle: wyjeżdżać, and the present works for a planned trip.",
+      "optionNotes": [
+        "Wychodzić is leaving a place on foot.",
+        "Odchodzić is walking away on foot.",
+        null,
+        "Wyjść is on foot."
+      ]
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-03",
+      "type": "gap-fill",
+      "tags": [
+        "motion-prefixes",
+        "past-irregular"
+      ],
+      "context": "Marta came into the room and Tomek went out onto the balcony.",
+      "text": "Marta {{1}} do pokoju, a Tomek {{2}} na balkon.",
+      "gaps": [
+        {
+          "accepted": [
+            "weszła"
+          ],
+          "hint": "(wejść)"
+        },
+        {
+          "accepted": [
+            "wyszedł"
+          ],
+          "hint": "(wyjść)"
+        }
+      ],
+      "explanation": "The past of wejść and wyjść is irregular: weszła, wyszedł."
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-04",
+      "type": "paradigm",
+      "tags": [
+        "motion-prefixes",
+        "przyjsc",
+        "past-irregular"
+      ],
+      "prompt": "Write the forms of przyjść (come, arrive).",
+      "lemma": "przyjść",
+      "gloss": "come, arrive (on foot; perfective)",
+      "cells": [
+        {
+          "label": "ja, future",
+          "accepted": [
+            "przyjdę"
+          ]
+        },
+        {
+          "label": "oni, future",
+          "accepted": [
+            "przyjdą"
+          ]
+        },
+        {
+          "label": "on, past",
+          "accepted": [
+            "przyszedł"
+          ]
+        },
+        {
+          "label": "ona, past",
+          "accepted": [
+            "przyszła"
+          ]
+        },
+        {
+          "label": "oni, past",
+          "accepted": [
+            "przyszli"
+          ]
+        },
+        {
+          "label": "ja (a man), past",
+          "accepted": [
+            "przyszedłem"
+          ]
+        }
+      ],
+      "explanation": "Przyjść follows iść: przyjdę, przyjdą; past przyszedł, przyszła, przyszli, przyszedłem."
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-05",
+      "type": "find-error",
+      "tags": [
+        "motion-prefixes",
+        "foot-vehicle",
+        "transport"
+      ],
+      "tokens": [
+        "Pociąg",
+        "do",
+        "Gdańska",
+        "wyszedł",
+        "punktualnie."
+      ],
+      "errorRange": [
+        3,
+        3
+      ],
+      "fixes": [
+        "odjechał",
+        "wyjechał",
+        "odszedł"
+      ],
+      "explanation": "Trains move by jechać: a train departs with odjechać (or wyjechać from a station); odszedł is also used for trains, but never wyszedł."
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-06",
+      "type": "match",
+      "tags": [
+        "motion-prefixes",
+        "meaning"
+      ],
+      "mode": "translation",
+      "prompt": "Match the Polish verbs with their meanings.",
+      "pairs": [
+        [
+          "go in, enter",
+          "wejść"
+        ],
+        [
+          "go out, leave",
+          "wyjść"
+        ],
+        [
+          "cross, go through",
+          "przejść"
+        ],
+        [
+          "reach, get as far as",
+          "dojść"
+        ],
+        [
+          "walk away",
+          "odejść"
+        ],
+        [
+          "arrive, come",
+          "przyjść"
+        ]
+      ],
+      "explanation": "w- in, wy- out, prze- across, do- as far as, od- away, przy- arriving."
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-07",
+      "type": "reorder",
+      "tags": [
+        "motion-prefixes",
+        "aspect",
+        "word-order"
+      ],
+      "context": "I'm just leaving the house.",
+      "answers": [
+        "Właśnie wychodzę z domu.",
+        "Wychodzę właśnie z domu."
+      ],
+      "explanation": "A movement in progress right now takes the imperfective present: wychodzę. Leaving a place is z + genitive: z domu."
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-08",
+      "type": "translate",
+      "tags": [
+        "motion-prefixes",
+        "dojsc",
+        "past-irregular"
+      ],
+      "source": "We got to the hotel at midnight. (on foot; a group with a man)",
+      "accepted": [
+        "Doszliśmy do hotelu o północy.",
+        "O północy doszliśmy do hotelu.",
+        "Dotarliśmy do hotelu o północy.",
+        "O północy dotarliśmy do hotelu.",
+        "Przyszliśmy do hotelu o północy.",
+        "O północy przyszliśmy do hotelu.",
+        "My doszliśmy do hotelu o północy."
+      ],
+      "hint": "at midnight = o północy",
+      "explanation": "Getting as far as a place is dojść do + genitive; the past for my with a man is doszliśmy."
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-09",
+      "type": "short-answer",
+      "tags": [
+        "motion-prefixes",
+        "future",
+        "foot-vehicle"
+      ],
+      "prompt": "Kiedy ___ do Polski? (przyjechać; when will you come to Poland? to a friend)",
+      "accepted": [
+        "przyjedziesz",
+        "przyjeżdżasz"
+      ],
+      "explanation": "One future trip: perfective przyjechać, ty przyjedziesz. The imperfective present przyjeżdżasz also works for a planned trip."
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-1-10",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "tags": [
+        "motion-prefixes",
+        "meaning",
+        "transport"
+      ],
+      "prompt": "What does \"Zagadałam się i przejechałam przystanek.\" mean?",
+      "options": [
+        "I was chatting and got to my stop.",
+        "I was chatting and missed my stop.",
+        "I was chatting and crossed at the stop.",
+        "I was chatting and left from the stop."
+      ],
+      "correct": 1,
+      "explanation": "Przejechać przystanek is going past your stop: missing it.",
+      "optionNotes": [
+        "Getting to the stop is dojechać do przystanku.",
+        null,
+        "Crossing is przejść przez + accusative, on foot.",
+        "Leaving from a stop is odjechać z przystanku."
+      ]
+    }
+  ]
+}

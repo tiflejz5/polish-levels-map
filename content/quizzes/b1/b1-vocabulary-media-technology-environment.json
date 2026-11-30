@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-vocabulary-media-technology-environment",
+  "topic": "b1-vocabulary-media-technology-environment",
+  "level": "B1",
+  "title": "Stop: media, technology, environment",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-vocabulary-media-technology-environment-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Przeczytałem o tym ___. (I read about it on the internet.)",
+      "options": [
+        "w internet",
+        "w internecie",
+        "przez internet",
+        "do internetu"
+      ],
+      "correct": 1,
+      "explanation": "The internet takes w + locative: w internecie. (Na internecie is heard in casual speech, but w is the norm.)",
+      "optionNotes": [
+        "W for a location takes the locative: w internecie.",
+        null,
+        "Przez internet means \"via the internet\", e.g. kupić przez internet.",
+        "Do internetu answers \"where to?\"."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-media-technology-environment-q2",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "What does \"Aktualnie pracuję w domu.\" mean?",
+      "options": [
+        "Actually, I work at home.",
+        "I used to work at home.",
+        "I'm currently working from home.",
+        "I'd like to work at home."
+      ],
+      "correct": 2,
+      "explanation": "Aktualnie is a false friend: it means \"currently\", not \"actually\".",
+      "optionNotes": [
+        "\"Actually\" is właściwie or tak naprawdę.",
+        "There is no past here: pracuję is the present.",
+        null,
+        "That would be chciałbym / chciałabym pracować."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-media-technology-environment-q3",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Musimy ___ wodę. (We must save water.)",
+      "options": [
+        "zapisywać",
+        "ratować",
+        "oszczędzać",
+        "zbierać"
+      ],
+      "correct": 2,
+      "explanation": "Saving water, energy or money is oszczędzać.",
+      "optionNotes": [
+        "Zapisywać is saving a file.",
+        "Ratować is saving from danger (rescue).",
+        null,
+        "Zbierać is collecting."
+      ]
+    },
+    {
+      "id": "b1-vocabulary-media-technology-environment-q4",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "W naszym bloku ___ śmieci: plastik, papier i szkło osobno. (In our block we sort our rubbish.)",
+      "options": [
+        "segregujemy",
+        "marnujemy",
+        "udostępniamy",
+        "usuwamy"
+      ],
+      "correct": 0,
+      "explanation": "Sorting rubbish for recycling is segregować śmieci.",
+      "optionNotes": [
+        null,
+        "Marnować is \"waste\".",
+        "Udostępniać is \"share\".",
+        "Usuwać is \"remove, delete\"; sorting into types is segregować."
+      ]
+    }
+  ]
+}

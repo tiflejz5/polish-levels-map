@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-cases-prepositions-motion-location",
+  "topic": "b1-cases-prepositions-motion-location",
+  "level": "B1",
+  "title": "Stop: where to, where, where from",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-cases-prepositions-motion-location-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Właśnie wracam ___. (I'm just coming back from the post office.)",
+      "options": [
+        "na poczcie",
+        "z poczty",
+        "od poczty",
+        "z poczta"
+      ],
+      "correct": 1,
+      "explanation": "\"Where from\" is z + genitive, for na places too: z poczty.",
+      "optionNotes": [
+        "Na poczcie answers \"where?\", not \"where from?\".",
+        null,
+        "Od is for people; places take z.",
+        "Z takes the genitive, not the nominative."
+      ]
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Wczoraj byłam ___. (Yesterday I was at the dentist's.)",
+      "options": [
+        "w dentyście",
+        "do dentysty",
+        "na dentystę",
+        "u dentysty"
+      ],
+      "correct": 3,
+      "explanation": "At someone's place is u + genitive: u dentysty.",
+      "optionNotes": [
+        "People are never w; at a person's place is u.",
+        "Do answers \"where to?\".",
+        "Na dentystę would mean \"for the dentist\" (czekam na dentystę); at a person's place is u.",
+        null
+      ]
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "W sierpniu jedziemy ___. (In August we're going to the seaside.)",
+      "options": [
+        "nad morze",
+        "nad morzem",
+        "do morza",
+        "w morze"
+      ],
+      "correct": 0,
+      "explanation": "\"Where to\" after nad takes the accusative: nad morze.",
+      "optionNotes": [
+        null,
+        "Nad morzem answers \"where?\": at the seaside.",
+        "Do morza means into the sea itself (a river flows do morza).",
+        "W morze means out to sea, as a ship does."
+      ]
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Paweł przyjechał ___. (Paweł came from school.)",
+      "options": [
+        "z szkoły",
+        "od szkoły",
+        "ze szkoły",
+        "do szkoły"
+      ],
+      "correct": 2,
+      "explanation": "Before some groups of consonants z becomes ze: ze szkoły.",
+      "optionNotes": [
+        "Before sz + consonant say ze, not z.",
+        "Od is for people; places take z.",
+        null,
+        "Do szkoły means \"to school\"."
+      ]
+    }
+  ]
+}

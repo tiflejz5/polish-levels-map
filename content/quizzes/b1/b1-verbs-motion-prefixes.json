@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-verbs-motion-prefixes",
+  "topic": "b1-verbs-motion-prefixes",
+  "level": "B1",
+  "title": "Stop: prefixed verbs of motion",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-verbs-motion-prefixes-q1",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Which verb means \"go out, leave a place (on foot)\"?",
+      "options": [
+        "wejść",
+        "wyjść",
+        "przyjść",
+        "przejść"
+      ],
+      "correct": 1,
+      "explanation": "wy- means \"out\": wyjść z domu, leave the house.",
+      "optionNotes": [
+        "wejść means \"go in\".",
+        null,
+        "przyjść means \"arrive, come\".",
+        "przejść means \"cross, go through\"."
+      ]
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Wczoraj Ola ___ do pracy spóźniona. (Ola arrived late for work yesterday.)",
+      "options": [
+        "przychodzi",
+        "przyjdzie",
+        "przyszła",
+        "przyszedł"
+      ],
+      "correct": 2,
+      "explanation": "One finished arrival in the past: perfective przyjść, past ona przyszła.",
+      "optionNotes": [
+        "Przychodzi is the present.",
+        "Przyjdzie is the future.",
+        null,
+        "Przyszedł is the masculine form; Ola is a woman."
+      ]
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Pociąg do Poznania ___ o 9:40. (The train to Poznań leaves at 9.40.)",
+      "options": [
+        "wychodzi",
+        "przechodzi",
+        "wyjdzie",
+        "odjeżdża"
+      ],
+      "correct": 3,
+      "explanation": "Vehicles move by jechać: a train departs with odjeżdżać.",
+      "optionNotes": [
+        "Wychodzić is for leaving a place on foot.",
+        "Przechodzić is crossing or going past.",
+        "Wyjść is on foot, and a timetable uses the imperfective present.",
+        null
+      ]
+    },
+    {
+      "id": "b1-verbs-motion-prefixes-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Uważaj, kiedy ___ przez ulicę! (Be careful when you cross the street!)",
+      "options": [
+        "przechodzisz",
+        "przyjdziesz",
+        "wchodzisz",
+        "przyjeżdżasz"
+      ],
+      "correct": 0,
+      "explanation": "prze- + przez + accusative means crossing: przechodzić przez ulicę.",
+      "optionNotes": [
+        null,
+        "przyjść means \"arrive\".",
+        "wchodzić means \"go in\".",
+        "przyjeżdżać means \"arrive by vehicle\"."
+      ]
+    }
+  ]
+}
