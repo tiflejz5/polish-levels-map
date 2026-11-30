@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-grammar-reported-speech",
+  "topic": "b1-grammar-reported-speech",
+  "level": "B1",
+  "title": "Stop: reported speech",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-grammar-reported-speech-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "„Jestem zmęczony.” → Powiedział, że ___ zmęczony.",
+      "options": [
+        "był",
+        "jest",
+        "będzie",
+        "byłby"
+      ],
+      "correct": 1,
+      "explanation": "Polish keeps the tense of the original words: jestem → jest.",
+      "optionNotes": [
+        "An English-style tense shift; he said \"jestem\".",
+        null,
+        "Będzie is the future.",
+        "Byłby is the conditional."
+      ]
+    },
+    {
+      "id": "b1-grammar-reported-speech-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "„Masz czas?” → Zapytała, ___ mam czas.",
+      "options": [
+        "jeśli",
+        "że",
+        "czy",
+        "gdyby"
+      ],
+      "correct": 2,
+      "explanation": "A reported yes / no question takes czy (if, whether).",
+      "optionNotes": [
+        "Jeśli is only for conditions.",
+        "Że reports a statement.",
+        null,
+        "Gdyby is for unreal conditions."
+      ]
+    },
+    {
+      "id": "b1-grammar-reported-speech-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "„Zadzwoń do mnie!” → Poprosiła, ___ do niej zadzwonił. (She asked me to call her; a man speaking.)",
+      "options": [
+        "żeby",
+        "że",
+        "czy",
+        "żebym"
+      ],
+      "correct": 3,
+      "explanation": "A request takes żeby + ending + past form; it is about me: żebym zadzwonił.",
+      "optionNotes": [
+        "Żeby without an ending means \"that he\".",
+        "Że reports a fact.",
+        "Czy is for questions.",
+        null
+      ]
+    },
+    {
+      "id": "b1-grammar-reported-speech-q4",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "How do you say \"He said he would come tomorrow\"?",
+      "options": [
+        "Powiedział, że przyszedłby jutro.",
+        "Powiedział, że przyjdzie jutro.",
+        "Powiedział, że przyszedł jutro.",
+        "Powiedział, jeśli przyjdzie jutro."
+      ],
+      "correct": 1,
+      "explanation": "English \"would\" here is the Polish future: przyjdzie.",
+      "optionNotes": [
+        "The conditional means \"he would come (if…)\".",
+        null,
+        "Przyszedł is the past.",
+        "Jeśli is \"if\" for conditions."
+      ]
+    }
+  ]
+}

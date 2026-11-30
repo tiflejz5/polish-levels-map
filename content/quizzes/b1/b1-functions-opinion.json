@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-functions-opinion",
+  "topic": "b1-functions-opinion",
+  "level": "B1",
+  "title": "Stop: giving an opinion",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-functions-opinion-q1",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "How do you say \"In my opinion it's a good idea\"?",
+      "options": [
+        "W moim zdaniu to dobry pomysł.",
+        "Moja opinia jest, że to dobry pomysł.",
+        "Moim zdaniem to dobry pomysł.",
+        "Według mi to dobry pomysł."
+      ],
+      "correct": 2,
+      "explanation": "\"In my opinion\" is one phrase in the instrumental, with no preposition: Moim zdaniem.",
+      "optionNotes": [
+        "A word-for-word copy of \"in my opinion\".",
+        "A word-for-word copy of \"my opinion is that\".",
+        null,
+        "Według takes the genitive: według mnie."
+      ]
+    },
+    {
+      "id": "b1-functions-opinion-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Co sądzisz ___ nowym szefie? (What do you think of the new boss?)",
+      "options": [
+        "na",
+        "o",
+        "z",
+        "w"
+      ],
+      "correct": 1,
+      "explanation": "Sądzić and myśleć about something take o + locative: o nowym szefie.",
+      "optionNotes": [
+        "Na does not follow sądzić.",
+        null,
+        "Z does not follow sądzić.",
+        "W does not follow sądzić."
+      ]
+    },
+    {
+      "id": "b1-functions-opinion-q3",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "Which phrase gives your opinion most softly?",
+      "options": [
+        "Jestem pewien, że…",
+        "Na pewno…",
+        "Oczywiście…",
+        "Wydaje mi się, że…"
+      ],
+      "correct": 3,
+      "explanation": "Wydaje mi się, że… (it seems to me that…) is the softest way in.",
+      "optionNotes": [
+        "Jestem pewien means \"I'm sure\": strong.",
+        "Na pewno means \"certainly\": strong.",
+        "Oczywiście means \"of course\": strong.",
+        null
+      ]
+    },
+    {
+      "id": "b1-functions-opinion-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Nie pójdę dziś na basen, ___ jestem przeziębiony.",
+      "options": [
+        "więc",
+        "bo",
+        "dlatego",
+        "że"
+      ],
+      "correct": 1,
+      "explanation": "A reason after the main clause: bo (or ponieważ, dlatego że).",
+      "optionNotes": [
+        "Więc means \"so\": it gives a result, not a reason.",
+        null,
+        "Dlatego means \"that's why\"; \"because\" is dlatego że.",
+        "Że means \"that\", not \"because\"."
+      ]
+    }
+  ]
+}

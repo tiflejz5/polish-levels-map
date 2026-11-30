@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "id": "b1-cases-prepositions-motion-location-1",
+  "topic": "b1-cases-prepositions-motion-location",
+  "level": "B1",
+  "title": "Where to, where, where from: check yourself",
+  "intro": "10 tasks: the preposition and the case for dokąd?, gdzie? and skąd?, with places and with people.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b1-cases-prepositions-motion-location-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "skad",
+        "genitive",
+        "z-ze"
+      ],
+      "prompt": "Wracam ___ o piątej. (I'm coming back from work at five.)",
+      "options": [
+        "od pracy",
+        "w pracy",
+        "z pracy",
+        "z praca"
+      ],
+      "correct": 2,
+      "explanation": "\"Where from\" for a place is z + genitive: z pracy.",
+      "optionNotes": [
+        "Od is for people, not places.",
+        "W pracy answers \"where?\".",
+        null,
+        "Z takes the genitive, not the nominative."
+      ]
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "dokad",
+        "na",
+        "accusative"
+      ],
+      "prompt": "Dziś wieczorem idziemy ___. (Tonight we're going to a concert.)",
+      "options": [
+        "na koncert",
+        "do koncertu",
+        "na koncercie",
+        "w koncert"
+      ],
+      "correct": 0,
+      "explanation": "Events are na places: \"where to\" is na + accusative, na koncert.",
+      "optionNotes": [
+        null,
+        "Do is for w places; events take na.",
+        "Na koncercie answers \"where?\".",
+        "Events take na, not w."
+      ]
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-03",
+      "type": "paradigm",
+      "tags": [
+        "nad",
+        "dokad",
+        "gdzie",
+        "skad"
+      ],
+      "prompt": "Write the preposition and the form of morze for each question: going to, being at and coming back from the seaside.",
+      "lemma": "morze",
+      "gloss": "the sea, the seaside",
+      "cells": [
+        {
+          "label": "Dokąd? (where to?)",
+          "accepted": [
+            "nad morze"
+          ]
+        },
+        {
+          "label": "Gdzie? (where?)",
+          "accepted": [
+            "nad morzem"
+          ]
+        },
+        {
+          "label": "Skąd? (where from?)",
+          "accepted": [
+            "znad morza"
+          ]
+        }
+      ],
+      "explanation": "By the water: nad + accusative (where to), nad + instrumental (where), znad + genitive (where from)."
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "people",
+        "do-u-od"
+      ],
+      "context": "In the morning I went to the doctor's, and now I'm coming back from the hairdresser's.",
+      "text": "Rano poszedłem {{1}}, a teraz wracam {{2}}.",
+      "gaps": [
+        {
+          "accepted": [
+            "do lekarza"
+          ],
+          "hint": "(lekarz)"
+        },
+        {
+          "accepted": [
+            "od fryzjera"
+          ],
+          "hint": "(fryzjer)"
+        }
+      ],
+      "explanation": "With people: do + genitive (to), u (at), od (from)."
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-05",
+      "type": "find-error",
+      "tags": [
+        "people",
+        "do-u-od"
+      ],
+      "tokens": [
+        "W",
+        "sobotę",
+        "byliśmy",
+        "w",
+        "babci."
+      ],
+      "errorRange": [
+        3,
+        3
+      ],
+      "fixes": [
+        "u"
+      ],
+      "explanation": "At someone's place is u + genitive: u babci. People are never w."
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-06",
+      "type": "match",
+      "tags": [
+        "dokad",
+        "gdzie",
+        "skad"
+      ],
+      "mode": "halves",
+      "prompt": "Match the beginnings with the endings.",
+      "pairs": [
+        [
+          "Idę na",
+          "pocztę."
+        ],
+        [
+          "Jestem w",
+          "sklepie."
+        ],
+        [
+          "Wracam ze",
+          "szkoły."
+        ],
+        [
+          "Jedziemy nad",
+          "jezioro."
+        ],
+        [
+          "Byłam u",
+          "fryzjera."
+        ]
+      ],
+      "explanation": "na + accusative (where to), w + locative (where), z / ze + genitive (where from), nad + accusative (where to), u + genitive (at someone's)."
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-07",
+      "type": "short-answer",
+      "tags": [
+        "skad",
+        "z-ze",
+        "genitive"
+      ],
+      "prompt": "Moja koleżanka przyjechała ___. (Szczecin; she came from Szczecin.)",
+      "accepted": [
+        "ze Szczecina"
+      ],
+      "explanation": "\"Where from\" is z + genitive; before sz + consonant z becomes ze: ze Szczecina."
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-08",
+      "type": "translate",
+      "tags": [
+        "mountains",
+        "dokad"
+      ],
+      "source": "We often go to the mountains.",
+      "accepted": [
+        "Często jeździmy w góry.",
+        "Jeździmy często w góry.",
+        "My często jeździmy w góry.",
+        "Często chodzimy w góry.",
+        "Chodzimy często w góry.",
+        "Często wyjeżdżamy w góry.",
+        "Wyjeżdżamy często w góry.",
+        "My często chodzimy w góry."
+      ],
+      "hint": "mountains = góry",
+      "explanation": "The mountains are special: w + accusative for \"where to\" (w góry), w górach for \"where\"."
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-09",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "tags": [
+        "nad",
+        "skad"
+      ],
+      "prompt": "What does \"Wrócili znad jeziora.\" mean?",
+      "options": [
+        "They went to the lake.",
+        "They are still at the lake.",
+        "They came back from the mountains.",
+        "They came back from the lake."
+      ],
+      "correct": 3,
+      "explanation": "Znad + genitive is \"from\" a place by the water: znad jeziora, from the lake.",
+      "optionNotes": [
+        "Going to the lake is nad jezioro.",
+        "At the lake is nad jeziorem.",
+        "From the mountains is z gór.",
+        null
+      ]
+    },
+    {
+      "id": "b1-cases-prepositions-motion-location-1-10",
+      "type": "translate",
+      "tags": [
+        "people",
+        "do-u-od"
+      ],
+      "source": "Kasia is at her grandma's.",
+      "accepted": [
+        "Kasia jest u babci.",
+        "Kasia jest u swojej babci.",
+        "Kasia jest teraz u babci."
+      ],
+      "hint": "grandma = babcia",
+      "explanation": "At someone's place is u + genitive: u babci."
+    }
+  ]
+}

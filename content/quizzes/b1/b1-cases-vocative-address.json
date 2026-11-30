@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-cases-vocative-address",
+  "topic": "b1-cases-vocative-address",
+  "level": "B1",
+  "title": "Stop: vocative",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-cases-vocative-address-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___, czy ma pan chwilę? (speaking to Mr Adam)",
+      "options": [
+        "Pan Adam",
+        "Panie Adam",
+        "Pan Adamie",
+        "Panie Adamie"
+      ],
+      "correct": 3,
+      "explanation": "With pan both words take the vocative: Panie Adamie.",
+      "optionNotes": [
+        "The nominative is not used to address pan + a name.",
+        "The name must change too: Adamie.",
+        "Pan must change too: Panie.",
+        null
+      ]
+    },
+    {
+      "id": "b1-cases-vocative-address-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___, pomożesz mi? (speaking to Kasia)",
+      "options": [
+        "Kasiu",
+        "Kasio",
+        "Kasię",
+        "Kasią"
+      ],
+      "correct": 0,
+      "explanation": "Soft short names in -sia, -nia, -cia take -u: Kasiu.",
+      "optionNotes": [
+        null,
+        "-o is for names like Ewa → Ewo; Kasia takes -u.",
+        "Kasię is the accusative.",
+        "Kasią is the instrumental."
+      ]
+    },
+    {
+      "id": "b1-cases-vocative-address-q3",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "How do you start a formal email to a man you don't know?",
+      "options": [
+        "Szanowny Pan,",
+        "Szanowny Panie,",
+        "Drogi Panie,",
+        "Szanowny Panu,"
+      ],
+      "correct": 1,
+      "explanation": "Letter greetings take the vocative: Szanowny Panie. The adjective keeps its nominative form.",
+      "optionNotes": [
+        "Pan is the nominative; the greeting needs the vocative.",
+        null,
+        "Drogi is for people you know well.",
+        "Panu is the dative."
+      ]
+    },
+    {
+      "id": "b1-cases-vocative-address-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Dziękuję, ___! (to a woman doctor)",
+      "options": [
+        "pani doktoro",
+        "pani doktorze",
+        "pani doktor",
+        "panie doktorze"
+      ],
+      "correct": 2,
+      "explanation": "Feminine titles do not change: pani doktor.",
+      "optionNotes": [
+        "Doktor has no feminine vocative ending.",
+        "-ze is the masculine vocative.",
+        null,
+        "Panie doktorze is said to a man."
+      ]
+    }
+  ]
+}

@@ -122,6 +122,21 @@
     ],
     "b1-grammar-zeby-clauses": [
       "b1-grammar-zeby-clauses-1"
+    ],
+    "b1-verbs-motion-prefixes": [
+      "b1-verbs-motion-prefixes-1"
+    ],
+    "b1-cases-prepositions-motion-location": [
+      "b1-cases-prepositions-motion-location-1"
+    ],
+    "b1-cases-vocative-address": [
+      "b1-cases-vocative-address-1"
+    ],
+    "b1-grammar-relative-clauses": [
+      "b1-grammar-relative-clauses-1"
+    ],
+    "b1-grammar-reported-speech": [
+      "b1-grammar-reported-speech-1"
     ]
   }
 }
