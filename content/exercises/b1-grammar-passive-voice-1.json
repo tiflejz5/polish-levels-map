@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "id": "b1-grammar-passive-voice-1",
+  "topic": "b1-grammar-passive-voice",
+  "level": "B1",
+  "title": "Passive voice: check yourself",
+  "intro": "10 tasks: zostać and być with the passive form, agreement, przez, and when not to use the passive.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b1-grammar-passive-voice-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "passive",
+        "agreement"
+      ],
+      "prompt": "Wszystkie bilety zostały już ___.",
+      "options": [
+        "sprzedane",
+        "sprzedani",
+        "sprzedany",
+        "sprzedały"
+      ],
+      "correct": 0,
+      "explanation": "Bilety are things, so the plural form is sprzedane.",
+      "optionNotes": [
+        null,
+        "Sprzedani is only for groups with men.",
+        "Sprzedany is masculine singular.",
+        "Sprzedały is the active past: they sold."
+      ]
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "passive",
+        "masculine-personal"
+      ],
+      "prompt": "Wszyscy goście zostali ___ na siódmą.",
+      "options": [
+        "zaproszone",
+        "zaprosili",
+        "zaproszeni",
+        "zaproszony"
+      ],
+      "correct": 2,
+      "explanation": "Goście is masculine personal plural: zaproszeni.",
+      "optionNotes": [
+        "Zaproszone is for things, animals and women.",
+        "Zaprosili is the active past: they invited.",
+        null,
+        "Zaproszony is masculine singular."
+      ]
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-03",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "tags": [
+        "passive",
+        "byc-zostac"
+      ],
+      "prompt": "Which sentence describes a state: \"The door is closed (you can see it now)\"?",
+      "options": [
+        "Drzwi zostały zamknięte.",
+        "Drzwi są zamknięte.",
+        "Drzwi zamknęły.",
+        "Drzwi zamykają."
+      ],
+      "correct": 1,
+      "explanation": "Być + the passive form describes a state: Drzwi są zamknięte.",
+      "optionNotes": [
+        "Zostać describes the event: someone closed them.",
+        null,
+        "Zamknąć needs an object; the door closed is drzwi zamknęły się.",
+        "Active present: the door closes something."
+      ]
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "passive",
+        "agreement"
+      ],
+      "context": "The invoice was sent yesterday, and the bill has already been paid.",
+      "text": "Faktura została {{1}} wczoraj, a rachunek jest już {{2}}.",
+      "gaps": [
+        {
+          "accepted": [
+            "wysłana"
+          ],
+          "hint": "(wysłać)"
+        },
+        {
+          "accepted": [
+            "zapłacony"
+          ],
+          "hint": "(zapłacić)"
+        }
+      ],
+      "explanation": "The passive form agrees with its subject: faktura (feminine) → wysłana, rachunek (masculine) → zapłacony."
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-05",
+      "type": "find-error",
+      "tags": [
+        "passive",
+        "przez"
+      ],
+      "tokens": [
+        "Ten",
+        "obraz",
+        "został",
+        "namalowany",
+        "od",
+        "mojej",
+        "babci",
+        "w",
+        "1950",
+        "roku."
+      ],
+      "errorRange": [
+        4,
+        6
+      ],
+      "fixes": [
+        "przez moją babcię"
+      ],
+      "explanation": "The doer is przez + accusative: przez moją babcię."
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-06",
+      "type": "transformation",
+      "tags": [
+        "passive",
+        "zostac"
+      ],
+      "source": "Ktoś ukradł mój rower.",
+      "keyword": "został",
+      "before": "Mój rower",
+      "after": ".",
+      "answers": [
+        "został ukradziony",
+        "został skradziony"
+      ],
+      "explanation": "An event: zostać + the passive form. Ukraść has the irregular form ukradziony (also skradziony, from skraść)."
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-07",
+      "type": "paradigm",
+      "tags": [
+        "passive",
+        "agreement",
+        "masculine-personal"
+      ],
+      "prompt": "Each person or group was invited. Give the form of zaproszony that agrees with it.",
+      "lemma": "zaproszony",
+      "gloss": "invited",
+      "cells": [
+        {
+          "label": "Marek został …",
+          "accepted": [
+            "zaproszony"
+          ]
+        },
+        {
+          "label": "Ania została …",
+          "accepted": [
+            "zaproszona"
+          ]
+        },
+        {
+          "label": "dziecko zostało …",
+          "accepted": [
+            "zaproszone"
+          ]
+        },
+        {
+          "label": "koledzy zostali …",
+          "accepted": [
+            "zaproszeni"
+          ]
+        },
+        {
+          "label": "koleżanki zostały …",
+          "accepted": [
+            "zaproszone"
+          ]
+        }
+      ],
+      "explanation": "The passive form agrees like an adjective; men in the plural take -eni: zaproszeni."
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-08",
+      "type": "translate",
+      "tags": [
+        "passive",
+        "zostac"
+      ],
+      "source": "The flight has been cancelled.",
+      "accepted": [
+        "Lot został odwołany.",
+        "Lot jest odwołany.",
+        "Odwołano lot.",
+        "Lot odwołano.",
+        "Odwołali lot."
+      ],
+      "hint": "cancel = odwołać",
+      "explanation": "An event: Lot został odwołany. The -no form (odwołano) and the active (odwołali) are also natural."
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-09",
+      "type": "translate",
+      "tags": [
+        "passive",
+        "urodzic-sie"
+      ],
+      "source": "I was born in 1990. (a woman speaking)",
+      "accepted": [
+        "Urodziłam się w 1990 roku.",
+        "Urodziłam się w tysiąc dziewięćset dziewięćdziesiątym roku.",
+        "Ja urodziłam się w 1990 roku.",
+        "Ja urodziłam się w tysiąc dziewięćset dziewięćdziesiątym roku.",
+        "Urodziłam się w 1990 r.",
+        "W 1990 roku się urodziłam.",
+        "W 1990 roku urodziłam się."
+      ],
+      "hint": "be born = urodzić się",
+      "explanation": "\"Be born\" is urodzić się, not a passive. The year: w + locative ordinal + roku."
+    },
+    {
+      "id": "b1-grammar-passive-voice-1-10",
+      "type": "match",
+      "tags": [
+        "passive",
+        "vocabulary"
+      ],
+      "mode": "translation",
+      "prompt": "Match the English with the Polish.",
+      "pairs": [
+        [
+          "closed",
+          "zamknięty"
+        ],
+        [
+          "open",
+          "otwarty"
+        ],
+        [
+          "taken, busy",
+          "zajęty"
+        ],
+        [
+          "broken (a machine)",
+          "zepsuty"
+        ],
+        [
+          "found",
+          "znaleziony"
+        ]
+      ],
+      "explanation": "Many passive forms are everyday adjectives: zamknięty, otwarty, zajęty, zepsuty."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-functions-rescue-strategies",
+  "topic": "b1-functions-rescue-strategies",
+  "level": "B1",
+  "title": "Stop: rescue strategies",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-functions-rescue-strategies-q1",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "You've forgotten the word for \"corkscrew\". You say: To jest taka rzecz ___ otwierania wina.",
+      "options": [
+        "dla",
+        "do",
+        "na",
+        "od"
+      ],
+      "correct": 1,
+      "explanation": "\"For\" a purpose is do + genitive: do otwierania.",
+      "optionNotes": [
+        "Dla is \"for\" a person: prezent dla mamy.",
+        null,
+        "Na + accusative says what something is meant for (pudełko na chleb); a tool for doing something takes do.",
+        "Od means \"from\"."
+      ]
+    },
+    {
+      "id": "b1-functions-rescue-strategies-q2",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "How do you ask for the Polish word for \"spoon\"?",
+      "options": [
+        "Co jest „spoon” po polsku?",
+        "Jak mówisz „spoon”?",
+        "Co znaczy „spoon”?",
+        "Jak się mówi po polsku „spoon”?"
+      ],
+      "correct": 3,
+      "explanation": "Ask with jak się mówi (how does one say) or jak jest.",
+      "optionNotes": [
+        "A word-for-word copy of \"What is … in Polish?\"",
+        "This asks how this one person says it; the question is about people in general.",
+        "Co to znaczy asks for the meaning of a word, not for a Polish word.",
+        null
+      ]
+    },
+    {
+      "id": "b1-functions-rescue-strategies-q3",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "You need a moment to find the right words. You say:",
+      "options": [
+        "Jak by to powiedzieć…",
+        "Opowiedz coś więcej!",
+        "A ty?",
+        "Czy dobrze mówię?"
+      ],
+      "correct": 0,
+      "explanation": "Jak by to powiedzieć… (How should I put it…) buys you time.",
+      "optionNotes": [
+        null,
+        "This asks the other person to tell you more.",
+        "This passes the question back.",
+        "This asks if you said a word correctly."
+      ]
+    },
+    {
+      "id": "b1-functions-rescue-strategies-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Nie ___ tego słowa. (I don't know this word.)",
+      "options": [
+        "wiem",
+        "umiem",
+        "znam",
+        "rozumiem się"
+      ],
+      "correct": 2,
+      "explanation": "You know a word, a person or a place with znać; wiedzieć is for facts.",
+      "optionNotes": [
+        "Wiedzieć is for facts: Nie wiem, jak to się nazywa.",
+        "Umieć is for skills: umiem pływać.",
+        null,
+        "Rozumieć does not take się here."
+      ]
+    }
+  ]
+}

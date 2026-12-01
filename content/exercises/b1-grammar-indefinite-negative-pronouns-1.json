@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "id": "b1-grammar-indefinite-negative-pronouns-1",
+  "topic": "b1-grammar-indefinite-negative-pronouns",
+  "level": "B1",
+  "title": "Someone, anyone, no one: check yourself",
+  "intro": "10 tasks: ktoś, cokolwiek, nikt, nic, żaden, wszyscy, with double negation.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "indefinite",
+        "questions"
+      ],
+      "prompt": "Czy ___ widział moje okulary? (Has anyone seen my glasses?)",
+      "options": [
+        "nikt",
+        "ktoś",
+        "kogoś",
+        "każdy"
+      ],
+      "correct": 1,
+      "explanation": "An everyday \"anyone?\" question takes ktoś.",
+      "optionNotes": [
+        "Nikt needs nie on the verb and means \"nobody\".",
+        null,
+        "Kogoś is the object form; here it is the subject.",
+        "Każdy means \"everyone\"."
+      ]
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "negative",
+        "dative",
+        "double-negation"
+      ],
+      "prompt": "Nigdy ___ nie pożyczam pieniędzy. (I never lend money to anyone.)",
+      "options": [
+        "nikt",
+        "nikogo",
+        "nikomu",
+        "komuś"
+      ],
+      "correct": 2,
+      "explanation": "Pożyczać komuś takes the dative, and after nie use the ni- word: nikomu.",
+      "optionNotes": [
+        "Nominative: the form for the subject.",
+        "Genitive or accusative: you lend to someone, so dative.",
+        null,
+        "Komuś means \"to someone\"; after nie use a ni- word."
+      ]
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-03",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "tags": [
+        "indefinite",
+        "kolwiek"
+      ],
+      "prompt": "Możesz usiąść ___. (anywhere you like, it doesn't matter where)",
+      "options": [
+        "gdzieś",
+        "gdziekolwiek",
+        "nigdzie",
+        "gdzie"
+      ],
+      "correct": 1,
+      "explanation": "\"Any at all, it doesn't matter which\" is -kolwiek: gdziekolwiek.",
+      "optionNotes": [
+        "Gdzieś means \"somewhere\".",
+        null,
+        "Nigdzie means \"nowhere\" and needs nie.",
+        "Gdzie is the question word \"where\"."
+      ]
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "negative",
+        "genitive",
+        "double-negation"
+      ],
+      "context": "I have no plans at all for the weekend, and there's nothing interesting on at the cinema.",
+      "text": "Nie mam {{1}} planu na weekend, a w kinie nie ma {{2}} ciekawego.",
+      "gaps": [
+        {
+          "accepted": [
+            "żadnego"
+          ],
+          "hint": "(żaden)"
+        },
+        {
+          "accepted": [
+            "nic",
+            "niczego"
+          ],
+          "hint": "(nic)"
+        }
+      ],
+      "explanation": "After nie, żaden goes into the genitive (żadnego planu). For \"nothing\" both nic and niczego are correct."
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-05",
+      "type": "find-error",
+      "tags": [
+        "negative",
+        "double-negation"
+      ],
+      "tokens": [
+        "Nie",
+        "widziałem",
+        "wczoraj",
+        "nikt",
+        "w",
+        "pracy."
+      ],
+      "errorRange": [
+        3,
+        3
+      ],
+      "fixes": [
+        "nikogo"
+      ],
+      "explanation": "The object of a negated verb is in the genitive: nikogo."
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-06",
+      "type": "reorder",
+      "tags": [
+        "negative",
+        "double-negation",
+        "word-order"
+      ],
+      "context": "Nobody told me anything.",
+      "answers": [
+        "Nikt mi nic nie powiedział.",
+        "Nikt nic mi nie powiedział.",
+        "Nic mi nikt nie powiedział."
+      ],
+      "explanation": "Every ni- word stays and the verb takes nie: nikt, nic … nie powiedział."
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-07",
+      "type": "transformation",
+      "tags": [
+        "negative",
+        "double-negation"
+      ],
+      "source": "Ktoś mi pomógł. (Make it negative: nobody helped me.)",
+      "keyword": "nikt",
+      "before": "",
+      "after": ".",
+      "answers": [
+        "Nikt mi nie pomógł"
+      ],
+      "explanation": "Ktoś becomes nikt, and the verb takes nie: Nikt mi nie pomógł."
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-08",
+      "type": "translate",
+      "tags": [
+        "negative",
+        "genitive",
+        "double-negation"
+      ],
+      "source": "I don't know anyone here.",
+      "accepted": [
+        "Nie znam tu nikogo.",
+        "Nikogo tu nie znam.",
+        "Nie znam tutaj nikogo.",
+        "Ja tu nikogo nie znam.",
+        "Tu nikogo nie znam.",
+        "Tutaj nikogo nie znam.",
+        "Ja nie znam tu nikogo.",
+        "Ja nikogo tu nie znam."
+      ],
+      "hint": "know (a person) = znać",
+      "explanation": "Znać + an object; after nie it is in the genitive: nikogo, with nie on the verb."
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-09",
+      "type": "paradigm",
+      "tags": [
+        "indefinite",
+        "cases"
+      ],
+      "prompt": "Give the forms of ktoś (someone).",
+      "lemma": "ktoś",
+      "gloss": "someone",
+      "cells": [
+        {
+          "label": "nominative",
+          "accepted": [
+            "ktoś"
+          ],
+          "given": true
+        },
+        {
+          "label": "genitive",
+          "accepted": [
+            "kogoś"
+          ]
+        },
+        {
+          "label": "dative",
+          "accepted": [
+            "komuś"
+          ]
+        },
+        {
+          "label": "accusative",
+          "accepted": [
+            "kogoś"
+          ]
+        },
+        {
+          "label": "instrumental",
+          "accepted": [
+            "kimś"
+          ]
+        },
+        {
+          "label": "locative",
+          "accepted": [
+            "kimś",
+            "o kimś"
+          ]
+        }
+      ],
+      "explanation": "Ktoś changes like kto, with -ś at the end: kogoś, komuś, kimś, o kimś."
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-1-10",
+      "type": "match",
+      "tags": [
+        "indefinite",
+        "negative",
+        "vocabulary"
+      ],
+      "mode": "translation",
+      "prompt": "Match the English with the Polish.",
+      "pairs": [
+        [
+          "somewhere",
+          "gdzieś"
+        ],
+        [
+          "anywhere at all",
+          "gdziekolwiek"
+        ],
+        [
+          "nowhere",
+          "nigdzie"
+        ],
+        [
+          "everywhere",
+          "wszędzie"
+        ],
+        [
+          "once; some day",
+          "kiedyś"
+        ]
+      ],
+      "explanation": "-ś: some-. -kolwiek: any at all. ni-: no- (with nie). wszędzie, zawsze, wszystko: every-."
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "id": "b1-cases-verb-government-1",
+  "topic": "b1-cases-verb-government",
+  "level": "B1",
+  "title": "Verbs and their cases: check yourself",
+  "intro": "10 tasks: the case after szukać, słuchać, pomagać, zajmować się, czekać na and more.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b1-cases-verb-government-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "verb-government",
+        "genitive"
+      ],
+      "prompt": "Rano zawsze słucham ___.",
+      "options": [
+        "radio",
+        "radia",
+        "radiu",
+        "radiem"
+      ],
+      "correct": 1,
+      "explanation": "Słuchać takes the genitive: radio → radia.",
+      "optionNotes": [
+        "Nominative or accusative: English \"listen to the radio\" has a plain object, but słuchać takes the genitive.",
+        null,
+        "Locative, as in o radiu.",
+        "Instrumental."
+      ]
+    },
+    {
+      "id": "b1-cases-verb-government-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "verb-government",
+        "dative"
+      ],
+      "prompt": "Babcia ufa tylko ___. (Grandma only trusts her doctor.)",
+      "options": [
+        "swojego lekarza",
+        "swoim lekarzem",
+        "swojemu lekarzowi",
+        "swój lekarz"
+      ],
+      "correct": 2,
+      "explanation": "Ufać takes the dative: swojemu lekarzowi.",
+      "optionNotes": [
+        "Accusative: ufać takes the dative.",
+        "Instrumental.",
+        null,
+        "Nominative."
+      ]
+    },
+    {
+      "id": "b1-cases-verb-government-1-03",
+      "type": "gap-fill",
+      "tags": [
+        "verb-government",
+        "instrumental"
+      ],
+      "context": "My dad looks after the garden, and my mum is interested in art.",
+      "text": "Mój tata zajmuje się {{1}}, a mama interesuje się {{2}}.",
+      "gaps": [
+        {
+          "accepted": [
+            "ogrodem"
+          ],
+          "hint": "(ogród)"
+        },
+        {
+          "accepted": [
+            "sztuką"
+          ],
+          "hint": "(sztuka)"
+        }
+      ],
+      "explanation": "Zajmować się and interesować się take the instrumental: ogrodem, sztuką."
+    },
+    {
+      "id": "b1-cases-verb-government-1-04",
+      "type": "find-error",
+      "tags": [
+        "verb-government",
+        "genitive"
+      ],
+      "tokens": [
+        "Szukam",
+        "moje",
+        "klucze",
+        "od",
+        "rana."
+      ],
+      "errorRange": [
+        1,
+        2
+      ],
+      "fixes": [
+        "moich kluczy",
+        "swoich kluczy"
+      ],
+      "explanation": "Szukać takes the genitive, adjective included: moich kluczy."
+    },
+    {
+      "id": "b1-cases-verb-government-1-05",
+      "type": "transformation",
+      "tags": [
+        "verb-government",
+        "instrumental"
+      ],
+      "source": "Kasia pracuje w marketingu.",
+      "keyword": "zajmuje",
+      "before": "Kasia",
+      "after": ".",
+      "answers": [
+        "zajmuje się marketingiem"
+      ],
+      "explanation": "Zajmować się (do for a living) takes the instrumental: marketingiem."
+    },
+    {
+      "id": "b1-cases-verb-government-1-06",
+      "type": "translate",
+      "tags": [
+        "verb-government",
+        "preposition",
+        "accusative"
+      ],
+      "source": "I'm waiting for you. (to a friend)",
+      "accepted": [
+        "Czekam na ciebie.",
+        "Ja czekam na ciebie.",
+        "Na ciebie czekam."
+      ],
+      "hint": "wait = czekać",
+      "explanation": "\"Wait for\" is czekać na + accusative: na ciebie."
+    },
+    {
+      "id": "b1-cases-verb-government-1-07",
+      "type": "translate",
+      "tags": [
+        "verb-government",
+        "genitive"
+      ],
+      "source": "I'm looking for my keys.",
+      "accepted": [
+        "Szukam kluczy.",
+        "Szukam moich kluczy.",
+        "Szukam swoich kluczy.",
+        "Ja szukam kluczy.",
+        "Ja szukam moich kluczy.",
+        "Ja szukam swoich kluczy."
+      ],
+      "hint": "keys = klucze",
+      "explanation": "Szukać takes the genitive: klucze → kluczy. Moich or swoich is often left out."
+    },
+    {
+      "id": "b1-cases-verb-government-1-08",
+      "type": "paradigm",
+      "tags": [
+        "verb-government",
+        "all-cases"
+      ],
+      "prompt": "Put muzyka into the case each verb needs.",
+      "lemma": "muzyka",
+      "gloss": "music",
+      "cells": [
+        {
+          "label": "słucham …",
+          "accepted": [
+            "muzyki"
+          ]
+        },
+        {
+          "label": "lubię …",
+          "accepted": [
+            "muzykę"
+          ]
+        },
+        {
+          "label": "interesuję się …",
+          "accepted": [
+            "muzyką"
+          ]
+        },
+        {
+          "label": "myślę o …",
+          "accepted": [
+            "muzyce"
+          ]
+        },
+        {
+          "label": "potrzebuję …",
+          "accepted": [
+            "muzyki"
+          ]
+        }
+      ],
+      "explanation": "Słuchać, potrzebować: genitive. Lubić: accusative. Interesować się: instrumental. Myśleć o: locative."
+    },
+    {
+      "id": "b1-cases-verb-government-1-09",
+      "type": "match",
+      "tags": [
+        "verb-government",
+        "mixed-cases"
+      ],
+      "mode": "halves",
+      "prompt": "Match the beginnings with the endings.",
+      "pairs": [
+        [
+          "Pomagam",
+          "mamie w kuchni."
+        ],
+        [
+          "Szukamy",
+          "nowego mieszkania."
+        ],
+        [
+          "Opiekuję się",
+          "młodszym bratem."
+        ],
+        [
+          "W sobotę gramy w",
+          "szachy."
+        ],
+        [
+          "Ciągle myślę o",
+          "naszych wakacjach."
+        ]
+      ],
+      "explanation": "Pomagać: dative. Szukać: genitive. Opiekować się: instrumental. Grać w: accusative. Myśleć o: locative."
+    },
+    {
+      "id": "b1-cases-verb-government-1-10",
+      "type": "short-answer",
+      "tags": [
+        "verb-government",
+        "genitive",
+        "dative"
+      ],
+      "prompt": "Put the word in brackets into the right case: Życzę ci (szczęście) ___!",
+      "accepted": [
+        "szczęścia"
+      ],
+      "explanation": "Życzyć: the person in the dative (ci), the wish in the genitive (szczęścia)."
+    }
+  ]
+}

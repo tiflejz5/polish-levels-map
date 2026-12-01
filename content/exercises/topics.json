@@ -137,6 +137,21 @@
     ],
     "b1-grammar-reported-speech": [
       "b1-grammar-reported-speech-1"
+    ],
+    "b1-cases-verb-government": [
+      "b1-cases-verb-government-1"
+    ],
+    "b1-cases-dates-numerals": [
+      "b1-cases-dates-numerals-1"
+    ],
+    "b1-grammar-indefinite-negative-pronouns": [
+      "b1-grammar-indefinite-negative-pronouns-1"
+    ],
+    "b1-grammar-impersonal-constructions": [
+      "b1-grammar-impersonal-constructions-1"
+    ],
+    "b1-grammar-passive-voice": [
+      "b1-grammar-passive-voice-1"
     ]
   }
 }

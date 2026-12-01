@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "id": "b1-cases-dates-numerals-1",
+  "topic": "b1-cases-dates-numerals",
+  "level": "B1",
+  "title": "Dates and numerals with people: check yourself",
+  "intro": "10 tasks: dates, years, months in the genitive, and counting men and children.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b1-cases-dates-numerals-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "dates",
+        "genitive",
+        "ordinals"
+      ],
+      "prompt": "Wyjeżdżamy ___ lipca. (on the 12th of July)",
+      "options": [
+        "dwunasty",
+        "dwunastego",
+        "dwunastym",
+        "dwanaście"
+      ],
+      "correct": 1,
+      "explanation": "\"On\" a date takes the genitive of the ordinal: dwunastego lipca.",
+      "optionNotes": [
+        "Nominative: only for saying what date it is.",
+        null,
+        "Locative: for years after w.",
+        "Dates use ordinals (twelfth), not plain numbers."
+      ]
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "years",
+        "locative",
+        "ordinals"
+      ],
+      "prompt": "Mój tata urodził się w tysiąc dziewięćset ___ roku. (1968)",
+      "options": [
+        "sześćdziesiąt osiem",
+        "sześćdziesiątego ósmego",
+        "sześćdziesiątym ósmym",
+        "sześćdziesiąty ósmy"
+      ],
+      "correct": 2,
+      "explanation": "\"In\" a year is w + locative; the last two digits are ordinals: sześćdziesiątym ósmym.",
+      "optionNotes": [
+        "Plain numbers, as in English.",
+        "Genitive: for a full date with a day, not after w.",
+        null,
+        "Nominative: the year after w needs the locative."
+      ]
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-03",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "numerals",
+        "masculine-personal"
+      ],
+      "prompt": "___ zdało egzamin. (Five students passed; they are all men.)",
+      "options": [
+        "Pięciu studentów",
+        "Pięć studentów",
+        "Pięciu studenci",
+        "Pięcioro studenci"
+      ],
+      "correct": 0,
+      "explanation": "Five or more men: pięciu + genitive plural, and the verb is singular neuter (zdało).",
+      "optionNotes": [
+        null,
+        "Pięć is for women, animals and things.",
+        "After pięciu comes the genitive plural: studentów.",
+        "Pięcioro is for children or mixed groups, and it also takes the genitive plural."
+      ]
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "dates",
+        "genitive"
+      ],
+      "context": "Classes run from the 1st of October to the 30th of June.",
+      "text": "Zajęcia trwają od {{1}} października do {{2}} czerwca.",
+      "gaps": [
+        {
+          "accepted": [
+            "pierwszego"
+          ],
+          "hint": "(1.)"
+        },
+        {
+          "accepted": [
+            "trzydziestego"
+          ],
+          "hint": "(30.)"
+        }
+      ],
+      "explanation": "Od and do take the genitive, and dates are ordinals: od pierwszego, do trzydziestego."
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-05",
+      "type": "find-error",
+      "tags": [
+        "numerals",
+        "collective"
+      ],
+      "tokens": [
+        "Mamy",
+        "dwa",
+        "dzieci",
+        "i",
+        "psa."
+      ],
+      "errorRange": [
+        1,
+        1
+      ],
+      "fixes": [
+        "dwoje"
+      ],
+      "explanation": "Children are counted with dwoje, troje, czworo + genitive plural: dwoje dzieci."
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-06",
+      "type": "short-answer",
+      "tags": [
+        "dates",
+        "genitive",
+        "ordinals"
+      ],
+      "prompt": "Write the date in words: Urodziłam się 3 maja. → Urodziłam się ___ maja.",
+      "accepted": [
+        "trzeciego"
+      ],
+      "explanation": "\"On\" a date: the genitive of the ordinal, trzeciego."
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-07",
+      "type": "translate",
+      "tags": [
+        "numerals",
+        "masculine-personal"
+      ],
+      "source": "I have two brothers.",
+      "accepted": [
+        "Mam dwóch braci.",
+        "Ja mam dwóch braci."
+      ],
+      "hint": "brother = brat",
+      "explanation": "Men are counted with dwóch + genitive plural: braci."
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-08",
+      "type": "translate",
+      "tags": [
+        "years",
+        "locative"
+      ],
+      "source": "We moved to Warsaw in 2015.",
+      "accepted": [
+        "Przeprowadziliśmy się do Warszawy w dwa tysiące piętnastym roku.",
+        "W dwa tysiące piętnastym roku przeprowadziliśmy się do Warszawy.",
+        "Przeprowadziliśmy się do Warszawy w 2015 roku.",
+        "W 2015 roku przeprowadziliśmy się do Warszawy.",
+        "Przeprowadziłyśmy się do Warszawy w dwa tysiące piętnastym roku.",
+        "W dwa tysiące piętnastym roku przeprowadziłyśmy się do Warszawy.",
+        "Przeprowadziłyśmy się do Warszawy w 2015 roku.",
+        "W 2015 roku przeprowadziłyśmy się do Warszawy."
+      ],
+      "hint": "move (house) = przeprowadzić się",
+      "explanation": "\"In\" a year: w + locative ordinal + roku, dwa tysiące piętnastym roku."
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-09",
+      "type": "paradigm",
+      "tags": [
+        "dates",
+        "months",
+        "genitive"
+      ],
+      "prompt": "Write each month in the genitive, as in pierwszego maja.",
+      "lemma": "pierwszego …",
+      "gloss": "on the first of …",
+      "cells": [
+        {
+          "label": "styczeń",
+          "accepted": [
+            "stycznia",
+            "pierwszego stycznia"
+          ]
+        },
+        {
+          "label": "luty",
+          "accepted": [
+            "lutego",
+            "pierwszego lutego"
+          ]
+        },
+        {
+          "label": "marzec",
+          "accepted": [
+            "marca",
+            "pierwszego marca"
+          ]
+        },
+        {
+          "label": "kwiecień",
+          "accepted": [
+            "kwietnia",
+            "pierwszego kwietnia"
+          ]
+        },
+        {
+          "label": "wrzesień",
+          "accepted": [
+            "września",
+            "pierwszego września"
+          ]
+        },
+        {
+          "label": "grudzień",
+          "accepted": [
+            "grudnia",
+            "pierwszego grudnia"
+          ]
+        }
+      ],
+      "explanation": "Most months take -a, often losing an e (marzec → marca, wrzesień → września); luty is an adjective: lutego."
+    },
+    {
+      "id": "b1-cases-dates-numerals-1-10",
+      "type": "match",
+      "tags": [
+        "numerals",
+        "collective",
+        "masculine-personal"
+      ],
+      "mode": "translation",
+      "prompt": "Match the English with the Polish.",
+      "pairs": [
+        [
+          "two children",
+          "dwoje dzieci"
+        ],
+        [
+          "two brothers",
+          "dwóch braci"
+        ],
+        [
+          "two sisters",
+          "dwie siostry"
+        ],
+        [
+          "two cats",
+          "dwa koty"
+        ],
+        [
+          "five doctors (men)",
+          "pięciu lekarzy"
+        ]
+      ],
+      "explanation": "Children: dwoje. Men: dwóch, pięciu + genitive plural. Women: dwie. Things and animals: dwa."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-functions-complaints-problems",
+  "topic": "b1-functions-complaints-problems",
+  "level": "B1",
+  "title": "Stop: complaints and misunderstandings",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-functions-complaints-problems-q1",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "Your new kettle doesn't work. At the shop you say (a woman speaking):",
+      "options": [
+        "Chciałabym złożyć reklamę.",
+        "Chciałabym złożyć reklamację.",
+        "Chciałabym zrobić skargę.",
+        "Chciałabym oddać reklamę."
+      ],
+      "correct": 1,
+      "explanation": "A complaint about faulty goods is a reklamacja: złożyć reklamację.",
+      "optionNotes": [
+        "Reklama is an advert.",
+        null,
+        "Skarga is about people's behaviour, and its verb is złożyć, not zrobić.",
+        "Reklama is an advert, and oddać means \"give back\"."
+      ]
+    },
+    {
+      "id": "b1-functions-complaints-problems-q2",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "The shop assistant wants to exchange the kettle, but you want a refund. You say:",
+      "options": [
+        "Chyba zaszło nieporozumienie. Chodzi mi o zwrot pieniędzy.",
+        "Znaczę zwrot pieniędzy.",
+        "Chcę zwrócić pieniądze.",
+        "Chyba zaszło nieporozumienie. Znaczę, że chcę pieniądze."
+      ],
+      "correct": 0,
+      "explanation": "Clear up the misunderstanding with Chyba zaszło nieporozumienie and say what you mean with chodzi mi o + accusative.",
+      "optionNotes": [
+        null,
+        "Znaczyć is only for words (Co to znaczy?); \"I mean\" is chodzi mi o.",
+        "Zwrócić means \"give back\": you would be returning the money yourself.",
+        "Znaczyć is only for words; \"I mean\" is chodzi mi o to, że…"
+      ]
+    },
+    {
+      "id": "b1-functions-complaints-problems-q3",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Mój laptop jest ___. Nie mogę go włączyć. (My laptop is broken. I can't turn it on.)",
+      "options": [
+        "złamany",
+        "pęknięty",
+        "chory",
+        "zepsuty"
+      ],
+      "correct": 3,
+      "explanation": "A machine that does not work is zepsuty.",
+      "optionNotes": [
+        "Złamany is for bones and sticks.",
+        "Pęknięty means \"cracked\": the screen can be cracked and still work.",
+        "Chory is for people: ill.",
+        null
+      ]
+    },
+    {
+      "id": "b1-functions-complaints-problems-q4",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "The waiter brought fish, but you meant chicken. You say (a man speaking):",
+      "options": [
+        "Nie to znaczyłem.",
+        "Nie to miałem na myśli.",
+        "Nie to miałem w myśli.",
+        "Nie to myślałem na myśli."
+      ],
+      "correct": 1,
+      "explanation": "\"That's not what I meant\" is Nie to miałem na myśli (mieć na myśli: to mean, to have in mind).",
+      "optionNotes": [
+        "Znaczyć is only for words.",
+        null,
+        "The fixed phrase is na myśli.",
+        "The phrase uses mieć, not myśleć."
+      ]
+    }
+  ]
+}
