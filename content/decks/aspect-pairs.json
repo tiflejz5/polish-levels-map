@@ -2,7 +2,7 @@
   "version": 1,
   "id": "aspect-pairs",
   "title": "Aspect pairs",
-  "description": "Type the perfective partner, then choose the right verb of the pair in a sentence. A2 part: 40 of 60 cards; B1 adds the rest.",
+  "description": "Type the perfective partner, then choose the right verb of the pair in a sentence. 60 cards: 40 from A2, 20 from B1 (try or succeed, how long or how fast, \"ever\", after skończyć).",
   "level": "A2-B1",
   "cards": [
     {
@@ -560,6 +560,292 @@
       "hint": "I (a man) was writing (all day)",
       "en": "I was writing a report all day.",
       "level": "A2",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-041",
+      "type": "typed",
+      "front": "zamawiać (order) → the perfective partner",
+      "accepted": [
+        "zamówić"
+      ],
+      "back": "zamawiać / zamówić",
+      "example": "Zamówiliśmy pizzę.",
+      "exampleEn": "We've ordered pizza.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-042",
+      "type": "typed",
+      "front": "otwierać (open) → the perfective partner",
+      "accepted": [
+        "otworzyć"
+      ],
+      "back": "otwierać / otworzyć",
+      "example": "Otwórz okno, proszę.",
+      "exampleEn": "Open the window, please.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-043",
+      "type": "typed",
+      "front": "zapominać (forget) → the perfective partner",
+      "accepted": [
+        "zapomnieć"
+      ],
+      "back": "zapominać / zapomnieć",
+      "example": "Zapomniałam parasola!",
+      "exampleEn": "I've forgotten my umbrella!",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-044",
+      "type": "typed",
+      "front": "spotykać (meet) → the perfective partner",
+      "accepted": [
+        "spotkać"
+      ],
+      "back": "spotykać / spotkać",
+      "example": "Spotkałem Ewę w sklepie.",
+      "exampleEn": "I met Ewa in the shop.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-045",
+      "type": "typed",
+      "front": "pokazywać (show) → the perfective partner",
+      "accepted": [
+        "pokazać"
+      ],
+      "back": "pokazywać / pokazać",
+      "example": "Pokaż, co kupiłaś!",
+      "exampleEn": "Show me what you bought!",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-046",
+      "type": "typed",
+      "front": "odpowiadać (answer) → the perfective partner",
+      "accepted": [
+        "odpowiedzieć"
+      ],
+      "back": "odpowiadać / odpowiedzieć",
+      "example": "Nie odpowiedział na mój e-mail.",
+      "exampleEn": "He didn't answer my email.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-047",
+      "type": "typed",
+      "front": "sprzedawać (sell) → the perfective partner",
+      "accepted": [
+        "sprzedać"
+      ],
+      "back": "sprzedawać / sprzedać",
+      "example": "Pan Leszek sprzedał samochód.",
+      "exampleEn": "Mr Leszek has sold his car.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-048",
+      "type": "typed",
+      "front": "zdawać (take an exam) → the perfective partner",
+      "accepted": [
+        "zdać"
+      ],
+      "back": "zdawać / zdać",
+      "note": "The perfective means \"pass\".",
+      "example": "Zdałam egzamin!",
+      "exampleEn": "I've passed the exam!",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-049",
+      "type": "typed",
+      "front": "kłaść (put down) → the perfective partner",
+      "accepted": [
+        "położyć"
+      ],
+      "back": "kłaść / położyć",
+      "example": "Położyłem klucze na stole.",
+      "exampleEn": "I put the keys on the table.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-050",
+      "type": "typed",
+      "front": "siadać (sit down) → the perfective partner",
+      "accepted": [
+        "usiąść"
+      ],
+      "back": "siadać / usiąść",
+      "example": "Niech pan usiądzie.",
+      "exampleEn": "Do sit down, sir.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "pairs"
+      ]
+    },
+    {
+      "id": "aspect-pairs-051",
+      "type": "cloze",
+      "text": "Michał cztery razy {{zdawał}} (zdawać / zdać) egzamin na prawo jazdy.",
+      "hint": "took (four times)",
+      "en": "Michał took his driving test four times.",
+      "note": "Trying is imperfective; succeeding is perfective.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-052",
+      "type": "cloze",
+      "text": "W końcu Michał {{zdał}} (zdawać / zdać) egzamin na prawo jazdy.",
+      "hint": "passed",
+      "en": "In the end Michał passed his driving test.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-053",
+      "type": "cloze",
+      "text": "{{Napisałam}} (pisać / napisać) ten e-mail w dziesięć minut.",
+      "hint": "I wrote (a woman, done in ten minutes)",
+      "en": "I wrote that email in ten minutes.",
+      "note": "w + time = how fast: perfective; przez + time = how long: imperfective.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-054",
+      "type": "cloze",
+      "text": "Skończyłem {{pisać}} (pisać / napisać) raport.",
+      "hint": "writing",
+      "en": "I've finished writing the report.",
+      "note": "After zacząć, skończyć, przestać: always the imperfective infinitive.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-055",
+      "type": "cloze",
+      "text": "Kasia przestała {{pić}} (pić / wypić) kawę.",
+      "hint": "drinking",
+      "en": "Kasia has stopped drinking coffee.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-056",
+      "type": "cloze",
+      "text": "{{Jadłeś}} (jeść / zjeść) kiedyś bigos?",
+      "hint": "Have you (a man) ever eaten",
+      "en": "Have you ever eaten bigos?",
+      "note": "\"Have you ever…?\" takes the imperfective.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-057",
+      "type": "cloze",
+      "text": "Nie {{czytałam}} (czytać / przeczytać) tej książki, nie wiem, o czym jest.",
+      "hint": "I (a woman) haven't read (at all)",
+      "en": "I haven't read that book, I don't know what it's about.",
+      "note": "\"Not at all\" is imperfective; nie przeczytałam = I didn't finish it.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-058",
+      "type": "cloze",
+      "text": "Zwykle {{zamawiamy}} (zamawiać / zamówić) pizzę w tej pizzerii.",
+      "hint": "we (usually) order",
+      "en": "We usually order pizza from this pizzeria.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-059",
+      "type": "cloze",
+      "text": "Codziennie rano {{otwieram}} (otwierać / otworzyć) okno.",
+      "hint": "I open (every morning)",
+      "en": "I open the window every morning.",
+      "level": "B1",
+      "tags": [
+        "aspect",
+        "choice"
+      ]
+    },
+    {
+      "id": "aspect-pairs-060",
+      "type": "cloze",
+      "text": "Od jutra będę {{wstawać|wstawał|wstawała}} (wstawać / wstać) o szóstej.",
+      "hint": "get up (regularly, from tomorrow)",
+      "en": "From tomorrow I'm going to get up at six.",
+      "level": "B1",
       "tags": [
         "aspect",
         "choice"

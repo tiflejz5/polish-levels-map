@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "id": "connectors",
+  "title": "Linking words",
+  "description": "The small words that hold sentences together: because, so, that's why, if, whether, in order to. B1 part: 15 of 30 cards; B2 and C1 add the formal ones.",
+  "level": "B1-C1",
+  "cards": [
+    {
+      "id": "connectors-001",
+      "type": "cloze",
+      "text": "Zostaliśmy w domu, {{bo|ponieważ|gdyż}} padało.",
+      "hint": "because",
+      "en": "We stayed at home because it was raining.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "cause"
+      ]
+    },
+    {
+      "id": "connectors-002",
+      "type": "cloze",
+      "text": "{{Ponieważ}} padało, zostaliśmy w domu.",
+      "hint": "Because (at the start of a sentence)",
+      "en": "Because it was raining, we stayed at home.",
+      "note": "ponieważ can start a sentence; in careful writing bo cannot.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "cause"
+      ]
+    },
+    {
+      "id": "connectors-003",
+      "type": "cloze",
+      "text": "Zaczęło padać, {{więc|dlatego|zatem}} wróciliśmy do domu.",
+      "hint": "so",
+      "en": "It started to rain, so we went back home.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "result"
+      ]
+    },
+    {
+      "id": "connectors-004",
+      "type": "cloze",
+      "text": "Jestem zmęczona. {{Dlatego|Z tego powodu}} nie idę na imprezę.",
+      "hint": "That's why",
+      "en": "I'm tired. That's why I'm not going to the party.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "result"
+      ]
+    },
+    {
+      "id": "connectors-005",
+      "type": "cloze",
+      "text": "{{Z jednej strony}} to drogie, z drugiej strony bardzo wygodne.",
+      "hint": "On the one hand",
+      "en": "On the one hand it's expensive, on the other it's very comfortable.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "opinion"
+      ]
+    },
+    {
+      "id": "connectors-006",
+      "type": "cloze",
+      "text": "Nie chcę iść do kina. {{Poza tym|Oprócz tego|Zresztą}} nie mam czasu.",
+      "hint": "Besides",
+      "en": "I don't want to go to the cinema. Besides, I haven't got time.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "adding"
+      ]
+    },
+    {
+      "id": "connectors-007",
+      "type": "cloze",
+      "text": "{{Po pierwsze}}, film jest za długi. Po drugie, jest nudny.",
+      "hint": "Firstly",
+      "en": "Firstly, the film is too long. Secondly, it's boring.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "opinion"
+      ]
+    },
+    {
+      "id": "connectors-008",
+      "type": "cloze",
+      "text": "{{Najpierw}} zjem śniadanie, potem pójdę na spacer.",
+      "hint": "First",
+      "en": "First I'll have breakfast, then I'll go for a walk.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "sequence"
+      ]
+    },
+    {
+      "id": "connectors-009",
+      "type": "cloze",
+      "text": "{{Okazało się}}, że klucze były w drzwiach.",
+      "hint": "It turned out",
+      "en": "It turned out that the keys were in the door.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "story"
+      ]
+    },
+    {
+      "id": "connectors-010",
+      "type": "cloze",
+      "text": "{{Na szczęście}} nikomu nic się nie stało.",
+      "hint": "Luckily",
+      "en": "Luckily nobody was hurt.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "story"
+      ]
+    },
+    {
+      "id": "connectors-011",
+      "type": "cloze",
+      "text": "Uczę się polskiego, {{żeby|aby|by}} rozmawiać z teściową.",
+      "hint": "(in order) to",
+      "en": "I'm learning Polish to talk to my mother-in-law.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "purpose"
+      ]
+    },
+    {
+      "id": "connectors-012",
+      "type": "cloze",
+      "text": "Powiedział, {{że}} jest zmęczony.",
+      "hint": "that",
+      "en": "He said he was tired.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "reporting"
+      ]
+    },
+    {
+      "id": "connectors-013",
+      "type": "cloze",
+      "text": "Zapytała, {{czy}} mam czas.",
+      "hint": "if, whether",
+      "en": "She asked if I had time.",
+      "note": "Not jeśli: that is only for conditions.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "reporting"
+      ]
+    },
+    {
+      "id": "connectors-014",
+      "type": "cloze",
+      "text": "{{Jeśli|Jeżeli|Jak}} będzie ładnie, pojedziemy nad jezioro.",
+      "hint": "If (a real condition)",
+      "en": "If the weather's nice, we'll go to the lake.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "condition"
+      ]
+    },
+    {
+      "id": "connectors-015",
+      "type": "cloze",
+      "text": "{{Gdyby}} nie deszcz, poszlibyśmy na spacer.",
+      "hint": "If (it weren't for)",
+      "en": "If it weren't for the rain, we'd go for a walk.",
+      "level": "B1",
+      "tags": [
+        "connectors",
+        "condition"
+      ]
+    }
+  ]
+}

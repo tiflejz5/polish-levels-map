@@ -267,6 +267,35 @@
         "a2-verbs-modals-necessity",
         "a2-verbs-imperative-basics"
       ]
+    },
+    {
+      "id": "mix-b1-verbs",
+      "title": "B1 verbs in one go",
+      "description": "Aspect choices, how the pairs are formed, commands with niech, the conditional and the prefixed verbs of motion, mixed.",
+      "level": "B1",
+      "count": 20,
+      "mode": "learn",
+      "topics": [
+        "b1-verbs-aspect-choice",
+        "b1-verbs-aspect-formation",
+        "b1-verbs-imperative-aspect",
+        "b1-verbs-conditional-mood",
+        "b1-verbs-motion-prefixes"
+      ]
+    },
+    {
+      "id": "mix-b1-linking",
+      "title": "Joining sentences at B1",
+      "description": "jeśli or gdyby, że or żeby, który in every case, and reported statements, questions and requests, side by side.",
+      "level": "B1",
+      "count": 20,
+      "mode": "learn",
+      "topics": [
+        "b1-grammar-conditionals-jesli-gdyby",
+        "b1-grammar-zeby-clauses",
+        "b1-grammar-relative-clauses",
+        "b1-grammar-reported-speech"
+      ]
     }
   ]
 }

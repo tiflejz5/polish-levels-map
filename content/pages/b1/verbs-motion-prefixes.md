@@ -8,7 +8,7 @@ summary: przyjść, wyjść, wejść, dojść, przejść, odejść and przyjecha
 
 # Prefixed verbs of motion: come, leave, enter, cross
 
-English adds a little word after "go": go **in**, go **out**, come **back**, go **across**. Polish puts the direction in front, as a **prefix**: *wejść* (go in), *wyjść* (go out), *przejść* (go across). The prefix goes on *iść* (on foot) or *jechać* (by vehicle), so the choice from [[a1-verbs-going-isc-jechac]] stays: *wyjść z domu* (leave the house on foot) but *wyjechać z miasta* (leave town). A prefixed verb is **perfective**. Its imperfective partner is built on *chodzić* and *jeździć*: *wychodzić, wyjeżdżać*.
+English adds a little word after "go": go **in**, go **out**, come **back**, go **across**. Polish puts the direction in front, as a **prefix**: *wejść* (go in), *wyjść* (go out), *przejść* (go across). The prefix goes on *iść* (on foot) or *jechać* (by vehicle), so the choice from [[a1-verbs-going-isc-jechac]] stays: *wyjść z domu* (leave the house on foot) but *wyjechać z miasta* (leave town). A prefixed verb is **perfective**. Its imperfective partner ends in *-chodzić* and *-jeżdżać*: *wychodzić, wyjeżdżać*.
 
 ## How it works
 

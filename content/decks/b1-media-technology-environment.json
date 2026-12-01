@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "id": "b1-media-technology-environment",
+  "title": "Media, technology and the environment",
+  "description": "The news, social media, files and passwords, rubbish and recycling, with the small words around them: w internecie, w telewizji.",
+  "level": "B1",
+  "cards": [
+    {
+      "id": "b1-media-technology-environment-001",
+      "type": "typed",
+      "front": "the news (on TV, radio)",
+      "accepted": [
+        "wiadomości",
+        "serwis informacyjny"
+      ],
+      "back": "wiadomości (pl)",
+      "note": "One message is wiadomość (f).",
+      "example": "Wiadomości są o ósmej.",
+      "exampleEn": "The news is at eight.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-002",
+      "type": "typed",
+      "front": "newspaper",
+      "accepted": [
+        "gazeta"
+      ],
+      "back": "gazeta (f)",
+      "example": "Tata czyta gazetę przy śniadaniu.",
+      "exampleEn": "Dad reads the paper over breakfast.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-003",
+      "type": "typed",
+      "front": "journalist (a woman)",
+      "accepted": [
+        "dziennikarka"
+      ],
+      "back": "dziennikarka (f) / dziennikarz (m)",
+      "example": "Moja siostra jest dziennikarką.",
+      "exampleEn": "My sister is a journalist.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-004",
+      "type": "typed",
+      "front": "advert, advertising",
+      "accepted": [
+        "reklama"
+      ],
+      "back": "reklama (f)",
+      "note": "A complaint about goods is reklamacja.",
+      "example": "Nie lubię reklam w telewizji.",
+      "exampleEn": "I don't like adverts on TV.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-005",
+      "type": "typed",
+      "front": "TV series",
+      "accepted": [
+        "serial"
+      ],
+      "back": "serial (m)",
+      "note": "seria is a series of things.",
+      "example": "Oglądam nowy serial.",
+      "exampleEn": "I'm watching a new series.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-006",
+      "type": "typed",
+      "front": "social media",
+      "accepted": [
+        "media społecznościowe"
+      ],
+      "back": "media społecznościowe (pl)",
+      "example": "Nie mam czasu na media społecznościowe.",
+      "exampleEn": "I've no time for social media.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-007",
+      "type": "typed",
+      "front": "to share (a post, a file)",
+      "accepted": [
+        "udostępniać",
+        "udostępnić"
+      ],
+      "back": "udostępniać / udostępnić",
+      "example": "Udostępniłem twój wpis.",
+      "exampleEn": "I've shared your post.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-008",
+      "type": "typed",
+      "front": "website",
+      "accepted": [
+        "strona internetowa",
+        "strona",
+        "strona www"
+      ],
+      "back": "strona (f) internetowa",
+      "example": "Sprawdź godziny otwarcia na stronie internetowej.",
+      "exampleEn": "Check the opening hours on the website.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-009",
+      "type": "typed",
+      "front": "password",
+      "accepted": [
+        "hasło"
+      ],
+      "back": "hasło (n)",
+      "example": "Zapomniałam hasła.",
+      "exampleEn": "I've forgotten my password.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-010",
+      "type": "typed",
+      "front": "to log in",
+      "accepted": [
+        "logować się",
+        "zalogować się"
+      ],
+      "back": "logować się / zalogować się",
+      "example": "Nie mogę się zalogować.",
+      "exampleEn": "I can't log in.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-011",
+      "type": "typed",
+      "front": "file (on a computer)",
+      "accepted": [
+        "plik"
+      ],
+      "back": "plik (m)",
+      "example": "Wyślij mi ten plik.",
+      "exampleEn": "Send me that file.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-012",
+      "type": "typed",
+      "front": "to download",
+      "accepted": [
+        "ściągać",
+        "ściągnąć",
+        "pobierać",
+        "pobrać"
+      ],
+      "back": "ściągać / ściągnąć, pobierać / pobrać",
+      "note": "ściągać is everyday; pobierać is on buttons and in instructions.",
+      "example": "Pobierz aplikację.",
+      "exampleEn": "Download the app.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-013",
+      "type": "typed",
+      "front": "to delete",
+      "accepted": [
+        "usuwać",
+        "usunąć",
+        "kasować",
+        "skasować"
+      ],
+      "back": "usuwać / usunąć",
+      "example": "Usunąłem to zdjęcie.",
+      "exampleEn": "I've deleted that photo.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-014",
+      "type": "typed",
+      "front": "charger",
+      "accepted": [
+        "ładowarka"
+      ],
+      "back": "ładowarka (f)",
+      "example": "Masz ładowarkę?",
+      "exampleEn": "Have you got a charger?",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-015",
+      "type": "typed",
+      "front": "(phone) signal",
+      "accepted": [
+        "zasięg",
+        "sygnał"
+      ],
+      "back": "zasięg (m)",
+      "example": "Tutaj nie ma zasięgu.",
+      "exampleEn": "There's no signal here.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-016",
+      "type": "typed",
+      "front": "printer",
+      "accepted": [
+        "drukarka"
+      ],
+      "back": "drukarka (f)",
+      "example": "Drukarka znowu nie działa.",
+      "exampleEn": "The printer isn't working again.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-017",
+      "type": "typed",
+      "front": "the environment",
+      "accepted": [
+        "środowisko",
+        "środowisko naturalne"
+      ],
+      "back": "środowisko (n)",
+      "example": "Musimy dbać o środowisko.",
+      "exampleEn": "We must look after the environment.",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-018",
+      "type": "typed",
+      "front": "air pollution",
+      "accepted": [
+        "zanieczyszczenie powietrza"
+      ],
+      "back": "zanieczyszczenie (n) powietrza",
+      "example": "Zanieczyszczenie powietrza to duży problem.",
+      "exampleEn": "Air pollution is a big problem.",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-019",
+      "type": "typed",
+      "front": "rubbish, waste",
+      "accepted": [
+        "śmieci",
+        "odpady"
+      ],
+      "back": "śmieci (pl), odpady (pl)",
+      "example": "Kto wynosi śmieci?",
+      "exampleEn": "Who takes the rubbish out?",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-020",
+      "type": "typed",
+      "front": "drought",
+      "accepted": [
+        "susza"
+      ],
+      "back": "susza (f)",
+      "note": "A flood is powódź (f).",
+      "example": "Latem była susza.",
+      "exampleEn": "There was a drought in the summer.",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-021",
+      "type": "cloze",
+      "text": "Przeczytałam o tym w {{internecie}} (internet).",
+      "hint": "on the internet",
+      "en": "I read about it on the internet.",
+      "note": "The internet takes w: w internecie.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-022",
+      "type": "cloze",
+      "text": "Wieczorem oglądamy wiadomości w {{telewizji}} (telewizja).",
+      "hint": "on TV",
+      "en": "In the evening we watch the news on TV.",
+      "note": "telewizor is the set; programmes are w telewizji.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-023",
+      "type": "cloze",
+      "text": "Nie pamiętam {{hasła}} (hasło) do konta.",
+      "hint": "the password",
+      "en": "I don't remember the password for my account.",
+      "note": "After nie the object is in the genitive.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-024",
+      "type": "cloze",
+      "text": "{{Ściągnij|Pobierz}} ten plik i zapisz go na pulpicie.",
+      "hint": "Download (a command to a friend)",
+      "en": "Download this file and save it on the desktop.",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-025",
+      "type": "cloze",
+      "text": "Rozładował mi się {{telefon}}. Masz ładowarkę?",
+      "hint": "phone",
+      "en": "My phone has died. Have you got a charger?",
+      "level": "B1",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-026",
+      "type": "cloze",
+      "text": "W naszym bloku {{segregujemy}} (segregować) śmieci.",
+      "hint": "we sort",
+      "en": "In our block of flats we sort our rubbish.",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-027",
+      "type": "cloze",
+      "text": "Musimy {{oszczędzać|oszczędzić|zaoszczędzić}} energię.",
+      "hint": "save",
+      "en": "We must save energy.",
+      "note": "zapisać is \"save a file\"; saving energy or money is oszczędzać.",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-028",
+      "type": "cloze",
+      "text": "{{Zmiana}} klimatu to poważny problem.",
+      "hint": "change (climate change)",
+      "en": "Climate change is a serious problem.",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-029",
+      "type": "cloze",
+      "text": "Jeżdżę do pracy komunikacją {{miejską}} (miejski).",
+      "hint": "public (transport)",
+      "en": "I go to work by public transport.",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-030",
+      "type": "cloze",
+      "text": "{{Aktualnie|Obecnie}} pracuję w domu.",
+      "hint": "currently",
+      "en": "Currently I'm working from home.",
+      "note": "False friend: aktualnie is \"currently\"; \"actually\" is właściwie.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-031",
+      "type": "cloze",
+      "text": "Udostępniłem twój {{wpis|post}}.",
+      "hint": "post",
+      "en": "I've shared your post.",
+      "level": "B1",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-032",
+      "type": "cloze",
+      "text": "Nie {{marnuj}} (marnować) wody!",
+      "hint": "Don't waste (to a friend)",
+      "en": "Don't waste water!",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-media-technology-environment-033",
+      "type": "cloze",
+      "text": "Zimą w Krakowie często jest {{smog}}.",
+      "hint": "smog",
+      "en": "In winter there's often smog in Kraków.",
+      "level": "B1",
+      "tags": [
+        "environment"
+      ]
+    }
+  ]
+}

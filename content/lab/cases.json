@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Level extras A1 wrote the five A1 cases; A2 extras added the dative card and the A2 uses (plural, about / after, interests, where with przed, za, nad, pod). The vocative comes with B1 (spec 08 §4).",
+  "note": "Level extras A1 wrote the five A1 cases; A2 extras added the dative card and the A2 uses (plural, about / after, interests, where with przed, za, nad, pod). B1 extras added the vocative card and completed the trigger lists (verbs with their cases, where to / where / where from, dates and counting people). B2 adds numerals and irregular nouns (spec 08 §4).",
   "cases": [
     {
       "id": "nominative",
@@ -34,6 +34,11 @@
           "label": "Plural: men vs everyone and everything else",
           "pl": "Moi koledzy są mili, a te książki są nowe.",
           "en": "My colleagues are nice, and these books are new."
+        },
+        {
+          "label": "Today's date",
+          "pl": "Dziś jest piąty maja.",
+          "en": "Today is the fifth of May."
         }
       ],
       "triggers": {
@@ -44,7 +49,10 @@
         ],
         "other": [
           "to jest",
-          "to są"
+          "to są",
+          "the date today: Dziś jest pierwszy maja.",
+          "pracować jako + noun (Pracuję jako kelner.)",
+          "Gdyby nie + noun (Gdyby nie ty, …)"
         ]
       },
       "endings": {
@@ -86,7 +94,8 @@
       ],
       "topicIds": [
         "a1-cases-nominative",
-        "a2-cases-nominative-plural"
+        "a2-cases-nominative-plural",
+        "b1-cases-dates-numerals"
       ],
       "setTags": [
         "nominative"
@@ -129,6 +138,21 @@
           "label": "Next to, opposite, near",
           "pl": "Poczta jest obok banku.",
           "en": "The post office is next to the bank."
+        },
+        {
+          "label": "Where from: z / ze, znad, od",
+          "pl": "Właśnie wracam ze sklepu.",
+          "en": "I'm just coming back from the shop."
+        },
+        {
+          "label": "On a date",
+          "pl": "Przyjadę piątego maja.",
+          "en": "I'll come on the fifth of May."
+        },
+        {
+          "label": "Counting men and children",
+          "pl": "Mam dwóch braci.",
+          "en": "I have two brothers."
         }
       ],
       "triggers": {
@@ -143,7 +167,11 @@
           "koło",
           "naprzeciwko",
           "blisko",
-          "niedaleko"
+          "niedaleko",
+          "z / ze (where from: z poczty, ze sklepu)",
+          "znad (from the seaside, a lake)",
+          "spod (from under, from near: spod domu)",
+          "według (według mnie)"
         ],
         "verbs": [
           "szukać",
@@ -151,7 +179,11 @@
           "używać",
           "bać się",
           "potrzebować",
-          "uczyć się (Uczę się polskiego)"
+          "uczyć się (Uczę się polskiego)",
+          "życzyć (Życzę ci szczęścia.)",
+          "zapomnieć (Zapomniałam parasola.)",
+          "cieszyć się z",
+          "być dumnym z"
         ],
         "other": [
           "nie ma",
@@ -161,7 +193,13 @@
           "kilka",
           "pięć i więcej",
           "ile?",
-          "nie wolno, nie można + object"
+          "nie wolno, nie można + object",
+          "dates: pierwszego maja (on the first of May)",
+          "dwóch, trzech, pięciu + men (dwóch braci)",
+          "dwoje, troje + children (dwoje dzieci)",
+          "nikogo, niczego, żadnego after nie",
+          "coś, nic + adjective (coś słodkiego)",
+          "do + verbal noun: płyn do mycia naczyń"
         ]
       },
       "endings": {
@@ -191,7 +229,9 @@
         "Masculine people and animals that end in a consonant always take -a (brata, kota). For things it is -a or -u, and you learn them in pairs (dom – domu, chleb – chleba).",
         "After nie only an object that would be in the accusative changes. The subject stays in the nominative (Kawa nie jest droga), and other cases stay too (Nie pomagam mamie).",
         "After dużo, kilka, ile? and 5+ the noun is genitive plural and the verb is singular: Było dużo ludzi, not Były dużo ludzie.",
-        "Feminine and neuter nouns usually lose their last vowel, often with an e added: minuta → minut, piwo → piw, książka → książek. Not książków."
+        "Feminine and neuter nouns usually lose their last vowel, often with an e added: minuta → minut, piwo → piw, książka → książek. Not książków.",
+        "Places take z for \"from\", people take od: Wracam z lekarza ✗ → Wracam od lekarza ✓, Wracam ze sklepu ✓.",
+        "Men are counted with dwóch, pięciu + genitive plural: Mam dwa bracia ✗ → Mam dwóch braci ✓."
       ],
       "contrasts": [
         {
@@ -213,7 +253,11 @@
       ],
       "topicIds": [
         "a1-cases-genitive-basics",
-        "a2-cases-genitive-plural-quantities"
+        "a2-cases-genitive-plural-quantities",
+        "b1-cases-prepositions-motion-location",
+        "b1-cases-verb-government",
+        "b1-cases-dates-numerals",
+        "b1-grammar-indefinite-negative-pronouns"
       ],
       "setTags": [
         "genitive"
@@ -251,6 +295,11 @@
           "label": "pasować: it suits someone",
           "pl": "Ten kolor ci pasuje.",
           "en": "This colour suits you."
+        },
+        {
+          "label": "Trust, believe, disturb, taste good",
+          "pl": "Babcia nie ufa bankom.",
+          "en": "Grandma doesn't trust banks."
         }
       ],
       "triggers": {
@@ -263,7 +312,13 @@
           "pomagać / pomóc",
           "dziękować / podziękować",
           "podobać się",
-          "pasować (komuś)"
+          "pasować (komuś)",
+          "ufać / zaufać",
+          "wierzyć",
+          "przeszkadzać",
+          "smakować (Smakuje ci zupa?)",
+          "radzić / poradzić (Radzę ci odpocząć.)",
+          "życzyć (komu?)"
         ],
         "other": [
           "jest mi zimno / ciepło / smutno",
@@ -297,7 +352,8 @@
         "English says \"to Mum\"; Polish has no preposition here: Daję prezent do mamy ✗ → Daję mamie prezent ✓. do means \"to a place\".",
         "pomagać and dziękować take the dative, not the accusative: Pomagam brata ✗ → Pomagam bratu ✓, Dziękuję pana ✗ → Dziękuję panu ✓.",
         "With podobać się the thing you like is the subject and you are in the dative: Ja podobam ten film ✗ → Ten film mi się podoba ✓.",
-        "How you feel is jest + dative + an adverb: Jestem zimny ✗ → Jest mi zimno ✓."
+        "How you feel is jest + dative + an adverb: Jestem zimny ✗ → Jest mi zimno ✓.",
+        "radzić takes the dative: Radzę cię odpocząć ✗ → Radzę ci odpocząć ✓."
       ],
       "contrasts": [
         {
@@ -319,7 +375,8 @@
       ],
       "topicIds": [
         "a2-cases-dative",
-        "a2-grammar-pronouns-in-cases"
+        "a2-grammar-pronouns-in-cases",
+        "b1-cases-verb-government"
       ],
       "setTags": [
         "dative"
@@ -372,6 +429,26 @@
           "label": "The person something hurts",
           "pl": "Boli mnie głowa.",
           "en": "I have a headache."
+        },
+        {
+          "label": "Where to, by the water and in the mountains",
+          "pl": "Latem jeździmy nad morze.",
+          "en": "In summer we go to the seaside."
+        },
+        {
+          "label": "Verb + na or o",
+          "pl": "Czekam na autobus.",
+          "en": "I'm waiting for the bus."
+        },
+        {
+          "label": "The doer in the passive: przez",
+          "pl": "Dom został zbudowany przez mojego dziadka.",
+          "en": "The house was built by my grandfather."
+        },
+        {
+          "label": "After an impersonal form",
+          "pl": "Otwarto nową szkołę.",
+          "en": "A new school has been opened."
         }
       ],
       "triggers": {
@@ -382,7 +459,13 @@
           "za (in … time)",
           "o (prosić o, pytać o)",
           "na (how long, what for: na trzy noce, coś na kaszel, ochota na)",
-          "w (games: grać w tenisa)"
+          "w (games: grać w tenisa)",
+          "nad, pod (where to: nad morze, pod dom)",
+          "w (where to: w góry)",
+          "na (czekać na, patrzeć na, zły na)",
+          "o (martwić się o, dbać o)",
+          "przez (the doer in the passive)",
+          "za (wyjść za mąż za)"
         ],
         "verbs": [
           "mieć",
@@ -395,9 +478,16 @@
           "kupować",
           "kochać",
           "odwiedzać",
-          "boleć (Boli mnie głowa)"
+          "boleć (Boli mnie głowa)",
+          "czekać na",
+          "patrzeć na",
+          "martwić się o",
+          "zgadzać się na"
         ],
-        "other": []
+        "other": [
+          "the -no / -to form: Zbudowano most.",
+          "się + verb: Zupę je się łyżką."
+        ]
       },
       "endings": {
         "singular": {
@@ -428,7 +518,9 @@
         "Masculine people and animals take -a, like the genitive: Mam brata, Mam psa. Things do not change: Mam dom.",
         "After nie the object switches to the genitive: Mam czas. → Nie mam czasu.",
         "Going into a building or a town takes do + genitive, not w + accusative: Idę do szkoły, not Idę w szkołę.",
-        "In the plural only men change: Znam te studenty ✗ → Znam tych studentów ✓. Animals are like things: Lubię psy, not Lubię psów."
+        "In the plural only men change: Znam te studenty ✗ → Znam tych studentów ✓. Animals are like things: Lubię psy, not Lubię psów.",
+        "\"Wait for\" needs na: Czekam autobus ✗ → Czekam na autobus ✓.",
+        "martwić się o takes the accusative: Martwię się o tobie ✗ → Martwię się o ciebie ✓."
       ],
       "contrasts": [
         {
@@ -458,7 +550,10 @@
       ],
       "topicIds": [
         "a1-cases-accusative",
-        "a2-cases-accusative-plural"
+        "a2-cases-accusative-plural",
+        "b1-cases-prepositions-motion-location",
+        "b1-cases-verb-government",
+        "b1-grammar-impersonal-constructions"
       ],
       "setTags": [
         "accusative"
@@ -511,6 +606,21 @@
           "label": "Jobs in the plural, after być",
           "pl": "Moi rodzice są nauczycielami.",
           "en": "My parents are teachers."
+        },
+        {
+          "label": "Looking after, dealing with",
+          "pl": "Opiekuję się babcią.",
+          "en": "I take care of Grandma."
+        },
+        {
+          "label": "Become: zostać",
+          "pl": "Chcę zostać lekarzem.",
+          "en": "I want to become a doctor."
+        },
+        {
+          "label": "By the water: nad",
+          "pl": "Mieszkamy nad jeziorem.",
+          "en": "We live by a lake."
         }
       ],
       "triggers": {
@@ -525,7 +635,14 @@
         "verbs": [
           "być + noun (a job, a nationality, a role)",
           "interesować się",
-          "spotykać się z"
+          "spotykać się z",
+          "zajmować się",
+          "opiekować się",
+          "zostać (become)",
+          "tęsknić za",
+          "żenić się z",
+          "zgadzać się z",
+          "kłócić się z"
         ],
         "other": [
           "transport: autobusem, pociągiem, samochodem",
@@ -560,7 +677,8 @@
         "After to jest the noun stays in the nominative: To jest student. But: On jest studentem.",
         "\"By bus\" has no preposition: Jadę z autobusem ✗ → Jadę autobusem ✓. z autobusem means \"together with a bus\".",
         "\"Interested in\" is one verb with się, not a copy of English: Jestem zainteresowany w historii ✗ → Interesuję się historią ✓.",
-        "The plural ending is -ami for almost every noun: z kolegami, z koleżankami. Learn the few in -mi: z ludźmi, z dziećmi, z przyjaciółmi."
+        "The plural ending is -ami for almost every noun: z kolegami, z koleżankami. Learn the few in -mi: z ludźmi, z dziećmi, z przyjaciółmi.",
+        "tęsknić takes za + instrumental: Tęsknię cię ✗ → Tęsknię za tobą ✓."
       ],
       "contrasts": [
         {
@@ -582,7 +700,9 @@
       ],
       "topicIds": [
         "a1-cases-instrumental-identity",
-        "a2-cases-instrumental-full"
+        "a2-cases-instrumental-full",
+        "b1-cases-verb-government",
+        "b1-cases-prepositions-motion-location"
       ],
       "setTags": [
         "instrumental"
@@ -640,6 +760,16 @@
           "label": "Plural: -ach for every gender",
           "pl": "W małych miastach jest spokojnie.",
           "en": "It's quiet in small towns."
+        },
+        {
+          "label": "A year: w … roku",
+          "pl": "W dwa tysiące dwudziestym roku przeprowadziliśmy się do Poznania.",
+          "en": "In 2020 we moved to Poznań."
+        },
+        {
+          "label": "Dreaming and falling in love",
+          "pl": "Marzę o własnym domu.",
+          "en": "I dream of my own house."
         }
       ],
       "triggers": {
@@ -656,10 +786,15 @@
           "pracować w / na",
           "rozmawiać o, mówić o, myśleć o, pamiętać o",
           "grać na (instruments)",
-          "jeździć na (rowerze, nartach)"
+          "jeździć na (rowerze, nartach)",
+          "marzyć o",
+          "sądzić o (Co sądzisz o…?)",
+          "zakochać się w"
         ],
         "other": [
-          "Gdzie? (where?)"
+          "Gdzie? (where?)",
+          "a year: w dwa tysiące dwudziestym roku",
+          "na wsi (in the country)"
         ]
       },
       "endings": {
@@ -691,7 +826,8 @@
         "Some places take na, not w: na poczcie, na dworcu, na przystanku, na rynku, na lotnisku, na uniwersytecie.",
         "The locative says where you are, not where you go: Idę w sklepie ✗ → Idę do sklepu ✓.",
         "\"About\" after rozmawiać, mówić, myśleć takes the locative: Rozmawiamy o pracę ✗ → Rozmawiamy o pracy ✓. (o + accusative is for asking: pytać o drogę.)",
-        "The locative plural is -ach, the instrumental plural -ami: w sklepach, but z kolegami."
+        "The locative plural is -ach, the instrumental plural -ami: w sklepach, but z kolegami.",
+        "A year is an ordinal in the locative: w dwa tysiące dwadzieścia roku ✗ → w dwa tysiące dwudziestym roku ✓."
       ],
       "contrasts": [
         {
@@ -713,10 +849,119 @@
       ],
       "topicIds": [
         "a1-cases-locative-places",
-        "a2-cases-locative-full"
+        "a2-cases-locative-full",
+        "b1-cases-prepositions-motion-location",
+        "b1-cases-dates-numerals",
+        "b1-cases-verb-government"
       ],
       "setTags": [
         "locative"
+      ]
+    },
+    {
+      "id": "vocative",
+      "name": "Wołacz",
+      "nameEn": "Vocative",
+      "questions": "o!",
+      "level": "B1",
+      "summary": "The form for calling or addressing someone: Mamo! Panie Adamie! Kasiu! It also starts letters and emails: Szanowna Pani, Drogi Marku,",
+      "uses": [
+        {
+          "label": "Calling someone",
+          "pl": "Mamo, gdzie są moje klucze?",
+          "en": "Mum, where are my keys?"
+        },
+        {
+          "label": "Speaking to pan or pani with a name",
+          "pl": "Panie Adamie, ma pan chwilę?",
+          "en": "Mr Adam, have you got a moment?"
+        },
+        {
+          "label": "Speaking to someone with a title",
+          "pl": "Dziękuję, panie doktorze.",
+          "en": "Thank you, doctor."
+        },
+        {
+          "label": "The greeting of a letter or an email",
+          "pl": "Droga Aniu, dziękuję za list.",
+          "en": "Dear Ania, thank you for your letter."
+        },
+        {
+          "label": "Warmly, to family and friends",
+          "pl": "Kasiu, pomożesz mi?",
+          "en": "Kasia, will you help me?"
+        },
+        {
+          "label": "A group: the same as the nominative",
+          "pl": "Szanowni Państwo, witamy na pokładzie.",
+          "en": "Ladies and gentlemen, welcome aboard."
+        }
+      ],
+      "triggers": {
+        "prepositions": [],
+        "verbs": [],
+        "other": [
+          "calling someone: Mamo! Tato! Synu!",
+          "pan + name: Panie Adamie! · pani + name: Pani Ewo!",
+          "pan + title: Panie doktorze! · pani + title: Pani doktor!",
+          "letters: Szanowny Panie, Szanowna Pani, Szanowni Państwo, Drogi Marku, Droga Aniu"
+        ]
+      },
+      "endings": {
+        "singular": {
+          "masculine": "-e or -u, the same ending as the locative: Adamie, Piotrze, Pawle; Marku, Tomaszu, synu",
+          "masculine exceptions": "-e: pan → panie, ojciec → ojcze, chłopiec → chłopcze",
+          "masculine in -a": "-o: kolego",
+          "feminine in -a": "-o: mamo, Ewo, Agnieszko, Julio",
+          "soft short names in -sia, -nia, -cia, -dzia": "-u: Kasiu, Aniu, Zosiu, babciu, ciociu",
+          "pani, neuter": "no change: pani, kochanie, dziecko"
+        },
+        "plural": {
+          "masculine personal": "the same as the nominative: koledzy, Państwo",
+          "other": "the same as the nominative: dzieci, koleżanki"
+        },
+        "adjective": {
+          "singular": {
+            "masculine": "the nominative form: Drogi Marku, Szanowny Panie",
+            "feminine": "the nominative form: Droga Aniu, Szanowna Pani",
+            "neuter": "the nominative form: Kochane dziecko"
+          },
+          "plural": {
+            "masculine personal": "the nominative form: Szanowni Państwo, Drodzy koledzy",
+            "other": "the nominative form: Drogie koleżanki"
+          }
+        }
+      },
+      "traps": [
+        "English never changes a name when you speak to someone; Polish does: Dziękuję, pan doktor ✗ → Dziękuję, panie doktorze ✓. With pan both words change.",
+        "With pani only the name changes; a feminine title stays as it is: Pani profesoro ✗ → Pani profesor ✓.",
+        "The greeting of a letter takes the vocative: Szanowny Pan, ✗ → Szanowny Panie, ✓.",
+        "Soft short names in -sia, -nia take -u: Kasio ✗ → Kasiu ✓. Full names in -ia take -o: Julio, Mario.",
+        "A plain Pani! or Panie! to call a stranger sounds rude. Say Przepraszam pana / panią."
+      ],
+      "contrasts": [
+        {
+          "with": "nominative",
+          "rule": "Among friends the nominative is normal in speech; with pan, pani and in writing use the vocative.",
+          "examples": [
+            "Ania, chodź!",
+            "Pani Ewo, ma pani chwilę?"
+          ]
+        },
+        {
+          "with": "locative",
+          "rule": "A masculine noun usually has the same ending in the vocative as in the locative; only the question differs.",
+          "examples": [
+            "Rozmawiamy o Adamie.",
+            "Adamie, chodź tutaj!"
+          ]
+        }
+      ],
+      "topicIds": [
+        "b1-cases-vocative-address"
+      ],
+      "setTags": [
+        "vocative"
       ]
     }
   ]
