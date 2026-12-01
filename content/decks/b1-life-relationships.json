@@ -1,0 +1,485 @@
+{
+  "version": 1,
+  "id": "b1-life-relationships",
+  "title": "Life events and relationships",
+  "description": "Weddings, moving house, family and friends, and the feelings that go with them, each with its preposition: tęsknić za, zły na, dumny z.",
+  "level": "B1",
+  "cards": [
+    {
+      "id": "b1-life-relationships-001",
+      "type": "typed",
+      "front": "to be born",
+      "accepted": [
+        "urodzić się"
+      ],
+      "back": "urodzić się",
+      "example": "Urodziłam się w Lublinie.",
+      "exampleEn": "I was born in Lublin.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-002",
+      "type": "typed",
+      "front": "to grow up",
+      "accepted": [
+        "dorastać",
+        "dorosnąć",
+        "wychowywać się",
+        "wychować się"
+      ],
+      "back": "dorastać / dorosnąć",
+      "example": "Dorastałem na wsi.",
+      "exampleEn": "I grew up in the country.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-003",
+      "type": "typed",
+      "front": "to meet (someone for the first time)",
+      "accepted": [
+        "poznawać",
+        "poznać"
+      ],
+      "back": "poznawać / poznać kogoś",
+      "example": "Poznali się na studiach.",
+      "exampleEn": "They met at university.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-004",
+      "type": "typed",
+      "front": "to fall in love",
+      "accepted": [
+        "zakochiwać się",
+        "zakochać się"
+      ],
+      "back": "zakochiwać się / zakochać się w kimś",
+      "note": "w + locative: w kimś.",
+      "example": "Zakochała się w nim od razu.",
+      "exampleEn": "She fell in love with him at once.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-005",
+      "type": "typed",
+      "front": "to get engaged",
+      "accepted": [
+        "zaręczać się",
+        "zaręczyć się"
+      ],
+      "back": "zaręczać się / zaręczyć się",
+      "example": "Zaręczyli się w Paryżu.",
+      "exampleEn": "They got engaged in Paris.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-006",
+      "type": "typed",
+      "front": "to get married (a couple)",
+      "accepted": [
+        "brać ślub",
+        "wziąć ślub",
+        "pobierać się",
+        "pobrać się"
+      ],
+      "back": "brać / wziąć ślub",
+      "example": "Wzięli ślub w maju.",
+      "exampleEn": "They got married in May.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-007",
+      "type": "typed",
+      "front": "to marry (said of a man)",
+      "accepted": [
+        "żenić się",
+        "ożenić się"
+      ],
+      "back": "żenić się / ożenić się z kimś",
+      "note": "z + instrumental: z Martą.",
+      "example": "Piotr ożenił się z Martą.",
+      "exampleEn": "Piotr married Marta.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-008",
+      "type": "typed",
+      "front": "to marry (said of a woman)",
+      "accepted": [
+        "wychodzić za mąż",
+        "wyjść za mąż"
+      ],
+      "back": "wychodzić / wyjść za mąż za kogoś",
+      "note": "za + accusative: za Piotra.",
+      "example": "Marta wyszła za mąż za Piotra.",
+      "exampleEn": "Marta married Piotr.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-009",
+      "type": "typed",
+      "front": "to get divorced",
+      "accepted": [
+        "rozwodzić się",
+        "rozwieść się",
+        "brać rozwód",
+        "wziąć rozwód"
+      ],
+      "back": "rozwodzić się / rozwieść się",
+      "example": "Rozwiedli się po dziesięciu latach.",
+      "exampleEn": "They got divorced after ten years.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-010",
+      "type": "typed",
+      "front": "to break up, split up",
+      "accepted": [
+        "rozstawać się",
+        "rozstać się",
+        "rozchodzić się",
+        "rozejść się",
+        "zrywać",
+        "zerwać"
+      ],
+      "back": "rozstawać się / rozstać się z kimś",
+      "example": "Kasia rozstała się z chłopakiem.",
+      "exampleEn": "Kasia has split up with her boyfriend.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-011",
+      "type": "typed",
+      "front": "to move (house)",
+      "accepted": [
+        "przeprowadzać się",
+        "przeprowadzić się"
+      ],
+      "back": "przeprowadzać się / przeprowadzić się",
+      "example": "W zeszłym roku przeprowadziliśmy się do Wrocławia.",
+      "exampleEn": "Last year we moved to Wrocław.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-012",
+      "type": "typed",
+      "front": "to retire",
+      "accepted": [
+        "przechodzić na emeryturę",
+        "przejść na emeryturę"
+      ],
+      "back": "przechodzić / przejść na emeryturę",
+      "example": "Mój tata przeszedł na emeryturę.",
+      "exampleEn": "My dad has retired.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-013",
+      "type": "typed",
+      "front": "wedding party",
+      "accepted": [
+        "wesele"
+      ],
+      "back": "wesele (n)",
+      "note": "The ceremony is ślub (m).",
+      "example": "Na weselu tańczyliśmy do rana.",
+      "exampleEn": "We danced till morning at the wedding party.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-014",
+      "type": "typed",
+      "front": "funeral",
+      "accepted": [
+        "pogrzeb"
+      ],
+      "back": "pogrzeb (m)",
+      "example": "Pogrzeb jest w piątek.",
+      "exampleEn": "The funeral is on Friday.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-015",
+      "type": "typed",
+      "front": "fiancé (husband-to-be)",
+      "accepted": [
+        "narzeczony"
+      ],
+      "back": "narzeczony (m) / narzeczona (f)",
+      "example": "To jest mój narzeczony, Adam.",
+      "exampleEn": "This is my fiancé, Adam.",
+      "level": "B1",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-016",
+      "type": "typed",
+      "front": "mother-in-law",
+      "accepted": [
+        "teściowa"
+      ],
+      "back": "teściowa (f) / teść (m)",
+      "example": "Dobrze się dogaduję z teściową.",
+      "exampleEn": "I get on well with my mother-in-law.",
+      "level": "B1",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-017",
+      "type": "typed",
+      "front": "brothers and sisters, siblings",
+      "accepted": [
+        "rodzeństwo"
+      ],
+      "back": "rodzeństwo (n)",
+      "example": "Masz rodzeństwo?",
+      "exampleEn": "Have you got any brothers or sisters?",
+      "level": "B1",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-018",
+      "type": "typed",
+      "front": "close friend (a woman)",
+      "accepted": [
+        "przyjaciółka"
+      ],
+      "back": "przyjaciółka (f) / przyjaciel (m)",
+      "note": "kolega / koleżanka, znajomy / znajoma are for everyone else.",
+      "example": "Ola jest moją najlepszą przyjaciółką.",
+      "exampleEn": "Ola is my best friend.",
+      "level": "B1",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-019",
+      "type": "typed",
+      "front": "disappointed (masculine form)",
+      "accepted": [
+        "rozczarowany",
+        "zawiedziony"
+      ],
+      "back": "rozczarowany / rozczarowana",
+      "example": "Byłem trochę rozczarowany.",
+      "exampleEn": "I was a bit disappointed.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-020",
+      "type": "typed",
+      "front": "lonely (feminine form)",
+      "accepted": [
+        "samotna"
+      ],
+      "back": "samotny / samotna",
+      "example": "Po przeprowadzce czułam się samotna.",
+      "exampleEn": "After the move I felt lonely.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-021",
+      "type": "cloze",
+      "text": "Bardzo za {{tobą}} (ty) tęsknię.",
+      "hint": "(miss) you",
+      "en": "I miss you a lot.",
+      "note": "tęsknić za + instrumental.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-022",
+      "type": "cloze",
+      "text": "Dobrze się dogaduję z {{teściową}} (teściowa).",
+      "hint": "with my mother-in-law",
+      "en": "I get on well with my mother-in-law.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-023",
+      "type": "cloze",
+      "text": "Jesteś na {{mnie}} (ja) zły?",
+      "hint": "angry with me",
+      "en": "Are you angry with me?",
+      "note": "zły na + accusative.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-024",
+      "type": "cloze",
+      "text": "Jestem z {{ciebie}} (ty) dumna!",
+      "hint": "proud of you",
+      "en": "I'm proud of you!",
+      "note": "dumny z + genitive.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-025",
+      "type": "cloze",
+      "text": "Mama martwi się o {{brata}} (brat).",
+      "hint": "about my brother",
+      "en": "Mum is worried about my brother.",
+      "note": "martwić się o + accusative.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-026",
+      "type": "cloze",
+      "text": "Zakochał się w {{niej}} (ona).",
+      "hint": "with her",
+      "en": "He fell in love with her.",
+      "note": "zakochać się w + locative.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-027",
+      "type": "cloze",
+      "text": "Marta wyszła za mąż za {{Piotra}} (Piotr).",
+      "hint": "(married) Piotr",
+      "en": "Marta married Piotr.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-028",
+      "type": "cloze",
+      "text": "Piotr ożenił się z {{Martą}} (Marta).",
+      "hint": "(married) Marta",
+      "en": "Piotr married Marta.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-029",
+      "type": "cloze",
+      "text": "Często kłócę się z {{bratem}} (brat).",
+      "hint": "with my brother",
+      "en": "I often argue with my brother.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-030",
+      "type": "cloze",
+      "text": "Bardzo się cieszę z {{prezentu}} (prezent).",
+      "hint": "about the present",
+      "en": "I'm really pleased with the present.",
+      "note": "cieszyć się z + genitive.",
+      "level": "B1",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-031",
+      "type": "cloze",
+      "text": "Wzięli {{ślub}} w maju.",
+      "hint": "(got) married",
+      "en": "They got married in May.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-032",
+      "type": "cloze",
+      "text": "W zeszłym roku {{przeprowadziliśmy się|przeprowadziłyśmy się}} (przeprowadzić się) do Gdańska.",
+      "hint": "we moved",
+      "en": "Last year we moved to Gdańsk.",
+      "level": "B1",
+      "tags": [
+        "life-events"
+      ]
+    },
+    {
+      "id": "b1-life-relationships-033",
+      "type": "cloze",
+      "text": "Moi dziadkowie są {{małżeństwem}} (małżeństwo) od pięćdziesięciu lat.",
+      "hint": "a married couple",
+      "en": "My grandparents have been married for fifty years.",
+      "level": "B1",
+      "tags": [
+        "people"
+      ]
+    }
+  ]
+}

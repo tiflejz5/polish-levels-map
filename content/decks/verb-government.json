@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "id": "verb-government",
+  "title": "Verbs and their cases",
+  "description": "Put the word in brackets into the case the verb needs: szukać (praca) → szukam pracy. Where the verb takes a preposition, type it too. B1 part: 30 of 40 cards; B2 adds adjectives and less common verbs.",
+  "level": "B1-B2",
+  "cards": [
+    {
+      "id": "verb-government-001",
+      "type": "cloze",
+      "text": "Szukam {{pracy}} (praca).",
+      "hint": "a job",
+      "en": "I'm looking for a job.",
+      "note": "szukać + genitive.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-002",
+      "type": "cloze",
+      "text": "Wieczorem słucham {{radia}} (radio).",
+      "hint": "the radio",
+      "en": "In the evening I listen to the radio.",
+      "note": "słuchać + genitive.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-003",
+      "type": "cloze",
+      "text": "Potrzebuję {{pomocy}} (pomoc).",
+      "hint": "help",
+      "en": "I need help.",
+      "note": "potrzebować + genitive.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-004",
+      "type": "cloze",
+      "text": "Używam {{tego programu}} (ten program).",
+      "hint": "this program",
+      "en": "I use this program.",
+      "note": "używać + genitive.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-005",
+      "type": "cloze",
+      "text": "Uczę się {{polskiego}} (polski).",
+      "hint": "Polish",
+      "en": "I'm learning Polish.",
+      "note": "uczyć się + genitive.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-006",
+      "type": "cloze",
+      "text": "Boję się {{burzy|burz}} (burza).",
+      "hint": "a storm, storms",
+      "en": "I'm afraid of storms.",
+      "note": "bać się + genitive.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-007",
+      "type": "cloze",
+      "text": "Życzę ci {{szczęścia}} (szczęście).",
+      "hint": "luck",
+      "en": "I wish you luck.",
+      "note": "życzyć + dative (person) + genitive (thing).",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-008",
+      "type": "cloze",
+      "text": "Szukamy {{nowego mieszkania}} (nowe mieszkanie).",
+      "hint": "a new flat",
+      "en": "We're looking for a new flat.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-009",
+      "type": "cloze",
+      "text": "Zapomniałam {{parasola|parasol}} (parasol)!",
+      "hint": "my umbrella",
+      "en": "I've forgotten my umbrella!",
+      "note": "zapomnieć + genitive is the norm; in speech you also hear the accusative parasol.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-010",
+      "type": "cloze",
+      "text": "Pomagam {{mamie}} (mama).",
+      "hint": "Mum",
+      "en": "I help Mum.",
+      "note": "pomagać + dative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "dative"
+      ]
+    },
+    {
+      "id": "verb-government-011",
+      "type": "cloze",
+      "text": "Dziękuję {{panu}} (pan) za pomoc.",
+      "hint": "you (to a man)",
+      "en": "Thank you for your help.",
+      "note": "dziękować + dative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "dative"
+      ]
+    },
+    {
+      "id": "verb-government-012",
+      "type": "cloze",
+      "text": "Babcia nie ufa {{bankom}} (banki).",
+      "hint": "banks",
+      "en": "Grandma doesn't trust banks.",
+      "note": "ufać + dative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "dative"
+      ]
+    },
+    {
+      "id": "verb-government-013",
+      "type": "cloze",
+      "text": "Wierzę {{ci|tobie}} (ty).",
+      "hint": "you",
+      "en": "I believe you.",
+      "note": "wierzyć + dative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "dative"
+      ]
+    },
+    {
+      "id": "verb-government-014",
+      "type": "cloze",
+      "text": "Nie przeszkadzam {{panu}} (pan)?",
+      "hint": "you (to a man)",
+      "en": "Am I disturbing you?",
+      "note": "przeszkadzać + dative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "dative"
+      ]
+    },
+    {
+      "id": "verb-government-015",
+      "type": "cloze",
+      "text": "Smakuje {{ci|tobie}} (ty) zupa?",
+      "hint": "you (do you like the taste)",
+      "en": "Do you like the soup?",
+      "note": "smakować + dative: the food is the subject.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "dative"
+      ]
+    },
+    {
+      "id": "verb-government-016",
+      "type": "cloze",
+      "text": "Zajmuję się {{domem}} (dom).",
+      "hint": "the house",
+      "en": "I look after the house.",
+      "note": "zajmować się + instrumental.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "instrumental"
+      ]
+    },
+    {
+      "id": "verb-government-017",
+      "type": "cloze",
+      "text": "Interesuję się {{historią}} (historia).",
+      "hint": "history",
+      "en": "I'm interested in history.",
+      "note": "interesować się + instrumental.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "instrumental"
+      ]
+    },
+    {
+      "id": "verb-government-018",
+      "type": "cloze",
+      "text": "Opiekuję się {{babcią}} (babcia).",
+      "hint": "Grandma",
+      "en": "I take care of Grandma.",
+      "note": "opiekować się + instrumental.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "instrumental"
+      ]
+    },
+    {
+      "id": "verb-government-019",
+      "type": "cloze",
+      "text": "Moja żona zajmuje się {{marketingiem}} (marketing).",
+      "hint": "marketing",
+      "en": "My wife works in marketing.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "instrumental"
+      ]
+    },
+    {
+      "id": "verb-government-020",
+      "type": "cloze",
+      "text": "Czekam {{na autobus}} (autobus).",
+      "hint": "for the bus (type the preposition too)",
+      "en": "I'm waiting for the bus.",
+      "note": "czekać na + accusative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "accusative"
+      ]
+    },
+    {
+      "id": "verb-government-021",
+      "type": "cloze",
+      "text": "Patrz {{na mnie}} (ja)!",
+      "hint": "at me (type the preposition too)",
+      "en": "Look at me!",
+      "note": "patrzeć na + accusative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "accusative"
+      ]
+    },
+    {
+      "id": "verb-government-022",
+      "type": "cloze",
+      "text": "Pytał {{o ciebie}} (ty).",
+      "hint": "about you (type the preposition too)",
+      "en": "He was asking about you.",
+      "note": "pytać o + accusative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "accusative"
+      ]
+    },
+    {
+      "id": "verb-government-023",
+      "type": "cloze",
+      "text": "Proszę {{o rachunek}} (rachunek).",
+      "hint": "for the bill (type the preposition too)",
+      "en": "The bill, please.",
+      "note": "prosić o + accusative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "accusative"
+      ]
+    },
+    {
+      "id": "verb-government-024",
+      "type": "cloze",
+      "text": "Martwię się {{o syna}} (syn).",
+      "hint": "about my son (type the preposition too)",
+      "en": "I'm worried about my son.",
+      "note": "martwić się o + accusative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "accusative"
+      ]
+    },
+    {
+      "id": "verb-government-025",
+      "type": "cloze",
+      "text": "Gramy {{w szachy}} (szachy).",
+      "hint": "chess (type the preposition too)",
+      "en": "We're playing chess.",
+      "note": "grać w + accusative: games and sports.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "accusative"
+      ]
+    },
+    {
+      "id": "verb-government-026",
+      "type": "cloze",
+      "text": "Myślę {{o tobie}} (ty).",
+      "hint": "about you (type the preposition too)",
+      "en": "I'm thinking about you.",
+      "note": "myśleć o + locative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "locative"
+      ]
+    },
+    {
+      "id": "verb-government-027",
+      "type": "cloze",
+      "text": "Moja córka gra {{na gitarze}} (gitara).",
+      "hint": "the guitar (type the preposition too)",
+      "en": "My daughter plays the guitar.",
+      "note": "grać na + locative: instruments.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "locative"
+      ]
+    },
+    {
+      "id": "verb-government-028",
+      "type": "cloze",
+      "text": "Marzę {{o podróży}} (podróż) dookoła świata.",
+      "hint": "of a trip (type the preposition too)",
+      "en": "I dream of a trip around the world.",
+      "note": "marzyć o + locative.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "locative"
+      ]
+    },
+    {
+      "id": "verb-government-029",
+      "type": "cloze",
+      "text": "Słuchaj {{mnie}} (ja)!",
+      "hint": "me",
+      "en": "Listen to me!",
+      "note": "słuchać + genitive: mnie.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "genitive"
+      ]
+    },
+    {
+      "id": "verb-government-030",
+      "type": "cloze",
+      "text": "Tęsknię {{za tobą}} (ty).",
+      "hint": "you (miss; type the preposition too)",
+      "en": "I miss you.",
+      "note": "tęsknić za + instrumental.",
+      "level": "B1",
+      "tags": [
+        "government",
+        "instrumental"
+      ]
+    }
+  ]
+}

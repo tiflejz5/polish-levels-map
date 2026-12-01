@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "id": "false-friends",
+  "title": "False friends",
+  "description": "Words that look English but mean something else, and English words that tempt you into the wrong Polish one. Type the Polish word. B1 part: 20 of 30 cards.",
+  "level": "B1-B2",
+  "cards": [
+    {
+      "id": "false-friends-001",
+      "type": "typed",
+      "front": "salary",
+      "accepted": [
+        "pensja",
+        "wynagrodzenie",
+        "wypłata",
+        "płaca"
+      ],
+      "back": "pensja (f)",
+      "note": "Not \"pension\": a pension is emerytura.",
+      "example": "Pensję dostaję dziesiątego.",
+      "exampleEn": "I get my salary on the tenth.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-002",
+      "type": "typed",
+      "front": "pension (when you retire)",
+      "accepted": [
+        "emerytura"
+      ],
+      "back": "emerytura (f)",
+      "note": "pensja means \"salary\".",
+      "example": "Babcia dostaje małą emeryturę.",
+      "exampleEn": "Grandma gets a small pension.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-003",
+      "type": "typed",
+      "front": "boss",
+      "accepted": [
+        "szef",
+        "szefowa",
+        "przełożony"
+      ],
+      "back": "szef (m) / szefowa (f)",
+      "note": "Not \"chef\": a cook is kucharz.",
+      "example": "Mój szef jest bardzo miły.",
+      "exampleEn": "My boss is very nice.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-004",
+      "type": "typed",
+      "front": "cook, chef (a man)",
+      "accepted": [
+        "kucharz",
+        "szef kuchni"
+      ],
+      "back": "kucharz (m) / kucharka (f)",
+      "note": "The head chef is szef kuchni.",
+      "example": "Mój brat jest kucharzem w restauracji.",
+      "exampleEn": "My brother is a cook in a restaurant.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-005",
+      "type": "typed",
+      "front": "lecture (at university)",
+      "accepted": [
+        "wykład"
+      ],
+      "back": "wykład (m)",
+      "note": "lektura is set reading.",
+      "example": "Mamy dziś wykład z historii.",
+      "exampleEn": "We've got a history lecture today.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-006",
+      "type": "typed",
+      "front": "set book, required reading (at school)",
+      "accepted": [
+        "lektura",
+        "lektura obowiązkowa"
+      ],
+      "back": "lektura (f)",
+      "example": "Ta książka jest lekturą w liceum.",
+      "exampleEn": "This book is required reading at secondary school.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-007",
+      "type": "typed",
+      "front": "currently",
+      "accepted": [
+        "aktualnie",
+        "obecnie",
+        "teraz"
+      ],
+      "back": "aktualnie",
+      "note": "Not \"actually\": that is właściwie.",
+      "example": "Aktualnie pracuję w domu.",
+      "exampleEn": "Currently I'm working from home.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-008",
+      "type": "typed",
+      "front": "actually, in fact",
+      "accepted": [
+        "właściwie",
+        "tak naprawdę",
+        "w zasadzie",
+        "w rzeczywistości",
+        "faktycznie"
+      ],
+      "back": "właściwie",
+      "note": "aktualnie means \"currently\".",
+      "example": "Właściwie to nieprawda.",
+      "exampleEn": "Actually, that's not true.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-009",
+      "type": "typed",
+      "front": "advert",
+      "accepted": [
+        "reklama"
+      ],
+      "back": "reklama (f)",
+      "note": "A complaint about goods is reklamacja.",
+      "example": "W telewizji jest za dużo reklam.",
+      "exampleEn": "There are too many adverts on TV.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-010",
+      "type": "typed",
+      "front": "complaint (about faulty goods)",
+      "accepted": [
+        "reklamacja"
+      ],
+      "back": "reklamacja (f)",
+      "note": "reklama is an advert; a complaint about a person is skarga.",
+      "example": "Chciałabym złożyć reklamację.",
+      "exampleEn": "I'd like to make a complaint.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-011",
+      "type": "typed",
+      "front": "(TV) series",
+      "accepted": [
+        "serial"
+      ],
+      "back": "serial (m)",
+      "note": "seria is a series of things.",
+      "example": "Oglądam nowy serial.",
+      "exampleEn": "I'm watching a new series.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-012",
+      "type": "typed",
+      "front": "TV set",
+      "accepted": [
+        "telewizor"
+      ],
+      "back": "telewizor (m)",
+      "note": "Programmes are w telewizji, not w telewizorze.",
+      "example": "Kupiliśmy nowy telewizor.",
+      "exampleEn": "We've bought a new TV.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-013",
+      "type": "typed",
+      "front": "to leave (a place on foot)",
+      "accepted": [
+        "wychodzić",
+        "wyjść"
+      ],
+      "back": "wychodzić / wyjść z",
+      "note": "zostawić is \"leave something behind\".",
+      "example": "Wyszłam z domu o ósmej.",
+      "exampleEn": "I left the house at eight.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-014",
+      "type": "typed",
+      "front": "broken (a machine; masculine form)",
+      "accepted": [
+        "zepsuty"
+      ],
+      "back": "zepsuty",
+      "note": "złamany is for bones and sticks.",
+      "example": "Ten telefon jest zepsuty.",
+      "exampleEn": "This phone is broken.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-015",
+      "type": "typed",
+      "front": "What I mean is…",
+      "accepted": [
+        "chodzi mi o to, że",
+        "chodzi mi o to, że…",
+        "chodzi mi o to"
+      ],
+      "back": "Chodzi mi o to, że…",
+      "note": "Not znaczę: people don't \"mean\" with znaczyć; it is for words, signs and things.",
+      "example": "Chodzi mi o to, że to jest za drogie.",
+      "exampleEn": "What I mean is, it's too expensive.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-016",
+      "type": "typed",
+      "front": "finally, in the end",
+      "accepted": [
+        "w końcu",
+        "wreszcie",
+        "ostatecznie",
+        "koniec końców"
+      ],
+      "back": "w końcu",
+      "note": "na końcu is \"at the end\" of a street, a list or a film.",
+      "example": "W końcu znalazłam klucze.",
+      "exampleEn": "In the end I found my keys.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-017",
+      "type": "typed",
+      "front": "to study (revise, learn)",
+      "accepted": [
+        "uczyć się"
+      ],
+      "back": "uczyć się",
+      "note": "studiować is being at university: studiuję prawo.",
+      "example": "Uczę się do egzaminu.",
+      "exampleEn": "I'm studying for the exam.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-018",
+      "type": "typed",
+      "front": "to be right",
+      "accepted": [
+        "mieć rację"
+      ],
+      "back": "mieć rację",
+      "note": "Not być prawym; masz prawo means \"you have the right\".",
+      "example": "Masz rację.",
+      "exampleEn": "You're right.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-019",
+      "type": "typed",
+      "front": "to manage, cope",
+      "accepted": [
+        "dać radę",
+        "poradzić sobie",
+        "dawać radę",
+        "radzić sobie"
+      ],
+      "back": "dać radę, poradzić sobie",
+      "note": "dać radę is not \"give advice\": that is radzić komuś.",
+      "example": "Dasz radę!",
+      "exampleEn": "You'll manage!",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    },
+    {
+      "id": "false-friends-020",
+      "type": "typed",
+      "front": "to expect",
+      "accepted": [
+        "spodziewać się",
+        "oczekiwać"
+      ],
+      "back": "spodziewać się",
+      "note": "spodziewać się takes the genitive: spodziewam się gości.",
+      "example": "Spodziewam się gości.",
+      "exampleEn": "I'm expecting guests.",
+      "level": "B1",
+      "tags": [
+        "false-friends"
+      ]
+    }
+  ]
+}

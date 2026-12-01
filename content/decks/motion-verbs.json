@@ -2,7 +2,7 @@
   "version": 1,
   "id": "motion-verbs",
   "title": "Verbs of motion",
-  "description": "Choose between one trip (iść, jechać, lecieć), a habit (chodzić, jeździć, latać) and one finished trip (pójść, pojechać, polecieć). A2 part: 25 of 40 cards; B1 and B2 add the prefixed verbs.",
+  "description": "Choose between one trip (iść, jechać, lecieć), a habit (chodzić, jeździć, latać), one finished trip (pójść, pojechać, polecieć) and, from B1, the prefixed verbs (przyjść, wyjść, wejść, przyjeżdżać…). A2 and B1 part: 35 of 40 cards; B2 adds the rest.",
   "level": "A2-B2",
   "cards": [
     {
@@ -278,6 +278,127 @@
       "level": "A2",
       "tags": [
         "motion"
+      ]
+    },
+    {
+      "id": "motion-verbs-026",
+      "type": "cloze",
+      "text": "Kasia {{przyszła}} (przyjść / przychodzić) o ósmej.",
+      "hint": "arrived",
+      "en": "Kasia arrived at eight.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-027",
+      "type": "cloze",
+      "text": "Pan Tomasz {{wyszedł}} (wyjść / wychodzić) z biura dziesięć minut temu.",
+      "hint": "left",
+      "en": "Mr Tomasz left the office ten minutes ago.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-028",
+      "type": "cloze",
+      "text": "Codziennie {{przychodzę}} (przyjść / przychodzić) do pracy o ósmej.",
+      "hint": "I come (every day)",
+      "en": "I come to work at eight every day.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-029",
+      "type": "cloze",
+      "text": "Zwykle {{wychodzę}} (wyjść / wychodzić) z pracy o piątej.",
+      "hint": "I leave (usually)",
+      "en": "I usually leave work at five.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-030",
+      "type": "cloze",
+      "text": "{{Przyjadę}} (przyjechać / przyjeżdżać) w piątek wieczorem.",
+      "hint": "I'll come (by car or train)",
+      "en": "I'll come on Friday evening.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-031",
+      "type": "cloze",
+      "text": "Pociąg {{odjeżdża|odjedzie}} (odjechać / odjeżdżać) za pięć minut.",
+      "hint": "leaves, departs",
+      "en": "The train leaves in five minutes.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-032",
+      "type": "cloze",
+      "text": "Kiedy {{wyjeżdżacie|wyjedziecie}} (wyjechać / wyjeżdżać) na urlop?",
+      "hint": "are you (all) going away",
+      "en": "When are you going away on holiday?",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-033",
+      "type": "cloze",
+      "text": "{{Wszedłem}} (wejść / wchodzić) do sklepu i kupiłem chleb.",
+      "hint": "I (a man) went in",
+      "en": "I went into the shop and bought some bread.",
+      "note": "The past of wejść is irregular: wszedł, weszła.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-034",
+      "type": "cloze",
+      "text": "Zawsze ostrożnie {{przechodzę}} (przejść / przechodzić) przez ulicę.",
+      "hint": "I cross (always)",
+      "en": "I always cross the street carefully.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
+      ]
+    },
+    {
+      "id": "motion-verbs-035",
+      "type": "cloze",
+      "text": "Agata {{dojeżdża}} (dojechać / dojeżdżać) do pracy pociągiem.",
+      "hint": "commutes",
+      "en": "Agata commutes to work by train.",
+      "level": "B1",
+      "tags": [
+        "motion",
+        "prefixes"
       ]
     }
   ]

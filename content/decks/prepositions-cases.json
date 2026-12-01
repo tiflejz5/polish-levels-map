@@ -2,7 +2,7 @@
   "version": 1,
   "id": "prepositions-cases",
   "title": "Prepositions and cases",
-  "description": "Type the preposition and the noun in brackets as one phrase, with the right case: do + sklep → do sklepu. A2 part: 30 of 40 cards; B1 adds \"where to\" against \"where\" in full.",
+  "description": "Type the preposition and the noun in brackets as one phrase, with the right case: do + sklep → do sklepu. 40 cards: 30 from A2, 10 from B1 (where to, where and where from: ze sklepu, u fryzjera, nad jezioro).",
   "level": "A2-B1",
   "cards": [
     {
@@ -363,6 +363,132 @@
       "tags": [
         "prepositions",
         "accusative"
+      ]
+    },
+    {
+      "id": "prepositions-cases-031",
+      "type": "cloze",
+      "text": "Właśnie wracam {{ze sklepu}} (z + sklep).",
+      "hint": "from the shop",
+      "en": "I'm just coming back from the shop.",
+      "note": "z becomes ze before some consonant groups: ze sklepu.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "genitive"
+      ]
+    },
+    {
+      "id": "prepositions-cases-032",
+      "type": "cloze",
+      "text": "Przyszłam prosto {{z dworca}} (z + dworzec).",
+      "hint": "from the station",
+      "en": "I came straight from the station.",
+      "note": "Where from is z + genitive, for na places too.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "genitive"
+      ]
+    },
+    {
+      "id": "prepositions-cases-033",
+      "type": "cloze",
+      "text": "Wczoraj byłam {{u fryzjera}} (u + fryzjer).",
+      "hint": "at the hairdresser's",
+      "en": "Yesterday I was at the hairdresser's.",
+      "note": "At someone's place: u + genitive.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "genitive"
+      ]
+    },
+    {
+      "id": "prepositions-cases-034",
+      "type": "cloze",
+      "text": "Wracam {{od lekarza}} (od + lekarz).",
+      "hint": "from the doctor's",
+      "en": "I'm coming back from the doctor's.",
+      "note": "From a person: od + genitive.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "genitive"
+      ]
+    },
+    {
+      "id": "prepositions-cases-035",
+      "type": "cloze",
+      "text": "W sierpniu jedziemy {{nad jezioro}} (nad + jezioro).",
+      "hint": "to the lake",
+      "en": "In August we're going to the lake.",
+      "note": "Where to: nad + accusative; where: nad + instrumental.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "accusative"
+      ]
+    },
+    {
+      "id": "prepositions-cases-036",
+      "type": "cloze",
+      "text": "Wrócili {{znad jeziora}} (znad + jezioro).",
+      "hint": "from the lake",
+      "en": "They came back from the lake.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "genitive"
+      ]
+    },
+    {
+      "id": "prepositions-cases-037",
+      "type": "cloze",
+      "text": "Jadę {{na lotnisko}} (na + lotnisko).",
+      "hint": "to the airport",
+      "en": "I'm going to the airport.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "accusative"
+      ]
+    },
+    {
+      "id": "prepositions-cases-038",
+      "type": "cloze",
+      "text": "Czekam na ciebie {{na lotnisku}} (na + lotnisko).",
+      "hint": "at the airport",
+      "en": "I'm waiting for you at the airport.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "locative"
+      ]
+    },
+    {
+      "id": "prepositions-cases-039",
+      "type": "cloze",
+      "text": "Moi dziadkowie mieszkają {{na wsi}} (na + wieś).",
+      "hint": "in the country",
+      "en": "My grandparents live in the country.",
+      "note": "wieś takes na: na wieś, na wsi, ze wsi.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "locative"
+      ]
+    },
+    {
+      "id": "prepositions-cases-040",
+      "type": "cloze",
+      "text": "Ten list przyszedł {{ze Szwecji}} (z + Szwecja).",
+      "hint": "from Sweden",
+      "en": "This letter came from Sweden.",
+      "level": "B1",
+      "tags": [
+        "prepositions",
+        "genitive"
       ]
     }
   ]

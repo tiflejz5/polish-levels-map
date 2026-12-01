@@ -116,34 +116,82 @@
     {
       "id": "aspect-pairs",
       "title": "Aspect pairs",
-      "description": "Type the perfective partner, then choose the right verb of the pair in a sentence. A2 part: 40 of 60 cards; B1 adds the rest.",
+      "description": "Type the perfective partner, then choose the right verb of the pair in a sentence. 60 cards: 40 from A2, 20 from B1 (try or succeed, how long or how fast, \"ever\", after skończyć).",
       "level": "A2-B1",
       "file": "aspect-pairs.json",
-      "count": 40
+      "count": 60
     },
     {
       "id": "prepositions-cases",
       "title": "Prepositions and cases",
-      "description": "Type the preposition and the noun in brackets as one phrase, with the right case: do + sklep → do sklepu. A2 part: 30 of 40 cards; B1 adds \"where to\" against \"where\" in full.",
+      "description": "Type the preposition and the noun in brackets as one phrase, with the right case: do + sklep → do sklepu. 40 cards: 30 from A2, 10 from B1 (where to, where and where from: ze sklepu, u fryzjera, nad jezioro).",
       "level": "A2-B1",
       "file": "prepositions-cases.json",
-      "count": 30
+      "count": 40
     },
     {
       "id": "numbers-nouns",
       "title": "Numbers with nouns",
-      "description": "Put the noun in brackets into the form the number needs: 1, 2–4 or 5 and more. A2 part: 20 of 30 cards; B1 adds counting people (dwóch studentów).",
+      "description": "Put the word in brackets into the form the number needs: 1, 2–4 or 5 and more. 30 cards: 20 from A2, 10 from B1 (counting people: dwóch studentów, dwoje dzieci).",
       "level": "A2-B1",
       "file": "numbers-nouns.json",
-      "count": 20
+      "count": 30
     },
     {
       "id": "motion-verbs",
       "title": "Verbs of motion",
-      "description": "Choose between one trip (iść, jechać, lecieć), a habit (chodzić, jeździć, latać) and one finished trip (pójść, pojechać, polecieć). A2 part: 25 of 40 cards; B1 and B2 add the prefixed verbs.",
+      "description": "Choose between one trip (iść, jechać, lecieć), a habit (chodzić, jeździć, latać), one finished trip (pójść, pojechać, polecieć) and, from B1, the prefixed verbs (przyjść, wyjść, wejść, przyjeżdżać…). A2 and B1 part: 35 of 40 cards; B2 adds the rest.",
       "level": "A2-B2",
       "file": "motion-verbs.json",
-      "count": 25
+      "count": 35
+    },
+    {
+      "id": "b1-life-relationships",
+      "title": "Life events and relationships",
+      "description": "Weddings, moving house, family and friends, and the feelings that go with them, each with its preposition: tęsknić za, zły na, dumny z.",
+      "level": "B1",
+      "file": "b1-life-relationships.json",
+      "count": 33
+    },
+    {
+      "id": "b1-media-technology-environment",
+      "title": "Media, technology and the environment",
+      "description": "The news, social media, files and passwords, rubbish and recycling, with the small words around them: w internecie, w telewizji.",
+      "level": "B1",
+      "file": "b1-media-technology-environment.json",
+      "count": 33
+    },
+    {
+      "id": "b1-work-education",
+      "title": "Work and education",
+      "description": "Applying for a job, contracts and pay, exams and university, with the false friends pensja and lektura.",
+      "level": "B1",
+      "file": "b1-work-education.json",
+      "count": 33
+    },
+    {
+      "id": "verb-government",
+      "title": "Verbs and their cases",
+      "description": "Put the word in brackets into the case the verb needs: szukać (praca) → szukam pracy. Where the verb takes a preposition, type it too. B1 part: 30 of 40 cards; B2 adds adjectives and less common verbs.",
+      "level": "B1-B2",
+      "file": "verb-government.json",
+      "count": 30
+    },
+    {
+      "id": "false-friends",
+      "title": "False friends",
+      "description": "Words that look English but mean something else, and English words that tempt you into the wrong Polish one. Type the Polish word. B1 part: 20 of 30 cards.",
+      "level": "B1-B2",
+      "file": "false-friends.json",
+      "count": 20
+    },
+    {
+      "id": "connectors",
+      "title": "Linking words",
+      "description": "The small words that hold sentences together: because, so, that's why, if, whether, in order to. B1 part: 15 of 30 cards; B2 and C1 add the formal ones.",
+      "level": "B1-C1",
+      "file": "connectors.json",
+      "count": 15
     }
   ]
 }

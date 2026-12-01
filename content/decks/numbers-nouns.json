@@ -2,7 +2,7 @@
   "version": 1,
   "id": "numbers-nouns",
   "title": "Numbers with nouns",
-  "description": "Put the noun in brackets into the form the number needs: 1, 2–4 or 5 and more. A2 part: 20 of 30 cards; B1 adds counting people (dwóch studentów).",
+  "description": "Put the word in brackets into the form the number needs: 1, 2–4 or 5 and more. 30 cards: 20 from A2, 10 from B1 (counting people: dwóch studentów, dwoje dzieci).",
   "level": "A2-B1",
   "cards": [
     {
@@ -243,6 +243,130 @@
       "tags": [
         "numbers",
         "2-4"
+      ]
+    },
+    {
+      "id": "numbers-nouns-021",
+      "type": "cloze",
+      "text": "Mam dwóch {{braci}} (brat).",
+      "hint": "brothers",
+      "en": "I have two brothers.",
+      "note": "Men: dwóch + genitive plural.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
+      ]
+    },
+    {
+      "id": "numbers-nouns-022",
+      "type": "cloze",
+      "text": "{{Pięciu}} (pięć) studentów zdało egzamin.",
+      "hint": "five (male students)",
+      "en": "Five students passed the exam.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
+      ]
+    },
+    {
+      "id": "numbers-nouns-023",
+      "type": "cloze",
+      "text": "Marek i Ola mają {{czworo}} (cztery) dzieci.",
+      "hint": "four (children)",
+      "en": "Marek and Ola have four children.",
+      "note": "Children: dwoje, troje, czworo.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
+      ]
+    },
+    {
+      "id": "numbers-nouns-024",
+      "type": "cloze",
+      "text": "Mamy {{dwoje}} (dwa) dzieci.",
+      "hint": "two (children)",
+      "en": "We have two children.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
+      ]
+    },
+    {
+      "id": "numbers-nouns-025",
+      "type": "cloze",
+      "text": "W pokoju było trzech {{mężczyzn}} (mężczyzna).",
+      "hint": "men",
+      "en": "There were three men in the room.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
+      ]
+    },
+    {
+      "id": "numbers-nouns-026",
+      "type": "cloze",
+      "text": "Na mecz przyjechało pięciu {{kolegów}} (kolega) Marka.",
+      "hint": "mates",
+      "en": "Five of Marek's mates came to the match.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
+      ]
+    },
+    {
+      "id": "numbers-nouns-027",
+      "type": "cloze",
+      "text": "{{Ilu}} (ile) was jest?",
+      "hint": "How many (of you, with men)",
+      "en": "How many of you are there?",
+      "note": "ilu for men, ile for everything else.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
+      ]
+    },
+    {
+      "id": "numbers-nouns-028",
+      "type": "cloze",
+      "text": "Dwóch studentów {{czeka}} (czekać) na autobus.",
+      "hint": "is / are waiting",
+      "en": "Two students are waiting for the bus.",
+      "note": "dwóch, pięciu + a singular verb.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
+      ]
+    },
+    {
+      "id": "numbers-nouns-029",
+      "type": "cloze",
+      "text": "Dwie studentki {{czekają}} (czekać) na autobus.",
+      "hint": "are waiting",
+      "en": "Two (female) students are waiting for the bus.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "2-4"
+      ]
+    },
+    {
+      "id": "numbers-nouns-030",
+      "type": "cloze",
+      "text": "W naszym zespole jest czterech {{programistów}} (programista).",
+      "hint": "programmers (men)",
+      "en": "Our team has four male programmers.",
+      "level": "B1",
+      "tags": [
+        "numbers",
+        "people"
       ]
     }
   ]
