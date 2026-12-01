@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Pick the case (stage 6, extended in A2 extras); w or na? (A1 extras); the going tree with chodzić / jeździć and pójść / pojechać and Imperfective or perfective? (A2 extras). B1 adds the prefixed verbs of motion to the going tree.",
+  "note": "Pick the case (stage 6, extended in A2 and B1 extras); w or na? (A1 extras, B1 adds water and people); the going tree with chodzić / jeździć and pójść / pojechać (A2 extras) and the prefixed verbs (B1 extras); Imperfective or perfective? (A2 extras).",
   "trees": [
     {
       "id": "pick-case",
@@ -26,11 +26,11 @@
           "question": "Which preposition is it?",
           "options": [
             {
-              "label": "do, od, bez, dla, u, obok, koło, naprzeciwko, blisko, niedaleko",
+              "label": "do, od, bez, dla, u, obok, koło, naprzeciwko, blisko, niedaleko, według, znad, spod",
               "result": [
                 "genitive"
               ],
-              "why": "These prepositions always take the genitive.",
+              "why": "These prepositions always take the genitive. For people: do lekarza (to), u lekarza (at), od lekarza (from).",
               "example": {
                 "pl": "Idę do sklepu.",
                 "en": "I'm going to the shop."
@@ -60,7 +60,7 @@
               }
             },
             {
-              "label": "o, po, przy (about, after, next to)",
+              "label": "o meaning about (mówić o, myśleć o, marzyć o), po, przy",
               "result": [
                 "locative"
               ],
@@ -71,15 +71,30 @@
               }
             },
             {
-              "label": "przed, za (behind), pod, nad, między (in front of, behind, under, above, between)",
+              "label": "o after martwić się, dbać o, prosić o, pytać o (worry about, ask for)",
+              "result": [
+                "accusative"
+              ],
+              "why": "After these verbs o takes the accusative: Martwię się o syna. Proszę o rachunek.",
+              "example": {
+                "pl": "Martwię się o ciebie.",
+                "en": "I'm worried about you."
+              }
+            },
+            {
+              "label": "przed, między (in front of, between)",
               "result": [
                 "instrumental"
               ],
-              "why": "When they say where something is, these prepositions take the instrumental: przed domem, za kościołem, pod łóżkiem, nad morzem. Going there takes the accusative: Jedziemy nad morze, Kot wchodzi pod stół.",
+              "why": "Przed and między take the instrumental: przed domem, między oknem a drzwiami.",
               "example": {
                 "pl": "Czekam przed domem.",
                 "en": "I'm waiting in front of the house."
               }
+            },
+            {
+              "label": "nad, pod, za (by the water or above, under, behind)",
+              "next": "nadpod"
             }
           ]
         },
@@ -87,7 +102,7 @@
           "question": "What does z mean here?",
           "options": [
             {
-              "label": "from, out of (Where from?)",
+              "label": "from, out of (Where from?), or after cieszyć się z, być dumnym z (glad about, proud of)",
               "result": [
                 "genitive"
               ],
@@ -134,6 +149,17 @@
                 "pl": "Jestem na koncercie.",
                 "en": "I'm at a concert."
               }
+            },
+            {
+              "label": "After a verb or an adjective (czekać na, patrzeć na, zły na), or how long / what for (na trzy noce, na kawę)",
+              "result": [
+                "accusative"
+              ],
+              "why": "Na after these verbs and adjectives, and for a time or a purpose, takes the accusative.",
+              "example": {
+                "pl": "Czekam na autobus.",
+                "en": "I'm waiting for the bus."
+              }
             }
           ]
         },
@@ -160,6 +186,17 @@
               "example": {
                 "pl": "Jadę do Warszawy.",
                 "en": "I'm going to Warsaw."
+              }
+            },
+            {
+              "label": "Where someone goes: the mountains (w góry)",
+              "result": [
+                "accusative"
+              ],
+              "why": "The mountains are the exception: going there is w + accusative (w góry); being there is w + locative (w górach).",
+              "example": {
+                "pl": "Co roku jeździmy w góry.",
+                "en": "We go to the mountains every year."
               }
             },
             {
@@ -271,14 +308,25 @@
               }
             },
             {
+              "label": "It is a date: on which day? (on the 1st of May)",
+              "result": [
+                "genitive"
+              ],
+              "why": "\"On\" a date is the genitive of the ordinal; the month is in the genitive too. Today's date is the nominative.",
+              "example": {
+                "pl": "Przyjadę piątego maja.",
+                "en": "I'll come on the fifth of May."
+              }
+            },
+            {
               "label": "You are speaking to someone directly",
               "result": [
                 "vocative"
               ],
-              "why": "Addressing someone takes the vocative.",
+              "why": "Calling or addressing someone takes the vocative: Mamo! Panie Adamie! Kasiu!",
               "example": {
-                "pl": "Dzień dobry, panie profesorze!",
-                "en": "Good morning, professor!"
+                "pl": "Dziękuję, panie doktorze.",
+                "en": "Thank you, doctor."
               }
             }
           ]
@@ -288,7 +336,7 @@
           "help": "A few verbs take another case for their object. Check them first.",
           "options": [
             {
-              "label": "szukać, słuchać, potrzebować, używać, bać się, uczyć się",
+              "label": "szukać, słuchać, potrzebować, używać, bać się, uczyć się, życzyć (czego?), zapomnieć",
               "result": [
                 "genitive"
               ],
@@ -299,7 +347,7 @@
               }
             },
             {
-              "label": "pomagać, dziękować, or the person after dawać (komu?)",
+              "label": "pomagać, dziękować, ufać, wierzyć, przeszkadzać, radzić, or the person after dawać, życzyć (komu?)",
               "result": [
                 "dative"
               ],
@@ -310,11 +358,11 @@
               }
             },
             {
-              "label": "interesować się (be interested in)",
+              "label": "interesować się, zajmować się, opiekować się, zostać (become)",
               "result": [
                 "instrumental"
               ],
-              "why": "interesować się takes the instrumental: Interesuję się sportem.",
+              "why": "These verbs take the instrumental: Interesuję się historią. Opiekuję się babcią. Chcę zostać lekarzem.",
               "example": {
                 "pl": "Ola interesuje się historią.",
                 "en": "Ola is interested in history."
@@ -352,13 +400,40 @@
               }
             }
           ]
+        },
+        "nadpod": {
+          "question": "Does the preposition say where something goes, or where it is?",
+          "options": [
+            {
+              "label": "Where it goes (Where to? nad morze, pod dom)",
+              "result": [
+                "accusative"
+              ],
+              "why": "Going somewhere with nad, pod or za takes the accusative.",
+              "example": {
+                "pl": "W sierpniu jedziemy nad morze.",
+                "en": "In August we're going to the seaside."
+              }
+            },
+            {
+              "label": "Where it is (Where? nad morzem, pod łóżkiem, za kościołem), or after a verb: tęsknić za, pracować nad",
+              "result": [
+                "instrumental"
+              ],
+              "why": "Being somewhere with nad, pod or za takes the instrumental, and so do tęsknić za and pracować nad.",
+              "example": {
+                "pl": "Kot śpi pod łóżkiem.",
+                "en": "The cat is sleeping under the bed."
+              }
+            }
+          ]
         }
       }
     },
     {
       "id": "w-or-na",
       "title": "w or na?",
-      "intro": "For a place: which little word do you need, and which case follows it?",
+      "intro": "For a place: which little word do you need, and which case follows it? Every place answers three questions: where to, where and where from.",
       "start": "start",
       "nodes": {
         "start": {
@@ -368,7 +443,7 @@
               "label": "Most buildings, rooms and shops: sklep, bank, szkoła, kino, kuchnia",
               "answer": {
                 "title": "w",
-                "text": "Most buildings and rooms take w. Where you are: w + locative. Where you go: do + genitive.",
+                "text": "Most buildings and rooms take w. Where you are: w + locative. Where you go: do + genitive. Where from: z + genitive (ze sklepu, ze szkoły).",
                 "examples": [
                   {
                     "pl": "Jestem w sklepie.",
@@ -385,7 +460,7 @@
               "label": "A town, a city or a country",
               "answer": {
                 "title": "w",
-                "text": "Towns and most countries take w. Where you are: w + locative. Where you go: do + genitive.",
+                "text": "Towns and most countries take w. Where you are: w + locative. Where you go: do + genitive. Where from: z + genitive (z Krakowa, z Polski).",
                 "examples": [
                   {
                     "pl": "Mieszkam w Krakowie.",
@@ -402,7 +477,7 @@
               "label": "Home",
               "answer": {
                 "title": "w domu / do domu",
-                "text": "dom takes -u in both: w domu (at home), do domu (home, when you go there).",
+                "text": "dom takes -u in both: w domu (at home), do domu (home, when you go there). Where from: z domu.",
                 "examples": [
                   {
                     "pl": "Jestem w domu.",
@@ -418,6 +493,57 @@
             {
               "label": "A na-place (poczta, dworzec, lotnisko, uniwersytet), a stop, a square, a street, a surface or an event",
               "next": "na"
+            },
+            {
+              "label": "Water: the sea, a lake, a river",
+              "answer": {
+                "title": "nad",
+                "text": "Water takes nad when you mean the shore or the seaside. Where to: nad + accusative (nad morze). Where: nad + instrumental (nad morzem). Where from: znad + genitive (znad morza). In the water is w morzu; on the water (a boat) na jeziorze.",
+                "examples": [
+                  {
+                    "pl": "Latem jeździmy nad morze.",
+                    "en": "In summer we go to the seaside."
+                  },
+                  {
+                    "pl": "Wrócili znad jeziora.",
+                    "en": "They came back from the lake."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "A person: the doctor, Grandma, a friend's place",
+              "answer": {
+                "title": "do / u / od",
+                "text": "People are never w or na. Where to: do + genitive (do lekarza). At someone's place: u + genitive (u lekarza). From someone: od + genitive (od lekarza).",
+                "examples": [
+                  {
+                    "pl": "Idę do fryzjera.",
+                    "en": "I'm going to the hairdresser's."
+                  },
+                  {
+                    "pl": "W sobotę byliśmy u rodziców.",
+                    "en": "On Saturday we were at my parents'."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "The mountains",
+              "answer": {
+                "title": "w góry / w górach",
+                "text": "Where to: w + accusative (w góry). Where: w + locative (w górach). Where from: z + genitive (z gór).",
+                "examples": [
+                  {
+                    "pl": "Co roku jeździmy w góry.",
+                    "en": "We go to the mountains every year."
+                  },
+                  {
+                    "pl": "Wróciliśmy z gór.",
+                    "en": "We've come back from the mountains."
+                  }
+                ]
+              }
             }
           ]
         },
@@ -428,7 +554,7 @@
               "label": "poczta, dworzec, przystanek, rynek, lotnisko, uniwersytet",
               "answer": {
                 "title": "na",
-                "text": "These places take na. Learn them as a list. Where you are: na + locative. Where you go: na + accusative.",
+                "text": "These places take na. Learn them as a list. Where you are: na + locative. Where you go: na + accusative. Where from: z + genitive (z poczty, z dworca).",
                 "examples": [
                   {
                     "pl": "Czekam na dworcu.",
@@ -445,7 +571,7 @@
               "label": "An event or a meal: a concert, a lesson, a coffee",
               "answer": {
                 "title": "na",
-                "text": "Events take na. Where you are: na + locative. Where you go: na + accusative.",
+                "text": "Events take na. Where you are: na + locative. Where you go: na + accusative. Where from: z + genitive (z koncertu, z lekcji).",
                 "examples": [
                   {
                     "pl": "Jestem na koncercie.",
@@ -462,7 +588,7 @@
               "label": "A surface or a street: a table, a shelf, a street",
               "answer": {
                 "title": "na",
-                "text": "On a surface or in a street: na + locative.",
+                "text": "On a surface or in a street: na + locative. Where from: z + genitive (ze stołu, z ulicy).",
                 "examples": [
                   {
                     "pl": "Telefon jest na stole.",
@@ -482,7 +608,7 @@
     {
       "id": "go",
       "title": "Which verb of going?",
-      "intro": "English \"go\" (and \"fly\") is nine verbs in Polish at A2: iść, jechać, lecieć for one trip, chodzić, jeździć, latać for a habit, and pójść, pojechać, polecieć for one finished trip. Answer two or three questions. (Verbs like przyjść and wyjść come at B1.)",
+      "intro": "English \"go\" (and \"fly\") is many verbs in Polish. One trip: iść, jechać, lecieć; a habit: chodzić, jeździć, latać; one finished trip: pójść, pojechać, polecieć. Coming back is wracać / wrócić. From B1, a direction (in, out, across, arrive, leave) goes in front as a prefix: wejść, wyjść, przejść, przyjść. Answer two or three questions.",
       "start": "start",
       "nodes": {
         "start": {
@@ -495,6 +621,10 @@
             {
               "label": "A habit or a repeated trip (codziennie, często, w soboty), or moving in general (walking, cycling, flying as an activity)",
               "next": "habit"
+            },
+            {
+              "label": "It has a direction: coming, leaving, going in, crossing, reaching, going away (English go in, go out, go across)",
+              "next": "direction"
             }
           ]
         },
@@ -673,6 +803,114 @@
                   {
                     "pl": "W sobotę polecimy do Paryża.",
                     "en": "On Saturday we'll fly to Paris."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "direction": {
+          "question": "Which direction?",
+          "help": "On foot the prefix goes on iść (przyjść), with a vehicle on jechać (przyjechać). The prefixed verb is perfective: one finished movement. Its imperfective partner, for a habit or \"now, in progress\", ends in -chodzić / -jeżdżać: przychodzić, przyjeżdżać.",
+          "options": [
+            {
+              "label": "Arriving, coming (przy-)",
+              "answer": {
+                "title": "przyjść / przyjechać",
+                "text": "Arrive on foot: przyjść (przyszedł, przyszła), habit przychodzić. By vehicle: przyjechać, habit przyjeżdżać. Where to: do + genitive, na + accusative.",
+                "examples": [
+                  {
+                    "pl": "Kasia przyszła o ósmej.",
+                    "en": "Kasia arrived at eight."
+                  },
+                  {
+                    "pl": "Przyjadę w piątek wieczorem.",
+                    "en": "I'll come on Friday evening."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Going out, leaving a place (wy-)",
+              "answer": {
+                "title": "wyjść / wyjechać",
+                "text": "Leave a place on foot: wyjść z + genitive (wyszedł, wyszła), habit wychodzić. Go away on a trip: wyjechać, habit wyjeżdżać. Not zostawić: that is leaving something behind.",
+                "examples": [
+                  {
+                    "pl": "Wyszłam z domu o ósmej.",
+                    "en": "I left the house at eight."
+                  },
+                  {
+                    "pl": "Kiedy wyjeżdżacie na urlop?",
+                    "en": "When are you going away on holiday?"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Going in, entering, climbing up (w-)",
+              "answer": {
+                "title": "wejść / wjechać",
+                "text": "Go in on foot: wejść do + genitive (wszedł, weszła), habit wchodzić. Climb onto: wejść na + accusative. By vehicle: wjechać / wjeżdżać.",
+                "examples": [
+                  {
+                    "pl": "Wszedłem do sklepu.",
+                    "en": "I went into the shop."
+                  },
+                  {
+                    "pl": "Proszę, niech pan wchodzi!",
+                    "en": "Come in, please!"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Getting as far as, reaching (do-)",
+              "answer": {
+                "title": "dojść / dojechać",
+                "text": "Reach a place: dojść / dochodzić on foot, dojechać / dojeżdżać by vehicle, with do + genitive. Dojeżdżać also means \"commute\".",
+                "examples": [
+                  {
+                    "pl": "Jak dojechać do centrum?",
+                    "en": "How do I get to the centre?"
+                  },
+                  {
+                    "pl": "Agata dojeżdża do pracy pociągiem.",
+                    "en": "Agata commutes to work by train."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Crossing, going through or past (prze-)",
+              "answer": {
+                "title": "przejść / przejechać",
+                "text": "Cross: przejść / przechodzić on foot, przejechać / przejeżdżać by vehicle, with przez + accusative. Przejechać przystanek = miss your stop.",
+                "examples": [
+                  {
+                    "pl": "Ostrożnie przechodź przez ulicę!",
+                    "en": "Cross the street carefully!"
+                  },
+                  {
+                    "pl": "Przejechałam przystanek.",
+                    "en": "I missed my stop."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Going away, departing (od-)",
+              "answer": {
+                "title": "odejść / odjechać",
+                "text": "Move away: odejść / odchodzić on foot (odszedł, odeszła), odjechać / odjeżdżać by vehicle, with od + genitive. Trains and buses odjeżdżają.",
+                "examples": [
+                  {
+                    "pl": "Pociąg odjeżdża za pięć minut.",
+                    "en": "The train leaves in five minutes."
+                  },
+                  {
+                    "pl": "Nie odchodź!",
+                    "en": "Don't go away!"
                   }
                 ]
               }
