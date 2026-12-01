@@ -158,15 +158,15 @@ async function main() {
   });
   await test("\"soon\" level: planned topics without links or checkboxes, no test or cheat sheet card, \"soon\" in the sidebar", async function () {
     const s = await session(1280, 900, true);
-    await visit(s.page, "#/b1");
+    await visit(s.page, "#/b2");
     const t = await viewText(s.page);
-    ok(/B1 is on its way\. The topics below are what it will cover\./.test(t), "lead");
+    ok(/B2 is on its way\. The topics below are what it will cover\./.test(t), "lead");
     ok(await s.page.locator(".essentials .ess-item.is-planned").count() > 10, "planned topics");
     ok(await s.page.locator(".essentials a, .essentials input").count() === 0, "links or checkboxes on a soon level");
     ok(await s.page.locator(".lf-level-card, .cheatsheet-card").count() === 0, "final test / cheat sheet card");
-    ok(/soon/.test(await s.page.innerText('#level-list a[href="#/b1"]')), "sidebar label");
-    await visit(s.page, "#/b1/test");
-    ok(/B1 is on its way/.test(await viewText(s.page)), "final test of a soon level");
+    ok(/soon/.test(await s.page.innerText('#level-list a[href="#/b2"]')), "sidebar label");
+    await visit(s.page, "#/b2/test");
+    ok(/B2 is on its way/.test(await viewText(s.page)), "final test of a soon level");
     await s.ctx.close();
   });
   await test("topic page: A1 pages render with their title and the trail bar (an available level has no pending pages: the validator requires them)", async function () {
@@ -196,14 +196,14 @@ async function main() {
   });
 
   console.log("\nTrail generated from the syllabus (E9)");
-  await test("trail: A1 and A2 have 53 stops + 10 checkpoints; four soon lands dimmed; one current stop; sheet opens and closes", async function () {
+  await test("trail: A1, A2 and B1 have 79 stops + 15 checkpoints; three soon lands dimmed; one current stop; sheet opens and closes", async function () {
     const s = await session(1280, 900, true);
     await visit(s.page, "#/trail", 1500);
     ok(await s.page.locator(".sz-level").count() === 6, "lands");
-    ok(await s.page.locator(".sz-level.is-soon").count() === 4, "soon lands");
+    ok(await s.page.locator(".sz-level.is-soon").count() === 3, "soon lands");
     ok(/Coming soon/.test(await s.page.innerText(".sz-level.is-soon")), "\"Coming soon\"");
-    ok(await s.page.locator(".sz-node").count() === 63, "nodes (A1 25 + 5, A2 28 + 5): " + await s.page.locator(".sz-node").count());
-    ok(await s.page.locator(".sz-node.is-review").count() === 10, "checkpoints");
+    ok(await s.page.locator(".sz-node").count() === 94, "nodes (A1 25 + 5, A2 28 + 5, B1 26 + 5): " + await s.page.locator(".sz-node").count());
+    ok(await s.page.locator(".sz-node.is-review").count() === 15, "checkpoints");
     ok(await s.page.locator(".sz-node.is-current").count() === 1, "one current stop");
     ok((await s.page.locator(".sz-node.is-current").getAttribute("data-stop")) === "a1-grammar-alphabet-pronunciation", "first topic is current");
     await s.page.focus(".sz-node.is-current button");
@@ -240,12 +240,12 @@ async function main() {
     ok(st.version === 1 && st.stops["a1-cases-accusative"] && st.stops["a1-cases-accusative"].best === 4, "saved in plm.trail.<id>");
     await s.ctx.close();
   });
-  await test("Today for a new profile: A1 is \"here\", the four lands after A2 are soon, map progress counts A1 and A2", async function () {
+  await test("Today for a new profile: A1 is \"here\", the three lands after B1 are soon, map progress counts A1, A2 and B1", async function () {
     const s = await session(1280, 900, true);
     await visit(s.page, "#/today", 1500);
     ok(await s.page.locator(".trail-station.is-current.lvl-A1").count() === 1, "current station");
-    ok(await s.page.locator(".trail-station.is-soon").count() === 4, "soon stations");
-    ok(await s.page.locator(".map-seg").count() === 2, "map segments: " + await s.page.locator(".map-seg").count());
+    ok(await s.page.locator(".trail-station.is-soon").count() === 3, "soon stations");
+    ok(await s.page.locator(".map-seg").count() === 3, "map segments: " + await s.page.locator(".map-seg").count());
     await s.ctx.close();
   });
 
@@ -666,9 +666,9 @@ async function main() {
     await s.page.waitForTimeout(1200); // the result card animates in (GSAP autoAlpha)
     const res = await viewText(s.page);
     ok(/Estimated level: [ABC][12]/.test(res) && /is coming soon/.test(res), "result: " + res.slice(res.indexOf("Estimated"), res.indexOf("Estimated") + 200));
-    await s.page.click("a:has-text('Start the trail at A2')"); // C1 is soon: the highest available level
+    await s.page.click("a:has-text('Start the trail at B1')"); // C1 is soon: the highest available level
     await s.page.waitForTimeout(600);
-    ok(/Starting point: A2 · Forest \(from the placement test\)/.test(await viewText(s.page)), "trail: starting point");
+    ok(/Starting point: B1 · Hills \(from the placement test\)/.test(await viewText(s.page)), "trail: starting point");
     await visit(s.page, "#/trail/a1-cases-accusative");
     await s.page.click("button:has-text('Quiz (4 questions)')");
     await s.page.waitForTimeout(400);
@@ -830,7 +830,7 @@ async function main() {
       ok(!(await s.page.$(".lab-skeleton")), r + ": still loading");
     }
     await visit(s.page, "#/lab/vocative", 700);
-    ok(/Vocative card is being written/.test(await viewText(s.page)), "card not written yet");
+    ok(/Vocative/.test(await viewText(s.page)) && !/being written/.test(await viewText(s.page)), "vocative card written (B1)");
     await visit(s.page, "#/lab/forms/model/nope", 700);
     ok(/no such model phrase/.test(await viewText(s.page)), "unknown model");
     ok(!s.page.errs.length, "JS errors: " + s.page.errs[0]);
@@ -841,15 +841,15 @@ async function main() {
     await visit(s.page, "#/lab", 800);
     const names = await s.page.$$eval(".lab-case-grid .lab-tile-name", function (n) { return n.map(function (x) { return x.textContent.trim(); }); });
     ok(names.join(",") === "Nominative,Genitive,Dative,Accusative,Instrumental,Locative,Vocative", "order: " + names.join(","));
-    ok((await s.page.$$("a.lab-tile")).length === 6, "the six written cards (the A1 and A2 cases) are links");
+    ok((await s.page.$$("a.lab-tile")).length === 7, "all seven cards are written and are links");
     await s.page.focus("a.lab-tile[data-case=nominative]");
     await s.page.keyboard.press("ArrowRight");
     ok(await s.page.evaluate(function () { return document.activeElement.dataset.case; }) === "genitive", "ArrowRight");
     await s.page.keyboard.press("End");
-    ok(await s.page.evaluate(function () { return document.activeElement.dataset.case; }) === "locative", "End = last written card");
+    ok(await s.page.evaluate(function () { return document.activeElement.dataset.case; }) === "vocative", "End = last written card");
     await s.page.keyboard.press("Enter");
     await s.page.waitForTimeout(500);
-    ok(/#\/lab\/locative$/.test(s.page.url()), "Enter opens the card");
+    ok(/#\/lab\/vocative$/.test(s.page.url()), "Enter opens the card");
     await s.page.keyboard.press("?");
     await s.page.waitForTimeout(300);
     ok(/Shortcuts in the lab/.test(await s.page.innerText("body")), "? lists the lab shortcuts");
