@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "b1-cases-dates-numerals",
+  "topic": "b1-cases-dates-numerals",
+  "level": "B1",
+  "title": "Stop: dates and numerals with people",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-cases-dates-numerals-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Urodziłam się ___ maja. (on the 1st of May)",
+      "options": ["pierwszy", "pierwszego", "pierwszym", "jeden"],
+      "correct": 1,
+      "explanation": "\"On\" a date takes the genitive of the ordinal: pierwszego maja.",
+      "optionNotes": ["Nominative: only for saying what date it is (Dziś jest pierwszy maja).", null, "The locative is for years after w: w … roku.", "Dates use ordinals (first), not plain numbers (one)."]
+    },
+    {
+      "id": "b1-cases-dates-numerals-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Przeprowadziliśmy się do Poznania w dwa tysiące ___ roku. (in 2020)",
+      "options": ["dwadzieścia", "dwudziesty", "dwudziestym", "dwudziestego"],
+      "correct": 2,
+      "explanation": "\"In\" a year is w + locative, and the year is an ordinal: w dwa tysiące dwudziestym roku.",
+      "optionNotes": ["A plain number, as in English \"twenty-twenty\".", "Nominative ordinal: the year after w needs the locative.", null, "Genitive: for a full date with a day (piątego maja … dwudziestego roku), not after w."]
+    },
+    {
+      "id": "b1-cases-dates-numerals-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Mam ___ i siostrę. (two brothers)",
+      "options": ["dwa bracia", "dwóch braci", "dwie braci", "dwoje braci"],
+      "correct": 1,
+      "explanation": "Men are counted with dwóch + genitive plural: dwóch braci.",
+      "optionNotes": ["The 2–4 rule for things; men take dwóch.", null, "Dwie is for feminine nouns.", "Dwoje is for children, or for a man and a woman together."]
+    },
+    {
+      "id": "b1-cases-dates-numerals-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Ania i Paweł mają ___ dzieci.",
+      "options": ["troje", "trzy", "trzech", "trzej"],
+      "correct": 0,
+      "explanation": "Children are counted with collective numbers: dwoje, troje, czworo + genitive plural.",
+      "optionNotes": [null, "Trzy is for things, animals and women.", "Trzech is for men.", "Trzej is for men, with the nominative plural."]
+    }
+  ]
+}

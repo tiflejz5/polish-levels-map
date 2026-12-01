@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "b1-cases-verb-government",
+  "topic": "b1-cases-verb-government",
+  "level": "B1",
+  "title": "Stop: verbs and their cases",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-cases-verb-government-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Od miesiąca szukam ___. (I've been looking for a new job for a month.)",
+      "options": ["nowa praca", "nową pracę", "nowej pracy", "nową pracą"],
+      "correct": 2,
+      "explanation": "Szukać takes the genitive, adjective included: nowej pracy.",
+      "optionNotes": ["Nominative: the object needs a case.", "Accusative: English \"look for\" suggests a plain object, but szukać takes the genitive.", null, "Instrumental, as after zajmować się."]
+    },
+    {
+      "id": "b1-cases-verb-government-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Czekam ___ od dwudziestu minut.",
+      "options": ["na autobus", "autobus", "na autobusie", "autobusu"],
+      "correct": 0,
+      "explanation": "\"Wait for\" is czekać na + accusative: na autobus.",
+      "optionNotes": [null, "Czekać needs na for \"wait for\".", "Na + locative is a place (on the bus), not \"for\".", "The genitive does not follow czekać here; use na + accusative."]
+    },
+    {
+      "id": "b1-cases-verb-government-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Moja siostra zajmuje się ___. (My sister works in marketing.)",
+      "options": ["marketing", "marketingu", "marketingiem", "o marketingu"],
+      "correct": 2,
+      "explanation": "Zajmować się takes the instrumental: marketingiem.",
+      "optionNotes": ["Nominative or accusative: zajmować się needs the instrumental.", "Genitive, as after szukać.", null, "No preposition after zajmować się."]
+    },
+    {
+      "id": "b1-cases-verb-government-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Which sentence is correct?",
+      "options": ["Gram gitarę.", "Gram w gitarę.", "Gram gitarą.", "Gram na gitarze."],
+      "correct": 3,
+      "explanation": "Instruments take grać na + locative: na gitarze. Games and sports take grać w + accusative.",
+      "optionNotes": ["A word-for-word copy of \"play the guitar\".", "W + accusative is for games and sports: grać w tenisa.", "The instrumental does not follow grać.", null]
+    }
+  ]
+}

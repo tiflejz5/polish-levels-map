@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-grammar-passive-voice",
+  "topic": "b1-grammar-passive-voice",
+  "level": "B1",
+  "title": "Stop: passive voice",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-grammar-passive-voice-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Sklep jest ___ do poniedziałku.",
+      "options": [
+        "zamknięty",
+        "zamknięta",
+        "zamknięte",
+        "zamknął"
+      ],
+      "correct": 0,
+      "explanation": "The passive form agrees with the subject: sklep is masculine, so zamknięty.",
+      "optionNotes": [
+        null,
+        "Feminine: sklep is masculine.",
+        "Neuter: sklep is masculine.",
+        "Zamknął is the active past: he closed."
+      ]
+    },
+    {
+      "id": "b1-grammar-passive-voice-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Okno zostało ___.",
+      "options": [
+        "otworzone",
+        "otwarte",
+        "otwierane",
+        "otworzyło"
+      ],
+      "correct": 1,
+      "explanation": "The passive form of otworzyć is irregular: otwarty, otwarta, otwarte.",
+      "optionNotes": [
+        "A regular-looking form that does not exist in the standard language.",
+        null,
+        "Imperfective: zostać goes with a perfective form.",
+        "Active past: it opened."
+      ]
+    },
+    {
+      "id": "b1-grammar-passive-voice-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Ten dom został zbudowany ___ mojego dziadka. (by my grandfather)",
+      "options": [
+        "od",
+        "z",
+        "przez",
+        "dla"
+      ],
+      "correct": 2,
+      "explanation": "The doer in a passive sentence is przez + accusative.",
+      "optionNotes": [
+        "Od means \"from\"; the doer takes przez.",
+        "Z means \"from, out of\".",
+        null,
+        "Dla means \"for\": the house was built for him."
+      ]
+    },
+    {
+      "id": "b1-grammar-passive-voice-q4",
+      "type": "multiple-choice",
+      "kind": "function",
+      "prompt": "How do you say \"I was born in Leeds\"? (a man speaking)",
+      "options": [
+        "Byłem urodzony w Leeds.",
+        "Zostałem urodzony w Leeds.",
+        "Urodziłem w Leeds.",
+        "Urodziłem się w Leeds."
+      ],
+      "correct": 3,
+      "explanation": "\"Be born\" is urodzić się, an active verb with się, not a passive.",
+      "optionNotes": [
+        "A word-for-word copy of \"I was born\".",
+        "A word-for-word copy of \"I was born\" with zostać.",
+        "Urodzić without się means \"give birth\".",
+        null
+      ]
+    }
+  ]
+}

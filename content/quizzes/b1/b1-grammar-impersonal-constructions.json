@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-grammar-impersonal-constructions",
+  "topic": "b1-grammar-impersonal-constructions",
+  "level": "B1",
+  "title": "Stop: impersonal constructions",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-grammar-impersonal-constructions-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "A sign in a restaurant: \"No smoking here.\"",
+      "options": [
+        "Tu nie się pali.",
+        "Tu się nie pali.",
+        "Jeden tu nie pali.",
+        "Tu nie palisz."
+      ],
+      "correct": 1,
+      "explanation": "A rule for everyone: się + 3rd person singular. Się never goes between nie and the verb: Tu się nie pali.",
+      "optionNotes": [
+        "Się never goes between nie and the verb.",
+        null,
+        "\"One\" in general is not jeden.",
+        "This speaks to one person (you don't smoke), not a rule for everyone."
+      ]
+    },
+    {
+      "id": "b1-grammar-impersonal-constructions-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___, że to najlepsza pizzeria w mieście. (It is said that…)",
+      "options": [
+        "Jest powiedziane",
+        "To się mówi",
+        "Mówi się",
+        "Mówi"
+      ],
+      "correct": 2,
+      "explanation": "\"It is said, they say\" in general: mówi się, że…",
+      "optionNotes": [
+        "A word-for-word copy of \"it is said\".",
+        "No to: the verb starts the sentence.",
+        null,
+        "Mówi without się means \"he / she says\"."
+      ]
+    },
+    {
+      "id": "b1-grammar-impersonal-constructions-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "W zeszłym roku ___ nowy most. (A new bridge was built.)",
+      "options": [
+        "zbudowano",
+        "zbudowało",
+        "zbudowało się",
+        "zbudowany"
+      ],
+      "correct": 0,
+      "explanation": "The -no / -to form describes a past event with no subject: zbudowano.",
+      "optionNotes": [
+        null,
+        "Zbudowało needs a neuter subject (it built).",
+        "The się past describes habits (Kiedyś pisało się listy); for one finished event use zbudowano.",
+        "Zbudowany needs został: most został zbudowany."
+      ]
+    },
+    {
+      "id": "b1-grammar-impersonal-constructions-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "W centrum otwarto ___. (A new library was opened in the centre.)",
+      "options": [
+        "nowa biblioteka",
+        "nowej biblioteki",
+        "nową biblioteką",
+        "nową bibliotekę"
+      ],
+      "correct": 3,
+      "explanation": "After the -no / -to form the object stays in the accusative: nową bibliotekę.",
+      "optionNotes": [
+        "Nominative: the library is the object here, not the subject.",
+        "Genitive: there is no nie.",
+        "Instrumental.",
+        null
+      ]
+    }
+  ]
+}

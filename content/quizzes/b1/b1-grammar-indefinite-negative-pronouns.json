@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b1-grammar-indefinite-negative-pronouns",
+  "topic": "b1-grammar-indefinite-negative-pronouns",
+  "level": "B1",
+  "title": "Stop: someone, anyone, no one",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Which sentence means \"Nobody came\"?",
+      "options": [
+        "Nikt przyszedł.",
+        "Ktoś nie przyszedł.",
+        "Nikt nie przyszedł.",
+        "Nie przyszedł ktoś."
+      ],
+      "correct": 2,
+      "explanation": "A ni- word needs nie on the verb: Nikt nie przyszedł.",
+      "optionNotes": [
+        "English-style single negative: Polish needs nie as well.",
+        "This means \"Someone didn't come\".",
+        null,
+        "This means \"Someone didn't come\"."
+      ]
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Nie znam tu ___. (I don't know anyone here.)",
+      "options": [
+        "nikt",
+        "nikogo",
+        "ktoś",
+        "nikomu"
+      ],
+      "correct": 1,
+      "explanation": "Znać takes an object, and after nie it is in the genitive: nikogo.",
+      "optionNotes": [
+        "Nominative: the form for the subject.",
+        null,
+        "Ktoś means \"someone\"; after nie use a ni- word.",
+        "Dative, as after pomagać."
+      ]
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Nie mam ___ pomysłu. (I have no idea at all.)",
+      "options": [
+        "żaden",
+        "żadny",
+        "każdego",
+        "żadnego"
+      ],
+      "correct": 3,
+      "explanation": "After nie, żaden and its noun take the genitive: żadnego pomysłu.",
+      "optionNotes": [
+        "Nominative: after nie the object is in the genitive.",
+        "There is no form żadny.",
+        "Każdy means \"every\".",
+        null
+      ]
+    },
+    {
+      "id": "b1-grammar-indefinite-negative-pronouns-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ koleżanki przyszły na imprezę. (All my female friends came to the party.)",
+      "options": [
+        "Wszystkie",
+        "Wszyscy",
+        "Wszystko",
+        "Każdy"
+      ],
+      "correct": 0,
+      "explanation": "Wszyscy is only for groups with men; for women, things and animals use wszystkie.",
+      "optionNotes": [
+        null,
+        "Wszyscy is for groups with men.",
+        "Wszystko means \"everything\".",
+        "Każdy is singular: każda koleżanka."
+      ]
+    }
+  ]
+}

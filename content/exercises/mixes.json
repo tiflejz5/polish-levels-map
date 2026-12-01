@@ -188,6 +188,21 @@
       ]
     },
     {
+      "id": "mix-b1-u5",
+      "title": "Unit review: Precision",
+      "description": "Verbs and their cases, dates and numerals with people, someone and no one, impersonal forms and the passive, mixed.",
+      "level": "B1",
+      "count": 15,
+      "mode": "learn",
+      "topics": [
+        "b1-cases-verb-government",
+        "b1-cases-dates-numerals",
+        "b1-grammar-indefinite-negative-pronouns",
+        "b1-grammar-impersonal-constructions",
+        "b1-grammar-passive-voice"
+      ]
+    },
+    {
       "id": "mix-a1-cases",
       "title": "All five A1 cases",
       "description": "Nominative, instrumental, accusative, genitive and locative side by side: choose the ending each little word or verb asks for.",
