@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-vocabulary-word-formation",
+  "topic": "b2-vocabulary-word-formation",
+  "level": "B2",
+  "title": "Stop: word formation",
+  "passScore": 3,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Kupuję chleb w ___ na rogu. (at the bakery on the corner)",
+      "options": [
+        "piekarzu",
+        "piekarni",
+        "piekarnię",
+        "piekarce"
+      ],
+      "correct": 1,
+      "explanation": "-arnia names a place: piekarnia (bakery). W + locative: w piekarni.",
+      "optionNotes": [
+        "Piekarz is the baker, a person.",
+        null,
+        "Accusative: w + accusative is not \"where\".",
+        "Piekarka is a woman baker."
+      ],
+      "id": "b2-vocabulary-word-formation-q1"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Moja sąsiadka jest ___. (She's a writer.)",
+      "options": [
+        "pisarz",
+        "pisarką",
+        "pisarka",
+        "pisarzką"
+      ],
+      "correct": 1,
+      "explanation": "For a woman use the feminine form, in the instrumental after być: pisarką.",
+      "optionNotes": [
+        "Masculine and nominative.",
+        null,
+        "Nominative; after jest use the instrumental.",
+        "The feminine of pisarz is pisarka; there is no -zka."
+      ],
+      "id": "b2-vocabulary-word-formation-q2"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Ta aplikacja jest ___. (It costs nothing.)",
+      "options": [
+        "wolna",
+        "bezpłatna",
+        "pusta",
+        "bezrobotna"
+      ],
+      "correct": 1,
+      "explanation": "\"Free of charge\" is bezpłatny or darmowy.",
+      "optionNotes": [
+        "Wolny means not busy, or slow.",
+        null,
+        "Pusty means empty.",
+        "Bezrobotny means unemployed."
+      ],
+      "id": "b2-vocabulary-word-formation-q3"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Mieszkamy w ___ kamienicy. (in a tenement house built before the war)",
+      "options": [
+        "przedwojennej",
+        "powojennej",
+        "przedwojenna",
+        "bezwojennej"
+      ],
+      "correct": 0,
+      "explanation": "Przed- means \"before\": przedwojenny (pre-war). W + locative: w przedwojennej.",
+      "optionNotes": [
+        null,
+        "Po- means \"after\": post-war.",
+        "Nominative; w here needs the locative.",
+        "There is no such word."
+      ],
+      "id": "b2-vocabulary-word-formation-q4"
+    }
+  ]
+}

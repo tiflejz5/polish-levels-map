@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-grammar-word-order-emphasis",
+  "topic": "b2-grammar-word-order-emphasis",
+  "level": "B2",
+  "title": "Stop: word order",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b2-grammar-word-order-emphasis-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Bardzo ___ podoba twój pomysł. (I really like your idea.)",
+      "options": [
+        "mnie się",
+        "się mnie",
+        "mi się",
+        "się mi"
+      ],
+      "correct": 2,
+      "explanation": "A short dative pronoun goes before się: mi się.",
+      "optionNotes": [
+        "The long form mnie is for emphasis at the start: Mnie się podoba.",
+        "Wrong order and the long form.",
+        null,
+        "The pronoun goes before się."
+      ]
+    },
+    {
+      "id": "b2-grammar-word-order-emphasis-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Nie martw się!",
+        "Się nie martw!",
+        "Nie się martw!",
+        "Martw nie się!"
+      ],
+      "correct": 0,
+      "explanation": "Się never starts a sentence and never stands between nie and the verb.",
+      "optionNotes": [
+        null,
+        "Się cannot be first.",
+        "Nothing goes between nie and the verb.",
+        "Nie goes before the verb."
+      ]
+    },
+    {
+      "id": "b2-grammar-word-order-emphasis-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Znasz Marka? — Tak, znam ___ od dziecka. (Yes, I've known him since childhood.)",
+      "options": [
+        "jego",
+        "jemu",
+        "mu",
+        "go"
+      ],
+      "correct": 3,
+      "explanation": "No emphasis: the short accusative go.",
+      "optionNotes": [
+        "Jego is for emphasis or contrast: Jego znam, jej nie.",
+        "Dative, long form.",
+        "Dative; znać takes the accusative.",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-word-order-emphasis-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Uczę się ___. (I'm learning Polish.)",
+      "options": [
+        "polski język",
+        "języka polskiego",
+        "językiem polskim",
+        "język polski"
+      ],
+      "correct": 1,
+      "explanation": "An adjective that names a type goes after the noun; uczyć się takes the genitive.",
+      "optionNotes": [
+        "Wrong order and the nominative.",
+        null,
+        "Instrumental; uczyć się takes the genitive.",
+        "Nominative; uczyć się takes the genitive."
+      ]
+    }
+  ]
+}

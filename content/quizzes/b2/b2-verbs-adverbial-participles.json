@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-verbs-adverbial-participles",
+  "topic": "b2-verbs-adverbial-participles",
+  "level": "B2",
+  "title": "Stop: adverbial participles",
+  "passScore": 3,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ do pracy, zawsze słucham radia. (On my way to work, I always listen to the radio.)",
+      "options": [
+        "Idąc",
+        "Idący",
+        "Iść",
+        "Idę"
+      ],
+      "correct": 0,
+      "explanation": "Two actions at the same time with one subject: -ąc. Idąc never changes its form.",
+      "optionNotes": [
+        null,
+        "Idący is the adjectival participle and needs a noun.",
+        "An infinitive cannot introduce this phrase.",
+        "Idę is a full verb; two verbs would need a conjunction."
+      ],
+      "id": "b2-verbs-adverbial-participles-q1"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Czytając książkę, zadzwonił telefon.",
+        "Kiedy czytałem książkę, zadzwonił telefon.",
+        "Czytający książkę, zadzwonił telefon.",
+        "Przeczytając książkę, zadzwonił telefon."
+      ],
+      "correct": 1,
+      "explanation": "The participle needs the same subject as the main verb. The phone was not reading, so use kiedy + a full verb.",
+      "optionNotes": [
+        "The subject of zadzwonił is telefon, and the phone was not reading.",
+        null,
+        "-ący is an adjective and does not fix the subject problem.",
+        "There is no -ąc form from a perfective verb."
+      ],
+      "id": "b2-verbs-adverbial-participles-q2"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ list, schował go do szuflady. (Having read the letter, he put it away in a drawer.)",
+      "options": [
+        "Czytając",
+        "Przeczytawszy",
+        "Przeczytając",
+        "Przeczytany"
+      ],
+      "correct": 1,
+      "explanation": "One finished action before another: the perfective -wszy form, przeczytawszy.",
+      "optionNotes": [
+        "Czytając means \"while reading\", not \"having read\".",
+        null,
+        "There is no -ąc form from a perfective verb.",
+        "Przeczytany is passive: \"read\" describing a noun."
+      ],
+      "id": "b2-verbs-adverbial-participles-q3"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Nie ___ drogi, zapytaliśmy przechodnia. (Not knowing the way, we asked a passer-by.)",
+      "options": [
+        "znając",
+        "znający",
+        "poznawszy",
+        "znany"
+      ],
+      "correct": 0,
+      "explanation": "A reason, same subject (we): the -ąc form. Nie is written apart from it: nie znając.",
+      "optionNotes": [
+        null,
+        "Znający is the adjectival participle and needs a noun.",
+        "Poznawszy means \"having got to know\".",
+        "Znany means \"known\"."
+      ],
+      "id": "b2-verbs-adverbial-participles-q4"
+    }
+  ]
+}

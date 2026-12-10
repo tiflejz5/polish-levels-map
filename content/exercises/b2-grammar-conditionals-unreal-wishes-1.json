@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "id": "b2-grammar-conditionals-unreal-wishes-1",
+  "topic": "b2-grammar-conditionals-unreal-wishes",
+  "level": "B2",
+  "title": "If only…: check yourself",
+  "intro": "10 tasks: gdyby for the past, szkoda, że and żałuję, że, gdyby tylko, oby and żeby tylko.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "gdyby",
+        "past-unreal"
+      ],
+      "prompt": "___ mi powiedział wcześniej, kupiłbym bilety. (If you'd told me earlier, I'd have bought the tickets.)",
+      "options": [
+        "Gdybyś",
+        "Jeśli",
+        "Kiedy",
+        "Żebyś"
+      ],
+      "correct": 0,
+      "explanation": "An unreal condition starts with gdyby, with the ending of the person: gdybyś (you).",
+      "optionNotes": [
+        null,
+        "Jeśli is for real conditions and needs a verb with a person: jeśli powiedziałeś.",
+        "Kiedy means \"when\".",
+        "Żebyś is for purpose or wishes, not conditions."
+      ]
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "gdyby-nie",
+        "conditional"
+      ],
+      "prompt": "Gdyby nie korki, ___ na czas. (If it weren't for the traffic, we'd have been on time.)",
+      "options": [
+        "byliśmy",
+        "będziemy",
+        "bylibyście",
+        "bylibyśmy"
+      ],
+      "correct": 3,
+      "explanation": "The result of an unreal condition is in the conditional: bylibyśmy (we).",
+      "optionNotes": [
+        "Past: it says what really happened.",
+        "Future: not an unreal result.",
+        "Bylibyście is \"you (plural) would be\".",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-03",
+      "type": "multiple-choice",
+      "kind": "function",
+      "tags": [
+        "oby",
+        "wishes"
+      ],
+      "prompt": "Your friend has an exam tomorrow. What do you say?",
+      "options": [
+        "Szkoda, że ci dobrze poszło!",
+        "Żałuję, że ci dobrze pójdzie!",
+        "Oby ci dobrze poszło!",
+        "Gdyby ci dobrze poszło!"
+      ],
+      "correct": 2,
+      "explanation": "A hope for the future: oby + past form.",
+      "optionNotes": [
+        "Szkoda, że means \"it's a pity that\".",
+        "Żałuję, że means \"I regret that\".",
+        null,
+        "Gdyby is about something unreal; for a hope about tomorrow use oby."
+      ]
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "regret",
+        "zaluje"
+      ],
+      "context": "I regret not buying that flat.",
+      "text": "Żałuję, że nie {{1}} tego mieszkania.",
+      "gaps": [
+        {
+          "accepted": [
+            "kupiłem",
+            "kupiłam"
+          ],
+          "hint": "(kupić)"
+        }
+      ],
+      "explanation": "Żałuję, że + the normal past; nie + genitive: tego mieszkania."
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-05",
+      "type": "gap-fill",
+      "tags": [
+        "gdyby-tylko",
+        "wishes"
+      ],
+      "context": "If only it weren't so cold!",
+      "text": "Gdyby tylko nie {{1}} tak zimno!",
+      "gaps": [
+        {
+          "accepted": [
+            "było"
+          ],
+          "hint": "(być)"
+        }
+      ],
+      "explanation": "Gdyby tylko + the past form: było."
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-06",
+      "type": "gap-fill",
+      "tags": [
+        "oby",
+        "endings"
+      ],
+      "context": "Get well soon! (to a woman)",
+      "text": "{{1}} szybko wyzdrowiała!",
+      "gaps": [
+        {
+          "accepted": [
+            "Obyś"
+          ],
+          "hint": "(oby)"
+        }
+      ],
+      "explanation": "Oby takes the personal ending of the person: obyś (you)."
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-07",
+      "type": "find-error",
+      "tags": [
+        "szkoda-ze",
+        "conditional"
+      ],
+      "tokens": [
+        "Szkoda,",
+        "że",
+        "nie",
+        "przyszedłbyś",
+        "na",
+        "moje",
+        "urodziny."
+      ],
+      "errorRange": [
+        3,
+        3
+      ],
+      "fixes": [
+        "przyszedłeś",
+        "przyszłaś"
+      ],
+      "explanation": "After szkoda, że use the normal past, not the conditional: nie przyszedłeś."
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-08",
+      "type": "paradigm",
+      "tags": [
+        "gdyby",
+        "endings"
+      ],
+      "prompt": "Give gdyby with the ending of each person.",
+      "lemma": "gdyby",
+      "gloss": "if (unreal)",
+      "cells": [
+        {
+          "label": "(ja) … miał czas",
+          "accepted": [
+            "gdybym"
+          ]
+        },
+        {
+          "label": "(ty) … miał czas",
+          "accepted": [
+            "gdybyś"
+          ]
+        },
+        {
+          "label": "(on) … miał czas",
+          "accepted": [
+            "gdyby"
+          ]
+        },
+        {
+          "label": "(my) … mieli czas",
+          "accepted": [
+            "gdybyśmy"
+          ]
+        },
+        {
+          "label": "(wy) … mieli czas",
+          "accepted": [
+            "gdybyście"
+          ]
+        },
+        {
+          "label": "(oni) … mieli czas",
+          "accepted": [
+            "gdyby"
+          ]
+        }
+      ],
+      "explanation": "The endings go on gdyby, not on the verb: gdybym, gdybyś, gdyby, gdybyśmy, gdybyście, gdyby."
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-09",
+      "type": "transformation",
+      "tags": [
+        "szkoda-ze",
+        "regret"
+      ],
+      "source": "Nie poszliśmy na koncert i teraz tego żałujemy.",
+      "keyword": "szkoda",
+      "before": "",
+      "after": "na koncert.",
+      "answers": [
+        "Szkoda, że nie poszliśmy",
+        "Szkoda, że nie poszłyśmy"
+      ],
+      "explanation": "Regret about the past: szkoda, że + the normal past form."
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-1-10",
+      "type": "translate",
+      "tags": [
+        "gdyby",
+        "past-unreal"
+      ],
+      "source": "If I'd had time, I would have helped you. (a man speaking, to a friend)",
+      "accepted": [
+        "Gdybym miał czas, pomógłbym ci.",
+        "Gdybym miał czas, to bym ci pomógł.",
+        "Pomógłbym ci, gdybym miał czas.",
+        "Gdybym wtedy miał czas, pomógłbym ci.",
+        "Gdybym miał wtedy czas, pomógłbym ci.",
+        "Gdybym miał czas, to pomógłbym ci.",
+        "Jakbym miał czas, pomógłbym ci."
+      ],
+      "explanation": "Polish uses the same gdyby form for the past; wtedy can make the time clear. Jakbym is the colloquial form; in writing use gdybym."
+    }
+  ]
+}

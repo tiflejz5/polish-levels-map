@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "id": "b2-grammar-reported-speech-full-1",
+  "topic": "b2-grammar-reported-speech-full",
+  "level": "B2",
+  "title": "Claims, orders and denials: check yourself",
+  "intro": "10 tasks: twierdzić, przyznać, obiecać, kazać, poradzić, zaproponować, zaprzeczyć and reported questions.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b2-grammar-reported-speech-full-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "kazac",
+        "dative"
+      ],
+      "prompt": "Mama kazała ___ posprzątać pokój. (Mum told me to tidy my room.)",
+      "options": [
+        "ja",
+        "mną",
+        "mi",
+        "mnie"
+      ],
+      "correct": 2,
+      "explanation": "Kazać takes the dative: mi.",
+      "optionNotes": [
+        "Nominative.",
+        "Instrumental.",
+        null,
+        "Accusative / genitive; kazać needs the dative."
+      ]
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-02",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "tags": [
+        "twierdzic",
+        "attitude"
+      ],
+      "prompt": "Kuba ___, że był chory. (Kuba claims he was ill, but I'm not sure I believe him.)",
+      "options": [
+        "ostrzega",
+        "twierdzi",
+        "przyznaje",
+        "obiecuje"
+      ],
+      "correct": 1,
+      "explanation": "Twierdzić reports a claim the speaker may doubt.",
+      "optionNotes": [
+        "Ostrzegać means \"warn\".",
+        null,
+        "Przyznawać means \"admit\".",
+        "Obiecywać means \"promise\"."
+      ]
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-03",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "zaproponowac",
+        "offer"
+      ],
+      "prompt": "Zaproponowała, ___ mnie podwiezie. (She offered to give me a lift.)",
+      "options": [
+        "że",
+        "żeby",
+        "czy",
+        "jakoby"
+      ],
+      "correct": 0,
+      "explanation": "The speaker offers to do it herself: zaproponować, że + future.",
+      "optionNotes": [
+        null,
+        "Żeby is for suggesting that someone else does it, with a past form.",
+        "Czy is for reported questions.",
+        "Jakoby is for doubtful claims and denials."
+      ]
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "poradzic",
+        "zeby"
+      ],
+      "context": "The doctor advised me to sleep more.",
+      "text": "Lekarz poradził mi, {{1}} więcej spał.",
+      "gaps": [
+        {
+          "accepted": [
+            "żebym",
+            "abym",
+            "bym"
+          ]
+        }
+      ],
+      "explanation": "Advice to another person: żeby + the ending of the person (żebym) + the past form."
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-05",
+      "type": "gap-fill",
+      "tags": [
+        "przyznac"
+      ],
+      "context": "In the end she admitted that it had been her idea.",
+      "text": "W końcu {{1}}, że to był jej pomysł.",
+      "gaps": [
+        {
+          "accepted": [
+            "przyznała",
+            "przyznała się"
+          ],
+          "hint": "(przyznać)"
+        }
+      ],
+      "explanation": "Przyznać, że = admit that. Przyznała się, że… is common in speech, but the norm is przyznała, że…"
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-06",
+      "type": "gap-fill",
+      "tags": [
+        "reported-question",
+        "czy"
+      ],
+      "context": "I don't know if I'll make it.",
+      "text": "Nie wiem, {{1}} zdążę.",
+      "gaps": [
+        {
+          "accepted": [
+            "czy"
+          ]
+        }
+      ],
+      "explanation": "\"If, whether\" in a reported question is czy."
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-07",
+      "type": "transformation",
+      "tags": [
+        "zaprzeczyc",
+        "negation"
+      ],
+      "source": "Ewa: „Nie byłam w Warszawie.”",
+      "keyword": "zaprzeczyła",
+      "before": "Ewa",
+      "after": "w Warszawie.",
+      "answers": [
+        "zaprzeczyła, że była",
+        "zaprzeczyła, jakoby była",
+        "zaprzeczyła, żeby była"
+      ],
+      "explanation": "After zaprzeczyć the denied fact stays positive: zaprzeczyła, że była (formal: jakoby była)."
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-08",
+      "type": "transformation",
+      "tags": [
+        "obiecac",
+        "reporting"
+      ],
+      "source": "Ola: „Zadzwonię jutro.”",
+      "keyword": "obiecała",
+      "before": "",
+      "after": "jutro.",
+      "answers": [
+        "Ola obiecała, że zadzwoni",
+        "Ola obiecała zadzwonić"
+      ],
+      "explanation": "A promise: obiecać, że + future, or obiecać + infinitive. The tense does not shift."
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-09",
+      "type": "match",
+      "tags": [
+        "reporting-verbs",
+        "patterns"
+      ],
+      "mode": "halves",
+      "prompt": "Match the beginnings with the endings.",
+      "pairs": [
+        [
+          "Szef kazał mi",
+          "zostać dłużej."
+        ],
+        [
+          "Obiecała,",
+          "że przyjdzie."
+        ],
+        [
+          "Poprosił,",
+          "żebym zamknął okno."
+        ],
+        [
+          "Ostrzegli nas",
+          "przed burzą."
+        ],
+        [
+          "Zapytała,",
+          "czy mam czas."
+        ]
+      ],
+      "explanation": "kazać + dative + infinitive; obiecać, że; poprosić, żeby; ostrzec przed + instrumental; zapytać, czy."
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-1-10",
+      "type": "translate",
+      "tags": [
+        "kazac",
+        "dative"
+      ],
+      "source": "The teacher told us to wait.",
+      "accepted": [
+        "Nauczyciel kazał nam czekać.",
+        "Nauczycielka kazała nam czekać.",
+        "Nauczyciel kazał nam poczekać.",
+        "Nauczycielka kazała nam poczekać.",
+        "Nauczyciel kazał nam zaczekać.",
+        "Nauczycielka kazała nam zaczekać."
+      ],
+      "hint": "tell (to do) = kazać",
+      "explanation": "Kazać + dative (nam) + infinitive."
+    }
+  ]
+}

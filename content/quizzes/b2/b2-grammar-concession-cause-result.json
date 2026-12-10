@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-grammar-concession-cause-result",
+  "topic": "b2-grammar-concession-cause-result",
+  "level": "B2",
+  "title": "Stop: although, because, so",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b2-grammar-concession-cause-result-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ deszczu poszliśmy na spacer. (Despite the rain…)",
+      "options": [
+        "Chociaż",
+        "Dlatego",
+        "Mimo",
+        "Mimo że"
+      ],
+      "correct": 2,
+      "explanation": "Mimo + genitive (deszczu) means \"despite\".",
+      "optionNotes": [
+        "Chociaż needs a clause with a verb: chociaż padało.",
+        "Dlatego means \"that's why\".",
+        null,
+        "Mimo że needs a clause with a verb: mimo że padało."
+      ]
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Lot odwołano z powodu ___. (because of fog)",
+      "options": [
+        "mgła",
+        "mgły",
+        "mgłą",
+        "mgłę"
+      ],
+      "correct": 1,
+      "explanation": "Z powodu takes the genitive: mgła → mgły.",
+      "optionNotes": [
+        "Nominative.",
+        null,
+        "Instrumental.",
+        "Accusative, used after przez."
+      ]
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-q3",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "___ tobie zdałem egzamin! (Thanks to you…)",
+      "options": [
+        "Przez",
+        "Z powodu",
+        "Mimo",
+        "Dzięki"
+      ],
+      "correct": 3,
+      "explanation": "A good result: dzięki + dative (tobie).",
+      "optionNotes": [
+        "Przez is for a bad result and takes the accusative: przez ciebie.",
+        "Z powodu takes the genitive: z twojego powodu.",
+        "Mimo means \"despite\" and takes the genitive.",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-q4",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Byłem chory, ___ nie przyszedłem. (…so I didn't come.)",
+      "options": [
+        "chociaż",
+        "dlatego",
+        "dlatego że",
+        "ponieważ"
+      ],
+      "correct": 1,
+      "explanation": "Dlatego introduces the result: \"that's why, so\".",
+      "optionNotes": [
+        "Chociaż means \"although\".",
+        null,
+        "Dlatego że means \"because\": the reason, not the result.",
+        "Ponieważ means \"because\"."
+      ]
+    }
+  ]
+}

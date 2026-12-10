@@ -296,6 +296,34 @@
         "b1-grammar-relative-clauses",
         "b1-grammar-reported-speech"
       ]
+    },
+    {
+      "id": "mix-b2-u1",
+      "title": "Unit review: Participles",
+      "description": "Adjectival and adverbial participles and verbal nouns, mixed.",
+      "level": "B2",
+      "count": 15,
+      "mode": "learn",
+      "topics": [
+        "b2-verbs-adjectival-participles",
+        "b2-verbs-adverbial-participles",
+        "b2-grammar-verbal-nouns"
+      ]
+    },
+    {
+      "id": "mix-b2-u2",
+      "title": "Unit review: Complex sentences",
+      "description": "Although, because and so, unreal conditions and wishes, advanced relatives, reporting verbs and word order, mixed.",
+      "level": "B2",
+      "count": 15,
+      "mode": "learn",
+      "topics": [
+        "b2-grammar-concession-cause-result",
+        "b2-grammar-conditionals-unreal-wishes",
+        "b2-grammar-relative-pronouns-advanced",
+        "b2-grammar-reported-speech-full",
+        "b2-grammar-word-order-emphasis"
+      ]
     }
   ]
 }
