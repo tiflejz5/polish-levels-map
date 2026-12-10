@@ -30,3 +30,12 @@ The owner reviewed B1 unit 1 (Aspect in action) and had **no corrections**. The 
 12. **Government in speech.** Where natives commonly use another case in speech (*zapomniałem parasol* for *parasola*), accept it in typed answers and say in the explanation which form is the norm. Never put it in a mistakes line.
 13. **Topic links** stand at the end of a clause (*…infinitive: [[topic-id]].*), never inside parentheses: the app renders them as pills.
 14. **Pronoun and *się* before the verb** in model sentences when that is the natural order (*Bardzo za tobą tęsknię.*, *Dobrze się dogaduję…*); typed answers accept both orders.
+
+## B2 calibration (unit 1, 10 Dec 2026)
+
+The owner reviewed B2 unit 1 (Participles) and had **no corrections**. The unit 1 choices stand, in addition to the A1, A2 and B1 rules:
+
+15. **Register labels.** Bookish forms (*-wszy* participles, long participle phrases) are taught for recognition and labelled as written style, always with the spoken alternative next to them (*po powrocie*, *kiedy wrócił*).
+16. **Rule vs common usage.** A form that breaks a stated rule but is frequent in natives' speech (a dangling *-ąc* phrase: *Robiąc zakupy, ukradli mi portfel*) may be a wrong option, but its option note or explanation says what the rule is; it is not called a learner-only error.
+17. **No answer give-aways.** A set item never repeats the sentence of a quiz item of the same topic.
+18. **Feminine job titles** are described neutrally: the established forms are taught, newer ones are mentioned as spreading, without taking sides.
