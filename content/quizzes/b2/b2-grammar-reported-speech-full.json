@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-grammar-reported-speech-full",
+  "topic": "b2-grammar-reported-speech-full",
+  "level": "B2",
+  "title": "Stop: claims, orders and denials",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b2-grammar-reported-speech-full-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Kierowca kazał ___ wysiąść. (The driver told us to get off.)",
+      "options": [
+        "nas",
+        "my",
+        "nami",
+        "nam"
+      ],
+      "correct": 3,
+      "explanation": "Kazać takes the dative: nam.",
+      "optionNotes": [
+        "Accusative / genitive; kazać needs the dative.",
+        "Nominative.",
+        "Instrumental.",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Ostrzegła mnie ___. (She warned me about the dog.)",
+      "options": [
+        "od psa",
+        "przed psem",
+        "psem",
+        "na psa"
+      ],
+      "correct": 1,
+      "explanation": "Warning about a danger: ostrzec przed + instrumental.",
+      "optionNotes": [
+        "Od is not used with ostrzec.",
+        null,
+        "The preposition przed is missing.",
+        "Na is not used with ostrzec."
+      ]
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Obiecała ___. (She promised to come.)",
+      "options": [
+        "przyjść",
+        "żeby przyszła",
+        "przyjdzie",
+        "przychodzenie"
+      ],
+      "correct": 0,
+      "explanation": "Obiecać + infinitive when the same person will do it (or że przyjdzie).",
+      "optionNotes": [
+        null,
+        "A promise is not a request: no żeby.",
+        "Without że this is two main verbs.",
+        "A verbal noun does not follow obiecać here."
+      ]
+    },
+    {
+      "id": "b2-grammar-reported-speech-full-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Zaprzeczył, ___ wziął pieniądze. (He denied taking the money.)",
+      "options": [
+        "czy",
+        "jeśli",
+        "jakoby",
+        "kiedy"
+      ],
+      "correct": 2,
+      "explanation": "Zaprzeczyć, jakoby (formal) or zaprzeczyć, że; jakoby shows doubt.",
+      "optionNotes": [
+        "Czy is for reported questions.",
+        "Jeśli is only for conditions.",
+        null,
+        "Kiedy means \"when\"."
+      ]
+    }
+  ]
+}

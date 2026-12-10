@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "id": "b2-grammar-concession-cause-result-1",
+  "topic": "b2-grammar-concession-cause-result",
+  "level": "B2",
+  "title": "Although, because, so: check yourself",
+  "intro": "10 tasks: conjunctions or prepositions, the case after mimo, z powodu, dzięki and przez, and result words.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b2-grammar-concession-cause-result-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "concession",
+        "mimo-ze"
+      ],
+      "prompt": "Mimo że ___, pracował dalej. (Even though he was tired, he went on working.)",
+      "options": [
+        "zmęczonego",
+        "był zmęczony",
+        "zmęczenia",
+        "zmęczenie"
+      ],
+      "correct": 1,
+      "explanation": "Mimo że is a conjunction, so a clause with a verb follows: był zmęczony.",
+      "optionNotes": [
+        "Mimo że needs a verb, not an adjective in the genitive.",
+        null,
+        "Zmęczenia goes with plain mimo: mimo zmęczenia.",
+        "Mimo że needs a verb, not a noun."
+      ]
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "cause",
+        "przez"
+      ],
+      "prompt": "Spóźniłam się ___ korki. (I was late because of the traffic jams.)",
+      "options": [
+        "przez",
+        "dzięki",
+        "z powodu",
+        "mimo"
+      ],
+      "correct": 0,
+      "explanation": "A bad result with a noun in the accusative (korki): przez.",
+      "optionNotes": [
+        null,
+        "Dzięki is for a good result and takes the dative.",
+        "Z powodu takes the genitive: z powodu korków.",
+        "Mimo means \"despite\" and takes the genitive."
+      ]
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-03",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "tags": [
+        "contrast",
+        "natomiast"
+      ],
+      "prompt": "Marta lubi góry, Kuba ___ woli morze. (…whereas Kuba prefers the sea.)",
+      "options": [
+        "dlatego",
+        "więc",
+        "ponieważ",
+        "natomiast"
+      ],
+      "correct": 3,
+      "explanation": "Natomiast compares two people or things: \"whereas\".",
+      "optionNotes": [
+        "Dlatego means \"that's why\".",
+        "Więc means \"so\".",
+        "Ponieważ means \"because\".",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "cause",
+        "z-powodu",
+        "genitive"
+      ],
+      "context": "The school is closed because of renovation work.",
+      "text": "Szkoła jest zamknięta z powodu {{1}}.",
+      "gaps": [
+        {
+          "accepted": [
+            "remontu"
+          ],
+          "hint": "(remont)"
+        }
+      ],
+      "explanation": "Z powodu takes the genitive: remont → remontu."
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-05",
+      "type": "gap-fill",
+      "tags": [
+        "concession",
+        "mimo",
+        "genitive"
+      ],
+      "context": "Despite a lot of stress, she passed the exam.",
+      "text": "Mimo {{1}} zdała egzamin.",
+      "gaps": [
+        {
+          "accepted": [
+            "dużego stresu"
+          ],
+          "hint": "(duży stres)"
+        }
+      ],
+      "explanation": "Mimo takes the genitive: duży stres → dużego stresu."
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-06",
+      "type": "match",
+      "tags": [
+        "connectors",
+        "vocabulary"
+      ],
+      "mode": "translation",
+      "prompt": "Match the English with the Polish.",
+      "pairs": [
+        [
+          "although",
+          "chociaż"
+        ],
+        [
+          "despite",
+          "mimo"
+        ],
+        [
+          "that's why",
+          "dlatego"
+        ],
+        [
+          "thanks to",
+          "dzięki"
+        ],
+        [
+          "because of",
+          "z powodu"
+        ],
+        [
+          "whereas",
+          "natomiast"
+        ]
+      ],
+      "explanation": "Chociaż starts a clause; mimo, dzięki and z powodu take a noun; dlatego introduces a result; natomiast compares."
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-07",
+      "type": "find-error",
+      "tags": [
+        "cause",
+        "dzieki"
+      ],
+      "tokens": [
+        "Dzięki",
+        "burzy",
+        "nie",
+        "było",
+        "prądu",
+        "w",
+        "całym",
+        "mieście."
+      ],
+      "errorRange": [
+        0,
+        1
+      ],
+      "fixes": [
+        "Przez burzę",
+        "Z powodu burzy"
+      ],
+      "explanation": "A storm cutting the power is a bad result, so not dzięki: przez burzę or z powodu burzy."
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-08",
+      "type": "transformation",
+      "tags": [
+        "concession",
+        "chociaz"
+      ],
+      "source": "Padało, ale poszliśmy na spacer.",
+      "keyword": "chociaż",
+      "before": "",
+      "after": ", poszliśmy na spacer.",
+      "answers": [
+        "Chociaż padało"
+      ],
+      "wordLimit": [
+        2,
+        3
+      ],
+      "explanation": "Chociaż starts the clause of concession; the main clause has no ale."
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-09",
+      "type": "transformation",
+      "tags": [
+        "cause",
+        "poniewaz"
+      ],
+      "source": "Nie było biletów, więc zostaliśmy w domu.",
+      "keyword": "ponieważ",
+      "before": "Zostaliśmy w domu,",
+      "after": ".",
+      "answers": [
+        "ponieważ nie było biletów"
+      ],
+      "explanation": "Więc gives the result; ponieważ gives the reason, so the two clauses swap roles."
+    },
+    {
+      "id": "b2-grammar-concession-cause-result-1-10",
+      "type": "translate",
+      "tags": [
+        "result",
+        "wiec"
+      ],
+      "source": "I had no time, so I ordered a pizza.",
+      "accepted": [
+        "Nie miałem czasu, więc zamówiłem pizzę.",
+        "Nie miałam czasu, więc zamówiłam pizzę.",
+        "Nie miałem czasu, dlatego zamówiłem pizzę.",
+        "Nie miałam czasu, dlatego zamówiłam pizzę.",
+        "Nie miałem czasu, więc zamówiłem sobie pizzę.",
+        "Nie miałam czasu, więc zamówiłam sobie pizzę.",
+        "Ponieważ nie miałem czasu, zamówiłem pizzę.",
+        "Ponieważ nie miałam czasu, zamówiłam pizzę."
+      ],
+      "explanation": "\"So\" introducing a result is więc or dlatego, after a comma."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-grammar-conditionals-unreal-wishes",
+  "topic": "b2-grammar-conditionals-unreal-wishes",
+  "level": "B2",
+  "title": "Stop: if only…",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Gdybym ___ wcześniej, nie przyszedłbym. (If I'd known earlier, I wouldn't have come.)",
+      "options": [
+        "będę wiedział",
+        "wiedział",
+        "wiedziałbym",
+        "wiem"
+      ],
+      "correct": 1,
+      "explanation": "After gdyby use the plain past form; the same form works for the past.",
+      "optionNotes": [
+        "Future: gdyby needs the past form.",
+        null,
+        "Gdyby already contains by; do not add it again.",
+        "Present: gdyby needs the past form."
+      ]
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Szkoda, że cię wczoraj nie ___. (I wish you'd been there yesterday.)",
+      "options": [
+        "byłoby",
+        "jest",
+        "będzie",
+        "było"
+      ],
+      "correct": 3,
+      "explanation": "After szkoda, że use the normal tense: yesterday → past.",
+      "optionNotes": [
+        "After szkoda, że there is no conditional.",
+        "Present, but it was yesterday.",
+        "Future, but it was yesterday.",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Oby jutro nie ___! (Let's hope it doesn't rain tomorrow!)",
+      "options": [
+        "będzie padać",
+        "padałoby",
+        "padało",
+        "pada"
+      ],
+      "correct": 2,
+      "explanation": "Oby takes the past form, even about the future.",
+      "optionNotes": [
+        "Oby does not take the future.",
+        "Oby does not take the conditional.",
+        null,
+        "Oby does not take the present."
+      ]
+    },
+    {
+      "id": "b2-grammar-conditionals-unreal-wishes-q4",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "prompt": "Which sentence means \"I wish I had more time\"?",
+      "options": [
+        "Szkoda, że nie mam więcej czasu.",
+        "Chciałbym, że mam więcej czasu.",
+        "Szkoda, że nie miałbym więcej czasu.",
+        "Jeśli miałbym więcej czasu."
+      ],
+      "correct": 0,
+      "explanation": "\"I wish\" about now: szkoda, że + present (or chciałbym mieć).",
+      "optionNotes": [
+        null,
+        "Chcieć is not followed by że.",
+        "After szkoda, że there is no conditional.",
+        "This is half a condition, not a wish."
+      ]
+    }
+  ]
+}

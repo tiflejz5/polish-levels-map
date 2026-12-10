@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "id": "b2-grammar-relative-pronouns-advanced-1",
+  "topic": "b2-grammar-relative-pronouns-advanced",
+  "level": "B2",
+  "title": "Whose, whoever, what: check yourself",
+  "intro": "10 tasks: \"whose\" with który, ten, kto and ci, którzy, co and kto in every case, and pairs like tam, gdzie.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "whose",
+        "agreement"
+      ],
+      "prompt": "Mam kolegę, ___ żona jest lekarką. (…whose wife is a doctor.)",
+      "options": [
+        "którego",
+        "której",
+        "czyja",
+        "czyj"
+      ],
+      "correct": 0,
+      "explanation": "\"Whose\" agrees with the owner (kolega, masculine): którego.",
+      "optionNotes": [
+        null,
+        "Której agrees with żona; it must agree with the owner.",
+        "Czyja is only a question word.",
+        "Czyj is only a question word."
+      ]
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "whose",
+        "plural"
+      ],
+      "prompt": "To są sąsiedzi, ___ pies ciągle szczeka. (…whose dog keeps barking.)",
+      "options": [
+        "którego",
+        "czyj",
+        "którzy",
+        "których"
+      ],
+      "correct": 3,
+      "explanation": "The owners are plural: których.",
+      "optionNotes": [
+        "Którego agrees with pies; it must agree with the owners.",
+        "Czyj is only a question word.",
+        "Którzy is the nominative: who.",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-03",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "co-cases",
+        "instrumental"
+      ],
+      "prompt": "To, ___ się zajmuję, jest bardzo ciekawe. (What I do…)",
+      "options": [
+        "czego",
+        "którym",
+        "czym",
+        "co"
+      ],
+      "correct": 2,
+      "explanation": "Zajmować się takes the instrumental: co → czym.",
+      "optionNotes": [
+        "Genitive.",
+        "After to use co, not który.",
+        null,
+        "Co is nominative or accusative."
+      ]
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "whose"
+      ],
+      "context": "This is the writer whose books I read.",
+      "text": "To jest pisarka, {{1}} książki czytam.",
+      "gaps": [
+        {
+          "accepted": [
+            "której"
+          ]
+        }
+      ],
+      "explanation": "The owner is pisarka (feminine): której."
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-05",
+      "type": "gap-fill",
+      "tags": [
+        "kto-cases",
+        "dative"
+      ],
+      "context": "The person you helped wants to thank you.",
+      "text": "Ten, {{1}} pomogłeś, chce ci podziękować.",
+      "gaps": [
+        {
+          "accepted": [
+            "komu",
+            "któremu"
+          ]
+        }
+      ],
+      "explanation": "Pomóc takes the dative: kto → komu (któremu is also correct)."
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-06",
+      "type": "gap-fill",
+      "tags": [
+        "co-cases",
+        "genitive"
+      ],
+      "context": "I got exactly what I needed.",
+      "text": "Dostałam dokładnie to, {{1}} potrzebowałam.",
+      "gaps": [
+        {
+          "accepted": [
+            "czego"
+          ]
+        }
+      ],
+      "explanation": "Potrzebować takes the genitive: co → czego."
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-07",
+      "type": "find-error",
+      "tags": [
+        "whose",
+        "agreement"
+      ],
+      "tokens": [
+        "Ten",
+        "pan,",
+        "której",
+        "córka",
+        "uczy",
+        "w",
+        "naszej",
+        "szkole,",
+        "jest",
+        "lekarzem."
+      ],
+      "errorRange": [
+        2,
+        2
+      ],
+      "fixes": [
+        "którego"
+      ],
+      "explanation": "\"Whose\" agrees with the owner (pan), not with córka: którego."
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-08",
+      "type": "paradigm",
+      "tags": [
+        "co-cases"
+      ],
+      "prompt": "Give the form of co that the verb or preposition needs.",
+      "lemma": "co",
+      "gloss": "what",
+      "cells": [
+        {
+          "label": "To, … szukam. (szukać)",
+          "accepted": [
+            "czego"
+          ]
+        },
+        {
+          "label": "To, … się interesuję. (interesować się)",
+          "accepted": [
+            "czym"
+          ]
+        },
+        {
+          "label": "To, o … myślę. (myśleć o)",
+          "accepted": [
+            "czym"
+          ]
+        },
+        {
+          "label": "To, … lubię. (lubić)",
+          "accepted": [
+            "co"
+          ]
+        },
+        {
+          "label": "To, … się dziwię. (dziwić się)",
+          "accepted": [
+            "czemu"
+          ]
+        }
+      ],
+      "explanation": "Co changes case like any noun: czego (genitive), czemu (dative), co (accusative), czym (instrumental and locative)."
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-09",
+      "type": "match",
+      "tags": [
+        "pairs",
+        "kto",
+        "gdzie"
+      ],
+      "mode": "halves",
+      "prompt": "Match the beginnings with the endings.",
+      "pairs": [
+        [
+          "Kto pyta,",
+          "nie błądzi."
+        ],
+        [
+          "Ci, którzy już zapłacili,",
+          "mogą wejść."
+        ],
+        [
+          "Mieszkam tam,",
+          "gdzie się urodziłem."
+        ],
+        [
+          "Zadzwoń wtedy,",
+          "kiedy będziesz wolna."
+        ]
+      ],
+      "explanation": "Kto takes a singular verb, ci, którzy a plural one; tam goes with gdzie and wtedy with kiedy."
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-1-10",
+      "type": "translate",
+      "tags": [
+        "co-cases",
+        "locative"
+      ],
+      "source": "I don't know what you're thinking about. (to a friend)",
+      "accepted": [
+        "Nie wiem, o czym myślisz.",
+        "Nie wiem, o czym ty myślisz."
+      ],
+      "explanation": "Myśleć o + locative: co → o czym."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-grammar-relative-pronouns-advanced",
+  "topic": "b2-grammar-relative-pronouns-advanced",
+  "level": "B2",
+  "title": "Stop: whose, whoever, what",
+  "passScore": 3,
+  "items": [
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-q1",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "To jest pani, ___ samochód stoi przed domem. (…whose car…)",
+      "options": [
+        "czyja",
+        "której",
+        "czyj",
+        "którego"
+      ],
+      "correct": 1,
+      "explanation": "\"Whose\" is the genitive of który and agrees with the owner (pani): której.",
+      "optionNotes": [
+        "Czyja is only a question word.",
+        null,
+        "Czyj is only a question word.",
+        "Którego agrees with the car; it must agree with the owner."
+      ]
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-q2",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ ma pytania, niech podniesie rękę. (Anyone who has questions…)",
+      "options": [
+        "Ci, którzy",
+        "Którzy",
+        "Co",
+        "Kto"
+      ],
+      "correct": 3,
+      "explanation": "General \"whoever\" with a singular verb (ma): kto.",
+      "optionNotes": [
+        "Ci, którzy needs a plural verb: mają.",
+        "Którzy needs a noun or ci before it.",
+        "Co is for things.",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-q3",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "To jest dokładnie to, ___ szukałam. (…what I was looking for.)",
+      "options": [
+        "czym",
+        "które",
+        "co",
+        "czego"
+      ],
+      "correct": 3,
+      "explanation": "Szukać takes the genitive, so co becomes czego.",
+      "optionNotes": [
+        "Instrumental.",
+        "After to use co, not który.",
+        "Co is nominative or accusative; szukać needs the genitive.",
+        null
+      ]
+    },
+    {
+      "id": "b2-grammar-relative-pronouns-advanced-q4",
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Ci, ___ skończyli, mogą wyjść.",
+      "options": [
+        "którzy",
+        "kto",
+        "które",
+        "których"
+      ],
+      "correct": 0,
+      "explanation": "After ci use którzy, masculine personal plural, with a plural verb.",
+      "optionNotes": [
+        null,
+        "Kto is singular and goes with ten.",
+        "Które is for groups without men.",
+        "Których is genitive or accusative; here it is the subject."
+      ]
+    }
+  ]
+}
