@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-verbs-adjectival-participles",
+  "topic": "b2-verbs-adjectival-participles",
+  "level": "B2",
+  "title": "Stop: adjectival participles",
+  "passScore": 3,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Kobieta ___ gazetę to moja sąsiadka. (The woman reading the newspaper is my neighbour.)",
+      "options": [
+        "czytająca",
+        "czytając",
+        "przeczytająca",
+        "czytana"
+      ],
+      "correct": 0,
+      "explanation": "An adjectival participle describes the noun and agrees with it: kobieta czytająca.",
+      "optionNotes": [
+        null,
+        "Czytając is the adverbial participle (while reading); it does not describe a noun.",
+        "Perfective verbs have no -ący form.",
+        "Czytana is passive: a woman who is being read."
+      ],
+      "id": "b2-verbs-adjectival-participles-q1"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Widziałem chłopca ___ na gitarze. (I saw a boy playing the guitar.)",
+      "options": [
+        "grający",
+        "grającego",
+        "grającym",
+        "grany"
+      ],
+      "correct": 1,
+      "explanation": "The participle agrees with chłopca, which is in the accusative (animate = genitive form): grającego.",
+      "optionNotes": [
+        "Nominative: the participle must take the case of chłopca.",
+        null,
+        "Instrumental or locative, not the case of chłopca.",
+        "Grany is passive: being played."
+      ],
+      "id": "b2-verbs-adjectival-participles-q2"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Na stole leżał ___ rachunek. (an unpaid bill)",
+      "options": [
+        "niezapłacony",
+        "nie zapłacony",
+        "niezapłacający",
+        "nie płacący"
+      ],
+      "correct": 0,
+      "explanation": "Nie is written together with adjectival participles: niezapłacony.",
+      "optionNotes": [
+        null,
+        "Since 2020 nie is always written together with adjectival participles.",
+        "There is no -ący form from a perfective verb.",
+        "Płacący is active: a bill that is paying."
+      ],
+      "id": "b2-verbs-adjectival-participles-q3"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Wszyscy ___ goście już przyszli. (All the invited guests have arrived.)",
+      "options": [
+        "zaproszone",
+        "zaproszeni",
+        "zapraszający",
+        "zaprosiwszy"
+      ],
+      "correct": 1,
+      "explanation": "Goście is masculine personal plural, so the passive participle ends in -eni: zaproszeni.",
+      "optionNotes": [
+        "-e is the plural for things, animals and women.",
+        null,
+        "Zapraszający is active: guests who are inviting.",
+        "Zaprosiwszy is adverbial (having invited) and does not describe a noun."
+      ],
+      "id": "b2-verbs-adjectival-participles-q4"
+    }
+  ]
+}

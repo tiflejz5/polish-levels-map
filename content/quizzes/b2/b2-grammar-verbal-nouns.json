@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "b2-grammar-verbal-nouns",
+  "topic": "b2-grammar-verbal-nouns",
+  "level": "B2",
+  "title": "Stop: verbal nouns",
+  "passScore": 3,
+  "items": [
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Zakaz ___. (No smoking.)",
+      "options": [
+        "palenie",
+        "palenia",
+        "palić",
+        "palący"
+      ],
+      "correct": 1,
+      "explanation": "Zakaz takes the genitive: zakaz palenia.",
+      "optionNotes": [
+        "Nominative; zakaz needs the genitive.",
+        null,
+        "After a noun like zakaz Polish uses a verbal noun, not the infinitive.",
+        "Palący is a participle: a smoking person."
+      ],
+      "id": "b2-grammar-verbal-nouns-q1"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "___ miasta zajęło nam cały dzień. (Seeing the city took us the whole day.)",
+      "options": [
+        "Zwiedzanie",
+        "Zwiedzać",
+        "Zwiedzając",
+        "Zwiedzający"
+      ],
+      "correct": 0,
+      "explanation": "The subject is the action, so use the verbal noun; its object goes into the genitive: zwiedzanie miasta.",
+      "optionNotes": [
+        null,
+        "An infinitive would need the accusative miasto, and zajęło needs a noun.",
+        "Zwiedzając is an adverbial participle; the sentence has no subject then.",
+        "Zwiedzający is a person (a visitor)."
+      ],
+      "id": "b2-grammar-verbal-nouns-q2"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "W zeszłym roku przestałem ___. (I stopped smoking last year.)",
+      "options": [
+        "palenie",
+        "palić",
+        "palenia",
+        "paląc"
+      ],
+      "correct": 1,
+      "explanation": "After przestać, zacząć and lubić Polish uses the infinitive: przestałem palić.",
+      "optionNotes": [
+        "A calque of English \"stop smoking\"; przestać takes the infinitive.",
+        null,
+        "Przestać does not take the genitive.",
+        "Paląc means \"while smoking\"."
+      ],
+      "id": "b2-grammar-verbal-nouns-q3"
+    },
+    {
+      "type": "multiple-choice",
+      "kind": "form",
+      "prompt": "Po ___ do domu od razu poszła spać. (After getting home she went straight to bed.)",
+      "options": [
+        "przyjściu",
+        "przyjście",
+        "przychodząc",
+        "przyjść"
+      ],
+      "correct": 0,
+      "explanation": "Po + locative of the perfective verbal noun: po przyjściu.",
+      "optionNotes": [
+        null,
+        "Nominative / accusative; po here takes the locative.",
+        "After po comes a noun, not a participle.",
+        "After a preposition comes a noun, not an infinitive."
+      ],
+      "id": "b2-grammar-verbal-nouns-q4"
+    }
+  ]
+}

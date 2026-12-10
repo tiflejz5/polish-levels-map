@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "id": "b2-verbs-adjectival-participles-1",
+  "topic": "b2-verbs-adjectival-participles",
+  "level": "B2",
+  "title": "Adjectival participles: check yourself",
+  "intro": "10 tasks: -ący and -ny / -ty forms, agreement, aspect, nie, and participles instead of który.",
+  "passage": null,
+  "items": [
+    {
+      "id": "b2-verbs-adjectival-participles-1-01",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "participle-active",
+        "agreement"
+      ],
+      "prompt": "Pociąg ___ do Gdańska ma opóźnienie. (The train going to Gdańsk is delayed.)",
+      "options": [
+        "jadący",
+        "jadąc",
+        "jechany",
+        "przyjechający"
+      ],
+      "correct": 0,
+      "explanation": "The -ący participle describes the noun and agrees with it: pociąg jadący.",
+      "optionNotes": [
+        null,
+        "Jadąc is adverbial (while going); it does not describe a noun.",
+        "Jechać has no passive form.",
+        "Perfective verbs have no -ący form."
+      ]
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-02",
+      "type": "multiple-choice",
+      "kind": "form",
+      "tags": [
+        "participle-passive",
+        "masculine-personal"
+      ],
+      "prompt": "___ kierowcy mogą odpocząć na parkingu. (Tired drivers can rest in the car park.)",
+      "options": [
+        "Zmęczone",
+        "Zmęczeni",
+        "Zmęczony",
+        "Zmęczyli"
+      ],
+      "correct": 1,
+      "explanation": "Kierowcy is masculine personal plural: zmęczony → zmęczeni.",
+      "optionNotes": [
+        "-e is the plural for things, animals and women.",
+        null,
+        "Zmęczony is masculine singular.",
+        "Zmęczyli is a verb: they tired someone out."
+      ]
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-03",
+      "type": "multiple-choice",
+      "kind": "meaning",
+      "tags": [
+        "participle-passive",
+        "aspect"
+      ],
+      "prompt": "Which phrase means \"a book that has been read (to the end)\"?",
+      "options": [
+        "czytana książka",
+        "przeczytana książka",
+        "czytająca książka",
+        "przeczytająca książka"
+      ],
+      "correct": 1,
+      "explanation": "A finished result: the perfective passive participle, przeczytana.",
+      "optionNotes": [
+        "Imperfective: a book that people read, in general.",
+        null,
+        "Active: a book that is reading.",
+        "Perfective verbs have no -ący form."
+      ]
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-04",
+      "type": "gap-fill",
+      "tags": [
+        "participle-active",
+        "agreement",
+        "genitive"
+      ],
+      "context": "We're looking for someone who knows German.",
+      "text": "Szukamy osoby {{1}} język niemiecki.",
+      "gaps": [
+        {
+          "accepted": [
+            "znającej"
+          ],
+          "hint": "(znać)"
+        }
+      ],
+      "explanation": "Szukać takes the genitive (osoby), and the participle agrees: znającej."
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-05",
+      "type": "gap-fill",
+      "tags": [
+        "participle-active",
+        "agreement",
+        "masculine-personal"
+      ],
+      "context": "I know a lot of people who work at this company.",
+      "text": "Znam wielu ludzi {{1}} w tej firmie.",
+      "gaps": [
+        {
+          "accepted": [
+            "pracujących"
+          ],
+          "hint": "(pracować)"
+        }
+      ],
+      "explanation": "Wielu ludzi is genitive plural, so the participle is too: pracujących."
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-06",
+      "type": "find-error",
+      "tags": [
+        "participle-active",
+        "agreement"
+      ],
+      "tokens": [
+        "Widziałem",
+        "dziewczynkę",
+        "grająca",
+        "w",
+        "piłkę",
+        "na",
+        "podwórku."
+      ],
+      "errorRange": [
+        2,
+        2
+      ],
+      "fixes": [
+        "grającą"
+      ],
+      "explanation": "The participle agrees with dziewczynkę (accusative feminine): grającą."
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-07",
+      "type": "transformation",
+      "tags": [
+        "participle-active",
+        "ktory"
+      ],
+      "source": "Kobieta, która czyta gazetę, to moja sąsiadka.",
+      "keyword": "czytająca",
+      "before": "Kobieta",
+      "after": "to moja sąsiadka.",
+      "answers": [
+        "czytająca gazetę"
+      ],
+      "explanation": "A który clause with an imperfective verb can become a -ący participle: kobieta czytająca gazetę."
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-08",
+      "type": "paradigm",
+      "tags": [
+        "participle-active",
+        "formation"
+      ],
+      "prompt": "Give the active participle (masculine singular) of each verb.",
+      "lemma": "-ący",
+      "gloss": "who is doing / which is doing",
+      "cells": [
+        {
+          "label": "czytać",
+          "accepted": [
+            "czytający"
+          ]
+        },
+        {
+          "label": "pisać",
+          "accepted": [
+            "piszący"
+          ]
+        },
+        {
+          "label": "robić",
+          "accepted": [
+            "robiący"
+          ]
+        },
+        {
+          "label": "iść",
+          "accepted": [
+            "idący"
+          ]
+        },
+        {
+          "label": "mieszkać",
+          "accepted": [
+            "mieszkający"
+          ]
+        },
+        {
+          "label": "być",
+          "accepted": [
+            "będący"
+          ]
+        }
+      ],
+      "explanation": "3rd person plural of the present + -cy: czytają → czytający, piszą → piszący. Być is irregular: będący."
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-09",
+      "type": "translate",
+      "tags": [
+        "participle-passive",
+        "masculine-personal"
+      ],
+      "source": "The invited guests are already here.",
+      "accepted": [
+        "Zaproszeni goście już są.",
+        "Zaproszeni goście już tu są.",
+        "Zaproszeni goście są już tutaj.",
+        "Zaproszeni goście są już tu.",
+        "Zaproszeni goście już tutaj są.",
+        "Zaproszeni goście już przyszli.",
+        "Zaproszeni goście już przybyli.",
+        "Zaproszeni goście są już na miejscu."
+      ],
+      "hint": "invite = zaprosić",
+      "explanation": "Goście is masculine personal plural, so the participle is zaproszeni."
+    },
+    {
+      "id": "b2-verbs-adjectival-participles-1-10",
+      "type": "match",
+      "tags": [
+        "participles",
+        "vocabulary"
+      ],
+      "mode": "translation",
+      "prompt": "Match the English with the Polish.",
+      "pairs": [
+        [
+          "non-smoking (person)",
+          "niepalący"
+        ],
+        [
+          "tired",
+          "zmęczony"
+        ],
+        [
+          "busy, taken",
+          "zajęty"
+        ],
+        [
+          "unread",
+          "nieprzeczytany"
+        ],
+        [
+          "lost",
+          "zgubiony"
+        ],
+        [
+          "working (person)",
+          "pracujący"
+        ]
+      ],
+      "explanation": "Many participles are everyday adjectives; nie is written together with them."
+    }
+  ]
+}
