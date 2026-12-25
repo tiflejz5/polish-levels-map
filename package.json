@@ -2,7 +2,7 @@
   "name": "polish-levels-map",
   "private": true,
   "version": "0.1.0",
-  "lmVersion": 1,
+  "lmVersion": 2,
   "description": "Polish Levels Map: learn Polish A1–C2, explained in English. Static site: runs from file:// and GitHub Pages without a build; npm is only for the build, tests and asset copying.",
   "scripts": {
     "build": "node tools/build.js",
