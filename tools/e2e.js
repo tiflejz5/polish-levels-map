@@ -1,7 +1,9 @@
 /*
  * e2e.js — browser smoke tests (stage 1B: syllabus checklist, routes, level status, trail, exams fixture;
  * stage 3: answer hints, lenient accents, character bar, listen buttons, no-voice paths, My words and lang markup;
- * stage 5: first run → placement → trail → quiz, set → mistakes → review session, export → reset → import, foreign files, E12).
+ * stage 5: first run → placement → trail → quiz, set → mistakes → review session, export → reset → import, foreign files, E12;
+ * spec 14: reading texts).
+ * E2E_PART=<i>/<n> runs every n-th test from the i-th (1/3, 2/3, 3/3 in three processes = the whole suite, faster).
  * E2E_ONLY=<text> runs only the tests whose name contains <text>.
  *
  *   node tools/e2e.js            (or: npm run e2e)
@@ -74,8 +76,11 @@ const failures = [];
 // E2E_ONLY=<text> runs only the tests whose name contains it; a test that hangs fails after TEST_LIMIT ms
 const ONLY = process.env.E2E_ONLY || "";
 const TEST_LIMIT = 180000;
+const PART = /^(\d+)\/(\d+)$/.exec(process.env.E2E_PART || "");
+let counter = 0;
 async function test(name, fn) {
   if (ONLY && name.indexOf(ONLY) === -1) return;
+  if (PART && counter++ % Number(PART[2]) !== Number(PART[1]) - 1) return;
   let timer = null;
   const limit = new Promise(function (resolve, reject) { timer = setTimeout(function () { reject(new Error("timed out after " + TEST_LIMIT / 1000 + " s")); }, TEST_LIMIT); });
   try { await Promise.race([fn(), limit]); passed++; console.log("  ok  " + name); } catch (e) { failures.push(name); console.log("  FAIL " + name + "\n       " + e.message); }
@@ -115,7 +120,7 @@ async function main() {
   console.log("\nRoutes (spec 02 §6)");
   await test("every route renders something, without a profile too; personal pages show the welcome card", async function () {
     const s = await session();
-    const routes = ["#/", "#/a1", "#/b1", "#/a1/cases-accusative", "#/a1/verbs-byc", "#/a1/test", "#/a1/cheatsheet", "#/practice", "#/practice/set/a1-cases-accusative-1",
+    const routes = ["#/", "#/a1", "#/b1", "#/a1/cases-accusative", "#/a1/verbs-byc", "#/a1/test", "#/a1/cheatsheet", "#/practice", "#/practice/set/a1-cases-accusative-1", "#/practice/set/read-a1-1",
       "#/lab", "#/writing", "#/writing/phrases", "#/trail", "#/today", "#/review", "#/review/decks", "#/review/mistakes", "#/review/words", "#/stats", "#/notes", "#/placement"];
     for (const r of routes) {
       await visit(s.page, r, 600);
@@ -931,13 +936,155 @@ async function main() {
     await s.ctx.close();
   });
 
+  console.log("\nReading texts (spec 14)");
+  /** The reading sets of the index in this browser, in order. */
+  const readingIds = function (page) {
+    return page.evaluate(function () { return LM.exercises.loadIndex().then(function (ix) { return Object.keys(ix.sets).filter(function (k) { return ix.sets[k].kind === "reading"; }); }); });
+  };
+  const top = function (page, sel) { return page.evaluate(function (s) { return document.querySelector(s).getBoundingClientRect().top; }, sel); };
+  await test("Practice: Reading stands above Topic sets, cards with length and grammar, its own level filter; the generator has no reading items", async function () {
+    const s = await session(1280, 900, true);
+    await visit(s.page, "#/practice");
+    const ids = await readingIds(s.page);
+    const heads = await s.page.$$eval(".hub-section > h2", function (n) { return n.map(function (x) { return x.textContent; }); });
+    ok(heads[0] === "Reading" && heads[1] === "Topic sets", "sections: " + heads.join(", "));
+    ok(await s.page.locator(".hub-reading .ex-set-card").count() === ids.length, "one card per text");
+    const card = await s.page.innerText(".hub-reading .ex-set-card >> nth=0");
+    ok(/A1/.test(card) && /\d+ words/.test(card) && /Grammar: \S/.test(card) && /Not done yet/.test(card), "card: " + card);
+    const topicCards = await s.page.locator(".hub-levels .ex-set-card").count();
+    if (await s.page.locator(".hub-filter-reading").count()) {
+      await s.page.click(".hub-filter-reading button:has-text('A1')");
+      await s.page.waitForTimeout(200);
+      ok(await s.page.locator(".hub-reading .ex-set-card").count() === 3, "the filter leaves three texts");
+      ok(await s.page.evaluate(function () { return document.activeElement.textContent; }) === "A1", "the focus stays on the chip");
+    }
+    ok(await s.page.locator(".hub-levels .ex-set-card").count() === topicCards, "the reading filter changed the topic sets");
+    const leaks = await s.page.evaluate(function () {
+      return LM.exercises.loadIndex().then(function (ix) { return LM.exercises.loadTopicItems(Object.keys(ix.topics)); })
+        .then(function (pool) { return pool.filter(function (i) { return i.kind === "reading" || /^read-/.test(i.id); }).length; });
+    });
+    ok(leaks === 0, leaks + " reading items in the pool of the generator");
+    ok(!s.page.errs.length, "JS errors: " + s.page.errs[0]);
+    await s.ctx.close();
+  });
+  await test("a reading set: text on top, listen button only with a voice, glossary stays open, Next keeps the reader at the item", async function () {
+    for (const size of [[1280, 900], [390, 844]]) {
+      const s = await session(size[0], size[1], true);
+      await visit(s.page, "#/practice/set/read-a1-1");
+      await s.page.click("button:has-text('Start')");
+      await s.page.waitForTimeout(150);
+      const text = await s.page.locator(".ex-reading-text").boundingBox(), card = await s.page.locator(".ex-card").boundingBox();
+      ok(card.y >= text.y + text.height && Math.abs(card.x - text.x) < 2, size[0] + ": the item is not below the text");
+      ok(await s.page.evaluate(function () { return document.activeElement.id; }) === "ex-text-title", "the focus starts at the text");
+      await s.page.keyboard.press("Enter");
+      ok(await s.page.locator(".ex-card .is-hint").count() === 0, "Enter at the text checks nothing");
+      await s.page.evaluate(function () { document.documentElement.dataset.voice = "none"; }); // the machine may have a real voice
+      ok(!(await s.page.locator(".ex-text-listen").isVisible()), "a listen button without a voice");
+      await s.page.evaluate(function () { document.documentElement.dataset.voice = "ready"; });
+      ok(await s.page.locator(".ex-text-listen").isVisible(), "no listen button with a voice");
+      await s.page.click(".ex-glossary summary");
+      await s.page.click("button:has-text('Go to the question')");
+      for (let i = 0; i < 2; i++) {
+        await answer(s.page, await s.page.evaluate(function () { return LM.exercises.currentItem(); }), true);
+        const before = await top(s.page, ".ex-card");
+        await s.page.click(".ex-card .ex-check"); await s.page.waitForTimeout(250);
+        ok(Math.abs(await top(s.page, ".ex-card") - before) < 3, "checking moved the page");
+        await s.page.click(".ex-card .ex-next"); await s.page.waitForTimeout(250);
+        const y = await top(s.page, ".ex-card");
+        ok(y >= 0 && y < size[1] / 2, size[0] + ": after Next the item is at " + Math.round(y) + " px");
+      }
+      ok(await s.page.evaluate(function () { return document.querySelector(".ex-glossary").open; }), "the glossary closed itself");
+      await s.page.click(".ex-to-text"); await s.page.waitForTimeout(100);
+      const t = await top(s.page, ".ex-reading-text");
+      ok(t >= 0 && t < size[1] / 2, "Back to text: the text is at " + Math.round(t) + " px");
+      const d = await s.page.evaluate(function () { return [document.documentElement.scrollWidth, document.documentElement.clientWidth]; });
+      ok(d[0] <= d[1], "horizontal scroll at " + size[0]);
+      ok(!s.page.errs.length, "JS errors: " + s.page.errs[0]);
+      await s.ctx.close();
+    }
+  });
+  await test("every reading set runs to its result; order kept, retry keeps the text, no \"I know this\" question, notes and report use the set id", async function () {
+    const s = await session(1280, 900, true);
+    await visit(s.page, "#/practice");
+    const ids = await readingIds(s.page);
+    for (const id of ids) {
+      await s.page.evaluate(function (h) { location.hash = h; }, "#/practice/set/" + id);
+      await s.page.waitForSelector(".ex-intro");
+      if (id === ids[0]) ok(await s.page.locator("[data-note-key='set:" + id + "']").count() === 1, "notes key");
+      await s.page.click("button:has-text('Start')");
+      const n = await s.page.evaluate(function (x) { return LM.SETS[x].items.length; }, id);
+      for (let i = 0; i < n; i++) await answerCurrent(s.page, i !== 0);
+      const res = await viewText(s.page);
+      ok(/Grammar in this text/.test(res) && /1 mistake added to the log/.test(res), id + ": " + res.slice(0, 200));
+      const links = await s.page.evaluate(function (x) {
+        const want = LM.SETS[x].focusTopics.filter(function (t) { return LM.syllabus.isAvailable(LM.syllabus.topic(t).level) && LM.handbook.hasPage(t); }).length;
+        return [document.querySelectorAll(".ex-focus a").length, want, document.querySelectorAll(".ex-focus li").length, LM.SETS[x].focusTopics.length];
+      }, id);
+      ok(links[0] === links[1] && links[2] === links[3], id + ": focus links " + links.join("/"));
+    }
+    ok(new RegExp(ids[ids.length - 1]).test(decodeURIComponent(await s.page.getAttribute(".ex-result .report-link a", "href"))), "report link id");
+    await s.page.click("button:has-text('Retry mistakes only')");
+    ok(await s.page.locator(".ex-reading-text").count() === 1, "retry without the text");
+    await answerCurrent(s.page, true);
+    for (let round = 0; round < 2; round++) {
+      await s.page.click("button:has-text('Do it again')");
+      for (let i = 0; i < 9; i++) {
+        const it = await answerCurrent(s.page, true);
+        ok(Number(it.id.slice(-2)) === i + 1, "order: item " + (i + 1) + " is " + it.id);
+      }
+      ok(!/I know this/.test(await viewText(s.page)), "I know this suggested");
+    }
+    ok(!s.page.errs.length, "JS errors: " + s.page.errs[0]);
+    await s.ctx.close();
+  });
+  await test("reading mistakes: category Reading, no weak spot, and in the next day's review the item is under its text", async function () {
+    const s = await session(1280, 900, true);
+    await visit(s.page, "#/practice/set/read-a1-2");
+    await s.page.click("button:has-text('Start')");
+    for (let i = 0; i < 9; i++) await answerCurrent(s.page, i > 5 && i < 8);
+    const st = await s.page.evaluate(function () {
+      const pd = LM.profileData;
+      return { cats: pd.entries().map(function (e) { return e.category + "|" + e.itemId; }), weak: LM.stats.weakTopics(pd.attempts()).length, topics: Object.keys(LM.stats.aggregate(pd.attempts(), "topic")).length, a1: LM.stats.aggregate(pd.attempts(), "level").A1.n };
+    });
+    ok(st.cats.length === 7 && st.cats.every(function (c) { return c === "Reading|"; }), "log: " + st.cats.join());
+    ok(st.weak === 0 && st.topics === 0 && st.a1 === 9, "stats: " + JSON.stringify(st));
+    await tomorrow(s.ctx);
+    await visit(s.page, "#/review/session", 1200);
+    const seen = [];
+    for (let i = 0; i < 7; i++) {
+      const id = await s.page.evaluate(function () { const it = LM.exercises.currentItem(); return it && it.id; });
+      ok(id && /^read-a1-2-/.test(id), "review item " + (i + 1) + ": " + id);
+      ok(await s.page.locator(".ex-reading-text .ex-passage-text").count() === 1, id + " without its text");
+      await answerCurrent(s.page, true);
+      seen.push(id);
+      if (await s.page.locator("button:has-text('Continue')").count()) await s.page.click("button:has-text('Continue')");
+      await s.page.waitForTimeout(300);
+    }
+    ok(new Set(seen).size === 7, "seen " + seen.join());
+    await visit(s.page, "#/stats");
+    ok(!/null|undefined/.test(await viewText(s.page)), "stats page");
+    ok(!s.page.errs.length, "JS errors: " + s.page.errs[0]);
+    await s.ctx.close();
+  });
+  await test("Case Lab practice lists no reading texts; search finds a text", async function () {
+    const s = await session(1280, 900, true);
+    await visit(s.page, "#/lab/accusative");
+    await s.page.waitForSelector(".ex-set-grid .ex-set-card");
+    ok(await s.page.locator("a[href^='#/practice/set/read-']").count() === 0, "reading set in the Case Lab");
+    const hit = await s.page.evaluate(function () {
+      return LM.loadModule("data/search-index.js").then(function () { return LM.SEARCH_INDEX.records.filter(function (r) { return r.category === "Reading"; }).length; });
+    });
+    ok(hit === (await readingIds(s.page)).length, "reading records: " + hit);
+    await s.ctx.close();
+  });
+
   console.log("\nPhones");
   await test("no horizontal scroll at 320, 360 and 375 px", async function () {
     const s = await session(375, 812, true);
     const bad = [];
     for (const w of [320, 360, 375]) {
       await s.page.setViewportSize({ width: w, height: 812 });
-      for (const r of ["#/", "#/today", "#/a1", "#/b1", "#/a1/cases-accusative", "#/trail", "#/review", "#/practice", "#/nope"]) {
+      for (const r of ["#/", "#/today", "#/a1", "#/b1", "#/a1/cases-accusative", "#/trail", "#/review", "#/practice", "#/practice/set/read-a1-1", "#/nope"]) {
         await s.page.goto(URL + r); await s.page.waitForTimeout(450);
         const d = await s.page.evaluate(function () { return [document.documentElement.scrollWidth, document.documentElement.clientWidth]; });
         if (d[0] > d[1]) bad.push(r + " @" + w + " (" + d[0] + ">" + d[1] + ")");

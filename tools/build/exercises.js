@@ -2,7 +2,8 @@
  * build/exercises.js — exercise sets and mixes.
  *
  * Sources: content/exercises/topics.json (topic id → [set ids]), content/exercises/<set id>.json,
- *          content/exercises/mixes.json, and item-format sets of active exams (content/exams/<id>/manifest.json).
+ *          content/exercises/mixes.json, content/reading/read-<level>-<n>.json (reading texts, spec 14: kind "reading",
+ *          no topic, never in the topics map), and item-format sets of active exams (content/exams/<id>/manifest.json).
  * Output:  data/sets/<set id>.js   (LM.SETS = LM.SETS || {})[id] = full set   (lazy)
  *          data/sets-index.js      LM.SETS_INDEX = { version, topics, sets (cards without items, with the tags of their
  *                                  items: the Case Lab finds sets by tag), mixes, caseByTopic (topic → Case Lab card) }
@@ -30,6 +31,8 @@ function tagsOf(items) {
 module.exports = function buildExercises() {
   // Points of a set card: the same function the app uses (js/exercise-logic.js)
   global.window = global.window || global;
+  require(path.join(C.ROOT, "js", "config.js"));
+  require(path.join(C.ROOT, "js", "lang.js"));
   require(path.join(C.ROOT, "js", "exercise-logic.js"));
   const pointsOf = function (items) { return items.reduce(function (s, it) { return s + global.window.LM.exLogic.maxPoints(it); }, 0); };
 
@@ -58,6 +61,20 @@ module.exports = function buildExercises() {
         defaultMode: set.defaultMode === "exam" ? "exam" : "learn", file: out, tags: tagsOf(set.items)
       };
     });
+  });
+
+  // Reading texts (spec 14)
+  let nReading = 0;
+  C.list(C.content("reading"), /^read-[abc][12]-\d+\.json$/).sort().forEach(function (f) {
+    const set = C.readJson(C.content("reading", f));
+    set.items = set.items.map(function (it) { return Object.assign({ topic: null, level: set.level, tags: [], setId: set.id }, it); });
+    const out = writeSet(set.id, set, "content/reading/" + f);
+    sets[set.id] = {
+      id: set.id, kind: "reading", topic: null, level: set.level, title: set.title, intro: set.intro || "",
+      count: set.items.length, points: pointsOf(set.items), types: typeCounts(set.items), defaultMode: "learn", file: out,
+      tags: tagsOf(set.items), words: global.window.LM.exLogic.passageWords(set.passage), focusTopics: set.focusTopics || []
+    };
+    nReading++;
   });
 
   // Item-format sets of active exams (spec 12); the exam's own data is built by build/exams.js
@@ -95,8 +112,8 @@ module.exports = function buildExercises() {
   (C.exists(casesFile) ? (C.readJson(casesFile).cases || []) : []).forEach(function (c) {
     (c.topicIds || []).forEach(function (t) { if (!caseByTopic[t]) caseByTopic[t] = c.id; });
   });
-  C.writeData("sets-index.js", ["content/exercises/", "content/exams/", "content/lab/cases.json"],
+  C.writeData("sets-index.js", ["content/exercises/", "content/reading/", "content/exams/", "content/lab/cases.json"],
     "LM.SETS_INDEX = " + JSON.stringify({ version: 1, topics: topics, sets: sets, mixes: mixes, caseByTopic: caseByTopic }) + ";");
   const nItems = Object.keys(sets).reduce(function (s, k) { return s + sets[k].count; }, 0);
-  return "exercises: " + Object.keys(sets).length + " sets, " + nItems + " items, " + mixes.length + " mixes";
+  return "exercises: " + Object.keys(sets).length + " sets (" + nReading + " reading texts), " + nItems + " items, " + mixes.length + " mixes";
 };

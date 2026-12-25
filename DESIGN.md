@@ -286,6 +286,12 @@ A level set to `soon` in `content/levels.json` is visible but not usable. Everyw
 - **Result:** a big number in the display face (`--fs-4xl`), a warm comment by percentage and a “To correct” list. A mixed session adds accuracy per topic.
 - **Set cards** (`.ex-set-card`): a top stripe in the level colour, the best and last score, a “Start” button. They look the same in “Check yourself”, in Practice and on the lab card.
 
+- **Reading** (spec 14): the first section of Practice, its own level chips, cards with the level chip, the Polish title, length in words and points, “Grammar: …”, best and last score.
+  - A reading set (`.ex-view.is-reading`) puts the text card (`.ex-reading-text`, `--w-text`, text at `--measure`) above the item card on every screen size; the text cannot be folded. Other sets with a passage stay side by side from 1100 px (`.has-passage`).
+  - Under the text: “Listen to the text” / “Stop” (`.ex-text-listen`, hidden without a Polish voice), “Go to the question”, a foldable glossary (`.ex-glossary`, chevron turns when open; it stays as the reader left it).
+  - The item card has “Question about the text” or “The story again: fill the gaps” and “Back to text” in one row. “Next” brings the item card under the top bar (`scroll-margin-top`), never the top of the page; “Start” puts the focus on the title of the text.
+  - Result: “Grammar in this text” (`.ex-focus`, links in `--accent`; “(coming soon)” without a link) and the text under “Show the text”.
+
 ### 3.10 The Case Lab (spec 09)
 
 Route `#/lab`, `js/lab-cases.js` (LM.lab) on top of the shared lab parts in `js/lab.js` (LM.labKit: timeline, decision tree, compare picker, listen buttons, notes button, practice, lazy loader). Data `data/lab.js` (cases, models, trees, aspect) is loaded on demand and prefetched on idle time or when a pointer comes near a lab link.

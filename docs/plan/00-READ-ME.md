@@ -22,6 +22,7 @@ spec/10-content-production.md  writing pipeline, batches, reviewers, definition 
 spec/11-design-and-branding.md name, accent, lands, home page
 spec/12-exams.md               exams: research-first stage
 spec/13-qa-and-launch.md       QA matrix, release checklist
+spec/14-reading.md             reading texts in Practice (3 per level)
 syllabus.json                  FULL syllabus A1–C2: 133 topics in levels → units (source of truth for ids)
 examples/                      gold-standard samples of every content type (they pass the validator)
 scripts/validate_plan.py       reference validator (port the rules to tools/validate-*.js)

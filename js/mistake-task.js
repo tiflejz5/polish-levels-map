@@ -7,7 +7,8 @@
  *     viewFor(entry)       "task" (entry with a known ref) | "card" (manual entry, no ref, unknown ref)
  *   With data:
  *     sourceOf(itemId)     { kind: "set" | "quiz" | "final", … } — which data file holds the item
- *     load(entry)          Promise → { kind: "engine", item } | null (item not found → the session shows the card)
+ *     load(entry)          Promise → { kind: "engine", item, set? } | null (set: the whole set of an item from an
+ *                          exercise or reading set, so a reading item can be shown under its text; item not found → the session shows the card)
  * Engine items are drawn by LM.exercises.startSingle (js/cards.js). The lettered exam formats of the original app
  * (refs "<exam code>:<set>:<n>") were removed with the C1 module (spec 06 E8); such refs fall back to the card.
  */
@@ -58,7 +59,10 @@ window.LM = window.LM || {};
         return found(item ? Object.assign({ topic: quiz.topic, level: quiz.level, setId: quiz.id, tags: ["trail"] }, item) : null);
       }, none);
     }
-    return LM.exercises.loadSets([src.setId]).then(function (sets) { return found(sets[0] ? findIn(sets[0].items, id) : null); }, none);
+    return LM.exercises.loadSets([src.setId]).then(function (sets) {
+      const hit = found(sets[0] ? findIn(sets[0].items, id) : null);
+      return hit ? Object.assign(hit, { set: sets[0] }) : null;
+    }, none);
   }
 
   LM.mistakeTask = { parseRef: parseRef, viewFor: viewFor, sourceOf: sourceOf, load: load };

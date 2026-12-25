@@ -16,7 +16,7 @@ The set format of spec 07 §5 with four extra fields, so the exercise engine run
 |---|---|
 | `title`, `passage` | Polish. The passage is Markdown: paragraphs, and in a dialogue one line per turn with the speaker in bold (`**Ola:** …`) |
 | `intro` | English, one sentence: the text type and the situation, without giving away an answer |
-| `glossary` | 6–10 entries at A1–B1, 4–8 at B2–C2; `pl` in the dictionary form, `en` a short gloss. The word occurs in the text, in any inflected form |
+| `glossary` | 6–10 entries at A1–B1, 4–8 at B2–C2; `pl` in the dictionary form, `en` a short gloss. The word occurs in the text, in any inflected form; when that form looks very different (*pies*, *psa*), an optional `form` gives it for the validator |
 | `items` | ids `<set id>-01` … `-09`: 6 × `multiple-choice` with `kind: "reading"`, then 3 × `gap-fill` with 3–4 gaps each, 9–12 gaps in total |
 
 **Questions** (items 1–6): prompt and options in Polish at the level of the text, `explanation` and `optionNotes` in English, the explanation points to the place in the text. They cover the main idea, two details, sequence or cause, inference, and the meaning of a word in context. None can be answered without the text.
@@ -32,7 +32,7 @@ The set format of spec 07 §5 with four extra fields, so the exercise engine run
 ## 2. Build and validators
 
 - `tools/build/exercises.js` writes `data/sets/<id>.js` and an entry in `LM.SETS_INDEX.sets` with `kind: "reading"`, `topic: null`, `words`, `focusTopics`. The sets are never listed in `SETS_INDEX.topics`.
-- `tools/validate-reading.js` (part of `npm run validate`): id = file name, level, title, intro, exactly 3 texts per level, text length, 6 questions and 3 gap-fill items in this order, 9–12 gaps, glossary size and glossary words present in the text, focus topics of the same level in the syllabus, item ids, plus every item rule of `validate-items.js`. It warns when a retelling repeats 6 words in a row from the text around a gap.
+- `tools/validate-reading.js` (part of `npm run validate`): id = file name, level, title, intro, exactly 3 texts per level, text length, 6 questions and 3 gap-fill items in this order, 9–12 gaps, glossary size and glossary words present in the text, focus topics of the same level in the syllabus, item ids, plus every item rule of `validate-items.js`. It warns when a retelling repeats 5 words in a row from the text, or the two words before a gap together with its answer.
 - A level without any text is a warning until all 18 texts exist, then an error (`STRICT_LEVELS`).
 - `tools/strip-keys.js`: each text once in `texts`, every task of the set points to it; `--no-text` leaves the texts out (the "answerable without the text?" check).
 - Search index: group "exercises", category "Reading".

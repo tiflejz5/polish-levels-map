@@ -1,8 +1,9 @@
 /*
  * practice-hub.js — “Practice” (#/practice, spec 02, part B):
- *   1. Topic sets (from content/exercises/topics.json) by level and category, a level filter,
- *   2. Mixed sets: ready ones and the generator,
- *   3. Weak spot practice (spec 03, point 5): topics with ≥ 5 attempts and accuracy < 70%.
+ *   1. Reading: a text with questions, 3 per level (content/reading/, spec 14), a level filter; "soon" levels too,
+ *   2. Topic sets (from content/exercises/topics.json) by level and category, a level filter,
+ *   3. Mixed sets: ready ones and the generator,
+ *   4. Weak spot practice (spec 03, point 5): topics with ≥ 5 attempts and accuracy < 70%.
  *
  * Generator: level (range), topics (chips by category, the shortcut “All case topics”),
  * item types (no dictation when the browser has no target-language voice), count (10/15/20), mode. Drawing: LM.exLogic.pickMix (evenly over
@@ -25,6 +26,7 @@ window.LM = window.LM || {};
 
   // Page state (in the tab's memory)
   const filter = { level: "" };
+  const readingFilter = { level: "" };
   const gen = { from: "A1", to: "C2", topics: null, types: null, count: 10, mode: "learn", message: "" };
 
   /** Syllabus categories ({ cases: "Cases", … }). */
@@ -55,8 +57,39 @@ window.LM = window.LM || {};
     if (focusSel) setTimeout(function () { const n = document.querySelector(focusSel); if (n) n.focus({ preventScroll: true }); }, 0);
   }
 
+  /** The level chips of a section: “All” and the levels it has. state = { level }, id — a class to find the chips again. */
+  function levelFilter(levels, state, id, label) {
+    if (levels.length < 2) return null;
+    const pick = function (l) { return function () { state.level = l; rerender("." + id + " .is-active"); }; };
+    return el("div", { class: "chip-filter hub-filter " + id, role: "group", "aria-label": label },
+      [chip("All", !state.level, pick(""))].concat(levels.map(function (l) {
+        return chip(l, state.level === l, pick(l), { class: "chip-btn lvl-" + l + (state.level === l ? " is-active" : "") });
+      })));
+  }
+
   // =====================================================================
-  // SECTION 1: TOPIC SETS
+  // SECTION 1: READING (spec 14)
+  // =====================================================================
+
+  function readingSets(index) {
+    const byLevel = {};
+    Object.keys(index.sets).forEach(function (id) {
+      const set = index.sets[id];
+      if (set.kind === "reading") (byLevel[set.level] = byLevel[set.level] || []).push(set);
+    });
+    const levels = LEVELS.filter(function (l) { return byLevel[l]; });
+    if (!levels.length) return null;
+    const shown = levels.filter(function (l) { return !readingFilter.level || readingFilter.level === l; });
+    return el("section", { class: "hub-section hub-reading", "aria-labelledby": "hub-reading" }, [
+      el("h2", { class: "section-title", id: "hub-reading", text: "Reading" }),
+      el("p", { class: "tool-note", text: "A short text in " + LM.APP.language + ", six questions about it, then the same story in other words with gaps to fill. Each text is built around one or two grammar topics." }),
+      levelFilter(levels, readingFilter, "hub-filter-reading", "Level of the texts"),
+      el("div", { class: "ex-set-grid" }, [].concat.apply([], shown.map(function (l) { return byLevel[l].map(ex().setCard); })))
+    ]);
+  }
+
+  // =====================================================================
+  // SECTION 2: TOPIC SETS
   // =====================================================================
 
   function topicSets(index) {
@@ -79,10 +112,7 @@ window.LM = window.LM || {};
     return el("section", { class: "hub-section", "aria-labelledby": "hub-topics" }, [
       el("h2", { class: "section-title", id: "hub-topics", text: "Topic sets" }),
       el("p", { class: "tool-note", text: "Each set checks one topic of the Handbook. The best and the last score are saved in your profile." }),
-      levels.length > 1 ? el("div", { class: "chip-filter hub-filter", role: "group", "aria-label": "Level" },
-        [chip("All", !filter.level, function () { filter.level = ""; rerender(".hub-filter .is-active"); })].concat(levels.map(function (l) {
-          return chip(l, filter.level === l, function () { filter.level = l; rerender(".hub-filter .is-active"); }, { class: "chip-btn lvl-" + l + (filter.level === l ? " is-active" : "") });
-        }))) : null,
+      levelFilter(levels, filter, "hub-filter-topics", "Level"),
       levels.length ? el("div", { class: "hub-levels" }, shown.map(function (l) {
         return el("section", { class: "hub-level lvl-" + l, "aria-labelledby": "hub-l-" + l }, [
           el("h3", { class: "hub-level-title", id: "hub-l-" + l }, [el("span", { class: "chip is-level lvl-" + l, text: l }), levelName(l)]),
@@ -103,7 +133,7 @@ window.LM = window.LM || {};
   }
 
   // =====================================================================
-  // SECTION 2: MIXED SETS + GENERATOR
+  // SECTION 3: MIXED SETS + GENERATOR
   // =====================================================================
 
   function mixCard(m, index) {
@@ -130,7 +160,9 @@ window.LM = window.LM || {};
 
   function availableTypes(index) {
     const types = {};
-    Object.keys(index.sets).forEach(function (id) { Object.keys(index.sets[id].types).forEach(function (t) { types[t] = true; }); });
+    // Only sets the generator can draw from (index.topics): no reading texts and no exam sets
+    const drawn = [].concat.apply([], Object.keys(index.topics).map(function (t) { return index.topics[t]; }));
+    drawn.forEach(function (id) { if (index.sets[id]) Object.keys(index.sets[id].types).forEach(function (t) { types[t] = true; }); });
     // Dictation only with a target-language voice in the browser
     if (ex().noTargetVoice()) delete types.dictation;
     return LM.exLogic.TYPES.filter(function (t) { return types[t]; });
@@ -256,7 +288,7 @@ window.LM = window.LM || {};
   }
 
   // =====================================================================
-  // SECTION 3: WEAK SPOT PRACTICE
+  // SECTION 4: WEAK SPOT PRACTICE
   // =====================================================================
 
   function weakCard() {
@@ -286,12 +318,13 @@ window.LM = window.LM || {};
     const view = document.getElementById("view");
     view.className = "view tool-view hub-view";
     view.dataset.file = ex().BASE;
-    view.replaceChildren(LM.ui.pageHead({ eyebrow: "Learning · Practice", title: "Practice", lead: "Exercise sets for the topics, ready mixed sets and your own drawn set. Multiple choice, putting words in order, finding mistakes, filling gaps, matching pairs, rewriting sentences, translation, dictation and tables of forms – in Learn mode or Exam mode. Results count in points." }));
+    view.replaceChildren(LM.ui.pageHead({ eyebrow: "Learning · Practice", title: "Practice", lead: "Reading texts with questions, exercise sets for the topics, ready mixed sets and your own drawn set. Multiple choice, putting words in order, finding mistakes, filling gaps, matching pairs, rewriting sentences, translation, dictation and tables of forms – in Learn mode or Exam mode. Results count in points." }));
     document.title = "Practice · " + LM.APP.appTitle;
     ex().loadIndex().then(function (index) {
       const now = ex().parseRoute(location.hash);
       if (!now || now.kind !== "hub") return; // the page changed in the meantime
       U.appendChildren(view, [
+        readingSets(index),
         topicSets(index),
         el("section", { class: "hub-section", id: "mixes", "aria-labelledby": "hub-mixes" }, [
           el("h2", { class: "section-title", id: "hub-mixes", text: "Mixed sets" }),
