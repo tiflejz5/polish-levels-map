@@ -23,8 +23,8 @@ const X = global.window.LM.exLogic;
 const PER_LEVEL = 3, QUESTIONS = 6, GAP_ITEMS = 3, GAPS = [9, 12], COPY_RUN = 5;
 const WORDS = { A1: [80, 120], A2: [120, 170], B1: [180, 250], B2: [250, 350], C1: [350, 450], C2: [400, 550] };
 const GLOSSARY = { A1: [6, 10], A2: [6, 10], B1: [6, 10], B2: [4, 8], C1: [4, 8], C2: [4, 8] };
-// false while the texts are written level by level: a level without any text is then only a warning
-const STRICT_LEVELS = false;
+// true since all 18 texts exist: a level without texts is an error
+const STRICT_LEVELS = true;
 
 /** Does a word of a dictionary form occur in the text in any inflected form? Same start: 60% of the word, at least 2 letters. */
 function sameWord(L, lemma, token) {

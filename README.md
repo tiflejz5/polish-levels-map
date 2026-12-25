@@ -15,7 +15,7 @@ Ported from english-levels-map (Polish UI, teaches English); the two projects ar
 | B1 | available | 26 | 26 | 26 (104 items) | 16 (160) + 7 mixes | summary, cheat sheet, final test (30 items), phrase bank |
 | B2–C2 | coming soon | 54 | — | — | — | — |
 
-Reading texts in Practice (spec 14): 15 of 18 (A1–C1), each with 6 questions and 3 gap-fill items.
+Reading texts in Practice (spec 14): 18 of 18 (A1–C2), each with 6 questions and 3 gap-fill items.
 
 Across levels: placement test 60 questions (10 per level); 24 flashcard decks with 883 cards (4 A1, 4 A2 and 3 B1 vocabulary decks; case-accusative, case-genitive, case-locative, case-instrumental with singular and plural cards, case-dative; verbs-core-100, aspect-pairs, prepositions-cases and numbers-nouns complete; motion-verbs 35 of 40; the B1 parts of verb-government, false-friends and connectors); Case Lab with all 7 case cards, 14 model phrases, 4 decision trees and the aspect strip; writing phrase bank with 149 phrases in 16 groups.
 

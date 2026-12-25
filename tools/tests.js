@@ -3105,6 +3105,8 @@ console.log("Reading texts (spec 14)");
     const t = "**Ola:** One two. Three!\n\n**Jan K:** Four?\n\nNote: five *six*. Seven.";
     assert.strictEqual(X.passageWords(t), 8);
     assert.deepStrictEqual(X.passageScript(t), ["Ola: One two.", "Ola: Three!", "Jan K: Four?", "Note, five six.", "Seven."]);
+    const short = global.LM.lang.abbreviations.find(function (a) { return a.slice(-1) === "."; });
+    assert.deepStrictEqual(X.passageScript("He lives at " + short + " Long 5. Yes."), ["He lives at " + short + " Long 5.", "Yes."]);
   });
   test("validator: a good text passes", function () {
     const r = run();

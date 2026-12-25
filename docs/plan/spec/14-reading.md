@@ -33,7 +33,7 @@ The set format of spec 07 §5 with four extra fields, so the exercise engine run
 
 - `tools/build/exercises.js` writes `data/sets/<id>.js` and an entry in `LM.SETS_INDEX.sets` with `kind: "reading"`, `topic: null`, `words`, `focusTopics`. The sets are never listed in `SETS_INDEX.topics`.
 - `tools/validate-reading.js` (part of `npm run validate`): id = file name, level, title, intro, exactly 3 texts per level, text length, 6 questions and 3 gap-fill items in this order, 9–12 gaps, glossary size and glossary words present in the text, focus topics of the same level in the syllabus, item ids, plus every item rule of `validate-items.js`. It warns when a retelling repeats 5 words in a row from the text, or the two words before a gap together with its answer.
-- A level without any text is a warning until all 18 texts exist, then an error (`STRICT_LEVELS`).
+- A level without its three texts is an error (`STRICT_LEVELS`; it was a warning while the texts were being written).
 - `tools/strip-keys.js`: each text once in `texts`, every task of the set points to it; `--no-text` leaves the texts out (the "answerable without the text?" check).
 - Search index: group "exercises", category "Reading".
 

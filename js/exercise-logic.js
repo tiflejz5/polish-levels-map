@@ -661,7 +661,13 @@ window.LM = window.LM || {};
       const m = TURN.exec(raw);
       const line = passageLines(m ? raw.slice(m[0].length) : raw)[0];
       if (!line) return;
-      line.split(/(?<=[.!?…]["”»]?)\s+(?=[\p{Lu}–—\u201e“"])/u).forEach(function (s) {
+      line.split(/(?<=[.!?…]["”»]?)\s+(?=[\p{Lu}–—\u201e“"])/u).reduce(function (list, s) {
+        // "ul. Name" is not the end of a sentence
+        const last = list[list.length - 1];
+        if (last && LM.lang.abbreviations.indexOf(last.split(" ").pop().toLowerCase()) !== -1) list[list.length - 1] = last + " " + s;
+        else list.push(s);
+        return list;
+      }, []).forEach(function (s) {
         out.push(m ? m[1].trim() + ": " + s : s.replace(/^(\p{Lu}[\p{L}\p{N}]*(?: [\p{Lu}\p{N}][\p{L}\p{N}]*)?):\s/u, "$1, "));
       });
     });

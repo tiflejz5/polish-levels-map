@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "read-c2-3",
+  "kind": "reading",
+  "topic": null,
+  "level": "C2",
+  "title": "Jedno okno, cztery głosy",
+  "intro": "One event described four times: in a police note, a letter, text messages and a private notebook.",
+  "focusTopics": ["c2-grammar-extreme-registers"],
+  "passage": "**Notatka służbowa**\n\nW dniu 8 maja br. około godz. 16.20 w trakcie patrolowania rejonu ujawniono uszkodzenie szyby w lokalu użytkowym przy ul. Krótkiej 5 (zakład szewski). Na miejscu zastano małoletniego Kacpra D., lat 13, który na widok patrolu nie podjął próby oddalenia się. Wymieniony posiadał przy sobie piłkę. Zapytany o przebieg zdarzenia, oświadczył, że piłka „sama”. Właściciel lokalu podał, iż szyba i tak była przeznaczona do wymiany, i odstąpił od złożenia zawiadomienia. Małoletniemu zalecono kontynuowanie gry w miejscu do tego przeznaczonym, którego w rejonie nie ustalono. Na tym czynności zakończono.\n\n**Wezwanie do zapłaty (niewysłane)**\n\nDziałając w imieniu własnym, wzywam do zapłaty kwoty 340 zł (słownie: trzysta czterdzieści złotych) tytułem naprawienia szkody, w terminie siedmiu dni od daty doręczenia niniejszego pisma, pod rygorem skierowania sprawy na drogę postępowania sądowego. Jednocześnie informuję, iż przedmiotowa szyba, jakkolwiek wstawiona w roku 1974, przedstawiała dla mnie wartość szczególną, albowiem wybierała ją moja żona, która uważała, że szewc musi mieć dobre światło, bo inaczej ludzie chodzą krzywo. W związku z powyższym\n\n**Wiadomości do Olka**\n\nstary, ale przypał. rozwaliłem szybę u tego szewca na krótkiej\n\nstoję jak słup, gliny podjeżdżają, myślę: pozamiatane\n\na dziadek wychodzi i gada, że spoko, że i tak miał wymieniać. ściemniał jak nic, bo mu się ręce trzęsły\n\ni teraz mi głupio, czaisz? jakby się wydarł, to luz, wiadomo. a tak to chodzę i myślę. babcia by powiedziała, że mnie sumienie gryzie. no gryzie\n\nidę jutro do niego. nie wiem po co. mam stówę i dwie dychy z urodzin. nie mów nikomu, bo wstyd\n\n**Z zeszytu szewca**\n\nPrzyszedł. Stał w progu z tą swoją piłką pod pachą, jakby ją przyprowadził na przesłuchanie. Powiedział, że ma sto dwadzieścia złotych, a resztę odrobi. Zapytałem, co umie. Że nic. Dobrze, mówię, od tego się zaczyna. Kazałem mu posortować gwoździe. Pomylił wszystko, co było do pomylenia, ale nie odszedł, póki nie skończył.\n\nSzklarz wstawi nową w czwartek. Stary kit wydłubywaliśmy razem, do siódmej. Pod spodem, wciśnięta między ramę a mur, tkwiła złożona na czworo karteczka, a na niej jej ręką: „Józek, krzywo!”. Ponad pół wieku miałem to przed nosem i nie wiedziałem. Gdyby nie ten łobuz, umarłbym w przekonaniu, że wstawiłem ją prosto. A przecież pamiętam ten dzień: stała na ulicy, ręce pod boki, przechylała głowę, a ja myślałem, że podziwia.\n\nŚmiałem się tak, że chłopak się przestraszył. Potem śmialiśmy się obaj, chociaż on nie wiedział z czego.\n\nPisma nie wyślę. Kacper ma jutro przyjść o czwartej. Kupiłem drożdżówki.",
+  "glossary": [
+    { "pl": "małoletni", "form": "małoletniego", "en": "minor (legal)" },
+    { "pl": "odstąpić od", "form": "odstąpił od", "en": "to refrain from, to waive (official)" },
+    { "pl": "pod rygorem", "en": "under penalty of" },
+    { "pl": "albowiem", "en": "for, because (formal, bookish)" },
+    { "pl": "przypał", "en": "embarrassing trouble (slang)" },
+    { "pl": "ściemniać", "form": "ściemniał", "en": "to make things up, to fib (slang)" },
+    { "pl": "pozamiatane", "en": "it is all over, I am done for (slang)" },
+    { "pl": "kit", "en": "putty" }
+  ],
+  "items": [
+    {
+      "id": "read-c2-3-01",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["main-idea"],
+      "prompt": "Jaką historię opowiadają razem cztery części tekstu?",
+      "options": ["Surowa kara nauczyła chłopca odpowiedzialności.", "Szkoda okazała się początkiem czegoś dobrego dla obu stron.", "Interwencja policji doprowadziła do ugody.", "Szewc odzyskał pieniądze, lecz stracił złudzenia co do ludzi."],
+      "correct": 1,
+      "explanation": "The note gives the facts, the letter the claim, the messages the shame and the notebook the memory. Together they show how a broken window gives the boy a teacher and the shoemaker a last word from his wife.",
+      "optionNotes": ["Nobody punishes him; he comes back of his own free will.", null, "The police closed the matter at once. The two meet later, without any officials.", "He gives up the money and buys pastries for the boy."]
+    },
+    {
+      "id": "read-c2-3-02",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Które zachowanie Kacpra odnotowano w notatce na jego korzyść?",
+      "options": ["To, że sam zgłosił szkodę.", "To, że zaproponował zapłatę.", "To, że nie miał przy sobie piłki.", "To, że nie próbował uciekać."],
+      "correct": 3,
+      "explanation": "In official words: nie podjął próby oddalenia się.",
+      "optionNotes": ["The patrol found the damage during its round.", "He did that later, at the shoemaker's.", "He did have it with him.", null]
+    },
+    {
+      "id": "read-c2-3-03",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Po czym Kacper poznał, że szewc go osłania?",
+      "options": ["Po tym, że nie zdołał ukryć emocji.", "Po tym, że za głośno się śmiał.", "Po tym, że zaprzeczył słowom policjanta.", "Po tym, że mrugnął do niego porozumiewawczo."],
+      "correct": 0,
+      "explanation": "The boy writes that the old man was fibbing, because his hands were shaking.",
+      "optionNotes": [null, "They laughed together only later.", "The police officer simply wrote down what he said.", "There is no such sign in the messages."]
+    },
+    {
+      "id": "read-c2-3-04",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["cause"],
+      "prompt": "Dlaczego Kacper wraca do zakładu?",
+      "options": ["Bo policja nakazała mu naprawić szkodę.", "Bo dostał wezwanie do zapłaty.", "Bo niezasłużona dobroć nie daje mu spokoju.", "Bo Olek go do tego namówił."],
+      "correct": 2,
+      "explanation": "If the man had shouted at him, it would have been easier: jakby się wydarł, to luz. Kindness makes him think.",
+      "optionNotes": ["The police closed the matter.", "The letter was never sent.", null, "He tells Olek, and asks him to keep quiet."]
+    },
+    {
+      "id": "read-c2-3-05",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["inference"],
+      "prompt": "W którym momencie urzędowy ton wezwania się załamuje?",
+      "options": ["Gdy podaje kwotę słownie.", "Gdy grozi skierowaniem sprawy do sądu.", "Gdy piszący wspomina, kto wybierał szybę.", "Gdy wyznacza siedmiodniowy termin."],
+      "correct": 2,
+      "explanation": "The legal words are still there (iż, albowiem), but his wife's saying about light does not belong in such a letter, and he cannot finish the next sentence.",
+      "optionNotes": ["That is still standard official style.", "Pod rygorem… is a formula from such letters.", null, "Such a deadline is typical of a demand for payment."]
+    },
+    {
+      "id": "read-c2-3-06",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["word-in-context"],
+      "prompt": "Jak brzmi słowo „łobuz” w zdaniu „Gdyby nie ten łobuz…”?",
+      "options": ["Serdecznie, prawie jak podziękowanie.", "Oskarżycielsko, jak w piśmie do sądu.", "Obojętnie, jak w policyjnej notatce.", "Lękliwie, jakby szewc bał się kolejnej szkody."],
+      "correct": 0,
+      "explanation": "Without the boy he would never have found his wife's note, so the scolding word turns into a warm one.",
+      "optionNotes": [null, "He is about to give up on the letter.", "The note calls him „małoletni” and „wymieniony”.", "He invites the boy again and buys pastries."]
+    },
+    {
+      "id": "read-c2-3-07",
+      "type": "gap-fill",
+      "tags": ["register", "aspect", "retelling"],
+      "text": "Bez slangu: Kacper pisze koledze, że starszy pan {{1}} (skłamać) w jego {{2}} (obrona). Chłopak wstydzi się całej sprawy i boi się, że Olek się {{3}} (wygadać).",
+      "gaps": [
+        { "accepted": ["skłamał"] },
+        { "accepted": ["obronie"] },
+        { "accepted": ["wygada"] }
+      ],
+      "explanation": "Slang ściemniał becomes neutral skłamał. W czyjejś obronie (in somebody's defense) takes the locative. A fear about the future: perfective wygada."
+    },
+    {
+      "id": "read-c2-3-08",
+      "type": "gap-fill",
+      "tags": ["register", "impersonal", "verbal-nouns", "retelling"],
+      "text": "Językiem urzędu: w toku czynności {{1}} (stwierdzić, forma na -no/-to), że sprawcą jest trzynastolatek. Poszkodowany zrezygnował z {{2}} (dochodzić) roszczeń, a sprawę uznano za {{3}} (zamknąć).",
+      "gaps": [
+        { "accepted": ["stwierdzono"] },
+        { "accepted": ["dochodzenia"] },
+        { "accepted": ["zamkniętą"] }
+      ],
+      "explanation": "Impersonal stwierdzono, the verbal noun dochodzenia (zrezygnować z + genitive) and the fixed phrase uznać sprawę za zamkniętą (accusative)."
+    },
+    {
+      "id": "read-c2-3-09",
+      "type": "gap-fill",
+      "tags": ["participles", "idioms", "aspect", "retelling"],
+      "text": "Karteczka {{1}} (znaleźć) za ramą wyszła spod ręki {{2}} (zmarła żona) szewca. Józef przez pół wieku żył w błogiej {{3}}, bo nikt nie wyprowadził go z błędu. Teraz Kacper będzie u niego po trochu {{4}} (odpracowywać / odpracować) dług.",
+      "gaps": [
+        { "accepted": ["znaleziona"] },
+        { "accepted": ["zmarłej żony"] },
+        { "accepted": ["nieświadomości", "niewiedzy"], "hint": "ignorance, not knowing" },
+        { "accepted": ["odpracowywał", "odpracowywać"] }
+      ],
+      "explanation": "Znaleziona: passive participle. Spod ręki + genitive: zmarłej żony. The set phrase is w błogiej nieświadomości. After będzie only an imperfective verb is possible."
+    }
+  ]
+}
