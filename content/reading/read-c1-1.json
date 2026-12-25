@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "read-c1-1",
+  "kind": "reading",
+  "topic": null,
+  "level": "C1",
+  "title": "Zoptymalizowany wtorek",
+  "intro": "A newspaper column about an app that manages its author's time.",
+  "focusTopics": ["c1-functions-implicature-irony", "c1-grammar-particles-emphasis"],
+  "passage": "Od miesiąca mam aplikację, która zarządza moim czasem. Podobno właśnie tego mi brakowało. Zainstalowałem ją za namową kolegi, człowieka tak zorganizowanego, że urlop planuje w arkuszu kalkulacyjnym, a spontaniczność wpisuje sobie na czwartek, od siedemnastej do osiemnastej. Twierdzi, że odkąd używa aplikacji, ma wreszcie czas na wszystko. Nie miał tylko kiedy mi o tym opowiedzieć, więc przysłał instrukcję.\n\nAplikacja jest, trzeba przyznać, niezwykle uprzejma. Rano pyta, jakie mam cele. Na początku odpowiadałem szczerze, że chciałbym wypić kawę. Okazało się jednak, że kawa to żaden cel, tylko „czynność wspierająca”. Celem może być co najwyżej nawodnienie. Nawadniam się zatem codziennie, i to z wykresem, a po południu odbieram gratulacje w tonie, w jakim mówi się do dziecka, które samo zawiązało buty.\n\nNajwięcej dowiedziałem się o sobie we wtorek. O ósmej czterdzieści sąsiad z parteru, pan Mietek, zapytał mnie, co słychać, a ja, głupi, odpowiedziałem. Rozmawialiśmy pół godziny: o jego kolanie, o cenach czereśni, o tym, że jaskółki w tym roku jakoś się spóźniają. Telefon zawibrował trzykrotnie. Wieczorem w podsumowaniu dnia ujrzałem czerwoną plamę z podpisem: „Czas nieokreślony. Co poszło nie tak?”. Sprawdziłem, co znaczy ten kolor. Zielona jest praca, żółty sen, a czerwone wszystko, co nie mieści się w tabeli, czyli, jak się nad tym zastanowić, większa część życia.\n\nZbadałem ten wtorek rzetelnie, bo rzetelność też jest mierzona. I rzeczywiście: nic konkretnego z tej rozmowy nie wynikło. Kolano boli, jak bolało, a czereśnie ani myślą stanieć. Jaskółki zaś, o ile mi wiadomo, nie korzystają z żadnej aplikacji, a mimo to co roku trafiają do Afryki i z powrotem. Aż strach pomyśleć, dokąd by zaleciały, gdyby ktoś ustawił im przypomnienia.\n\nŻeby nie było: ja naprawdę doceniam porządek. Dzięki aplikacji odzyskałem w tym miesiącu całe jedenaście godzin. Przeznaczyłem je, zgodnie z zaleceniem, na analizę tego, jak spędzam czas. To dopiero jest zajęcie! Wciąga bardziej niż niejeden kryminał, z tą różnicą, że od pierwszej strony wiadomo, kto zawinił.\n\nW środę rano na pytanie o cel dnia wpisałem: „kolano pana Mietka”. System nie rozpoznał polecenia i zaproponował mi dwadzieścia przysiadów. Zszedłem więc na parter bez jego błogosławieństwa. Telefon został w kuchni, gdzie, jak przypuszczam, do tej pory martwi się o moje nawodnienie.\n\nA jaskółki? Przyleciały w czwartek. Tuż po siedemnastej.",
+  "glossary": [
+    { "pl": "za namową", "en": "at someone's urging" },
+    { "pl": "arkusz kalkulacyjny", "form": "arkuszu kalkulacyjnym", "en": "spreadsheet" },
+    { "pl": "nawodnienie", "en": "hydration" },
+    { "pl": "jaskółka", "form": "jaskółki", "en": "swallow (bird)" },
+    { "pl": "rzetelnie", "en": "conscientiously" },
+    { "pl": "ani myśleć", "form": "ani myślą", "en": "to have no intention of" },
+    { "pl": "zawinić", "form": "zawinił", "en": "to be at fault" },
+    { "pl": "przysiad", "form": "przysiadów", "en": "squat (exercise)" }
+  ],
+  "items": [
+    {
+      "id": "read-c1-1-01",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["main-idea"],
+      "prompt": "Co autor sądzi o aplikacji?",
+      "options": ["Ceni ją, choć uważa, że wymaga jeszcze dopracowania.", "Udając uznanie, pokazuje, jak bardzo zawęża ona życie.", "Obawia się, że gromadzi ona dane o jego sąsiadach.", "Nie używa jej, bo nie potrafi jej obsłużyć."],
+      "correct": 1,
+      "explanation": "He praises the app on the surface, but shows that it cannot see the value of a conversation with a neighbor.",
+      "optionNotes": ["His praise is a pose; every example turns against the app.", null, "Privacy is not mentioned.", "He uses it every day and quotes its reports."]
+    },
+    {
+      "id": "read-c1-1-02",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Na co autor przeznaczył zaoszczędzony czas?",
+      "options": ["Na rozmowy z panem Mietkiem.", "Na lekturę kryminałów.", "Na ćwiczenia zaproponowane przez system.", "Na badanie własnego rozkładu dnia."],
+      "correct": 3,
+      "explanation": "The hours that he saved went into analyzing how he spends his time, and that is the joke.",
+      "optionNotes": ["The app marked that conversation as a failure.", "The crime novel is only a comparison.", "He ignored the squats and went downstairs.", null]
+    },
+    {
+      "id": "read-c1-1-03",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Jak aplikacja oceniła wtorkową rozmowę z sąsiadem?",
+      "options": ["Jako odstępstwo wymagające wyjaśnienia.", "Jako czynność wspierającą.", "Jako jeden z celów dnia.", "Jako odpoczynek, na który zabrakło miejsca w planie."],
+      "correct": 0,
+      "explanation": "The red mark came with the question: Co poszło nie tak?",
+      "optionNotes": [null, "That is how it classified coffee.", "The author tried to make the knee his goal on Wednesday, without success.", "The app saw it as undefined time, not as rest."]
+    },
+    {
+      "id": "read-c1-1-04",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["cause"],
+      "prompt": "Dlaczego w środę telefon został w kuchni?",
+      "options": ["Bo sąsiad nie życzył sobie, żeby go nagrywano.", "Bo autor zapomniał o nim, wykonując przysiady.", "Bo autor wolał iść do sąsiada bez cudzych wskazówek.", "Bo urządzenie przestało rozpoznawać polecenia."],
+      "correct": 2,
+      "explanation": "The app offered squats instead of the neighbor's knee, so he went down „bez jego błogosławieństwa”.",
+      "optionNotes": ["Mr. Mietek says nothing about the phone.", "He did not do the exercises.", null, "It failed to understand one goal; it was not broken."]
+    },
+    {
+      "id": "read-c1-1-05",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["inference"],
+      "prompt": "Do czego nawiązuje ostatnie zdanie felietonu?",
+      "options": ["Do godziny, o której aplikacja wysyła podsumowanie.", "Do umówionego spotkania z panem Mietkiem.", "Do zwyczajów kolegi z pierwszego akapitu.", "Do spóźnienia, za które autor czuje się winny."],
+      "correct": 2,
+      "explanation": "The colleague schedules spontaneity on Thursday from 5 to 6 p.m. The swallows, with no plan at all, come exactly then.",
+      "optionNotes": ["The summary comes in the evening, but no hour is given.", "They have no appointment.", null, "The swallows were late, and nobody is to blame."]
+    },
+    {
+      "id": "read-c1-1-06",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["word-in-context"],
+      "prompt": "„Zapytał mnie, co słychać, a ja, głupi, odpowiedziałem”. Dlaczego autor nazywa siebie głupim?",
+      "options": ["Szczerze żałuje, że zdradził sąsiadowi sekret.", "Ironicznie przyjmuje punkt widzenia aplikacji.", "Przyznaje, że nie zrozumiał pytania.", "Sugeruje, że sąsiad go zlekceważył."],
+      "correct": 1,
+      "explanation": "Only for the app is an honest answer to a neighbor a foolish waste of time.",
+      "optionNotes": ["They talked about cherries and swallows.", null, "He understood it and answered it properly.", "The conversation was friendly."]
+    },
+    {
+      "id": "read-c1-1-07",
+      "type": "gap-fill",
+      "tags": ["particles", "participles", "retelling"],
+      "text": "Zdaniem programu samo picie kawy się nie liczy: na pochwałę zasługuje {{1}} nawodnienie. Rozmowa na parterze też nie znalazła uznania, {{2}} nie przyniosła żadnego wyniku. Autorowi pozostaje analizować godziny {{3}} (zaoszczędzić) w ciągu miesiąca.",
+      "gaps": [
+        { "accepted": ["dopiero", "tylko", "jedynie", "wyłącznie"], "hint": "only (a particle)" },
+        { "accepted": ["skoro", "bo", "ponieważ", "gdyż", "jako że", "jako iż", "albowiem"], "hint": "since, because" },
+        { "accepted": ["zaoszczędzone"] }
+      ],
+      "explanation": "Dopiero says that nothing less is enough (coffee does not count, hydration does); tylko, jedynie and wyłącznie simply limit. Skoro gives a reason that is treated as obvious. Godziny … zaoszczędzone: passive participle."
+    },
+    {
+      "id": "read-c1-1-08",
+      "type": "gap-fill",
+      "tags": ["cases", "participles", "retelling"],
+      "text": "Pan Mietek chętnie opowiada o {{1}} (bolące kolano) i o {{2}} (drogie czereśnie). Program traktuje jednak {{3}} (taka pogawędka) jak błąd w obliczeniach.",
+      "gaps": [
+        { "accepted": ["bolącym kolanie"] },
+        { "accepted": ["drogich czereśniach"] },
+        { "accepted": ["taką pogawędkę"] }
+      ],
+      "explanation": "Opowiadać o + locative: bolącym kolanie, drogich czereśniach. Traktować + accusative: taką pogawędkę."
+    },
+    {
+      "id": "read-c1-1-09",
+      "type": "gap-fill",
+      "tags": ["conditional", "idioms", "retelling"],
+      "text": "Gdyby jaskółki {{1}} (słuchać) przypomnień, zapewne nigdy nie {{2}} (dotrzeć) do Afryki. Autor nie krytykuje programu wprost, ale daje nam do {{3}} (zrozumienie), co o nim sądzi. Zakończenie jest aluzją do {{4}} (spontaniczność) zaplanowanej co do minuty.",
+      "gaps": [
+        { "accepted": ["słuchały"] },
+        { "accepted": ["dotarłyby"] },
+        { "accepted": ["zrozumienia"] },
+        { "accepted": ["spontaniczności"] }
+      ],
+      "explanation": "An unreal condition: gdyby + past form, then the conditional dotarłyby. The idiom is dać do zrozumienia. Aluzja do + genitive: spontaniczności."
+    }
+  ]
+}

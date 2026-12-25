@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "read-c1-3",
+  "kind": "reading",
+  "topic": null,
+  "level": "C1",
+  "title": "Kreski na futrynie",
+  "intro": "A piece of literary prose: a man comes to his parents' empty house.",
+  "focusTopics": ["c1-verbs-unreal-comparisons-wishes", "c1-verbs-tenses-aspect-stylistic"],
+  "passage": "Przyjeżdżam przed południem. Klucz leży tam, gdzie zawsze, pod trzecią doniczką, jak gdyby ktoś wciąż miał wrócić później niż ja. Pośredniczka będzie o czternastej. Mam trzy godziny na to, żeby dom przestał wyglądać jak nasz. Powtarzam sobie, że to tylko ściany.\n\nBrat radził przez telefon zacząć od rzeczy łatwych. „Tylko nie siadaj” – dodał. Zaczynam więc od kuchni. Zdejmuję ze ściany kalendarz sprzed trzech lat, zatrzymany na listopadzie. Pod dwunastym mama zapisała: „dentysta”, pod dwudziestym: „kupić śledzie, zadzwonić do Adama”. Do Adama, czyli do mnie. Nie pamiętam, czy zadzwoniła. Pamiętam za to, że w listopadzie miałem dużo pracy. Na stole układam rzeczy w trzech grupach: oddać, sprzedać, zapytać Piotra. Trzecia rośnie najszybciej.\n\nW sypialni szafy są już prawie puste, mimo to otwieram każdą po kolei, niczym celnik, który wie, że niczego nie znajdzie, ale sprawdzić musi. Pachnie lawendą i trochę kurzem. W kieszeni starego płaszcza, jedynego, którego nikt nie chciał, znajduję bilet tramwajowy i kasztan. Bilet wyrzucam. Kasztan odkładam na parapet, po czym wracam i wkładam go do własnej kieszeni. Składam zasłony. Wynoszę krzesła. Nie siadam.\n\nZostaje futryna w przedpokoju. Od podłogi wspinają się po niej ołówkowe kreski: Adam, lat pięć; Adam, lat siedem; Piotr, lat cztery, „na palcach”, co mama skrupulatnie dopisała. Znacznie wyżej są jeszcze dwie, obie bez imienia, za to z datami. Starsza pochodzi z roku, w którym się wprowadziliśmy. Młodsza, sprzed czterech lat, z tygodnia, kiedy ojciec wrócił ze szpitala, biegnie trzy centymetry niżej. Nikt nam o tym nie powiedział.\n\nPośredniczka jest punktualna. Chodzi po pokojach, stuka w ściany, chwali światło. Przy futrynie przystaje.\n\n– To się zamaluje – mówi uprzejmie. – Kupujący wolą, żeby było neutralnie.\n\n– Oczywiście – odpowiadam.\n\nOby wszystko dało się tak zamalować. Kiwam głową, podpisuję, co jest do podpisania, odprowadzam ją do furtki. Mówi, że dom ma duszę i że to podnosi cenę.\n\nKiedy odjeżdża, idę do garażu po łom. Wyrywanie futryny trwa czterdzieści minut i idzie mi fatalnie: drewno trzeszczy, tynk się sypie, jakby dom miał w tej sprawie własne zdanie. Potem długo stoję w pustym przedpokoju z tą deską, wyższą ode mnie i lżejszą, niż się spodziewałem. W końcu dzwonię do brata.\n\n– Będziemy potrzebowali bagażnika dachowego – mówię.\n\nMilczy przez chwilę.\n\n– Mówiłem ci, żebyś nie siadał.\n\n– Nie siadałem – odpowiadam. – Ani na moment.",
+  "glossary": [
+    { "pl": "futryna", "form": "futrynie", "en": "door frame" },
+    { "pl": "pośredniczka", "en": "(female) real estate agent" },
+    { "pl": "śledź", "form": "śledzie", "en": "herring" },
+    { "pl": "celnik", "en": "customs officer" },
+    { "pl": "kreska", "form": "kreski", "en": "line, mark" },
+    { "pl": "skrupulatnie", "en": "scrupulously" },
+    { "pl": "łom", "en": "crowbar" },
+    { "pl": "tynk", "en": "plaster (on a wall)" }
+  ],
+  "items": [
+    {
+      "id": "read-c1-3-01",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["main-idea"],
+      "prompt": "O czym w gruncie rzeczy opowiada ten tekst?",
+      "options": ["O sporze braci o podział majątku.", "O nieuczciwej pośredniczce zawyżającej cenę domu.", "O remoncie, który wymknął się spod kontroli.", "O żalu, który ujawnia się w czynach, nie w słowach."],
+      "correct": 3,
+      "explanation": "The narrator reports only actions: he folds, carries, signs. What he feels shows when he tears out the door frame.",
+      "optionNotes": ["The brothers understand each other very well.", "She is polite and does her job; a house with a soul simply sells better.", "The door frame is not a renovation. He wants to keep it.", null]
+    },
+    {
+      "id": "read-c1-3-02",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Co w kuchennym kalendarzu porusza narratora?",
+      "options": ["Dowód, że matka zapomniała o jego urodzinach.", "Zapowiedź rozmowy, do której być może nie doszło.", "Wzmianka o chorobie ojca.", "Przypomnienie o nieopłaconej wizycie u dentysty."],
+      "correct": 1,
+      "explanation": "Mother wrote that she wanted to call Adam. He does not know whether she did, only that he was busy.",
+      "optionNotes": ["The note says that she wanted to call him.", null, "That he learns from the door frame.", "The word is there, but it means nothing special to him."]
+    },
+    {
+      "id": "read-c1-3-03",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Czego narrator dowiaduje się z dwóch najwyższych kresek?",
+      "options": ["Że choroba zmieniła ojca bardziej, niż sądził.", "Że brat już dawno go przerósł.", "Że matka myliła daty.", "Że przed nimi mieszkał tu ktoś inny."],
+      "correct": 0,
+      "explanation": "The newer line, from the week when father came back from the hospital, is three centimeters lower.",
+      "optionNotes": [null, "Piotr's line is one of the low ones.", "She was scrupulous.", "The older line comes from the year when the family moved in."]
+    },
+    {
+      "id": "read-c1-3-04",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["cause"],
+      "prompt": "Po co narrator idzie do garażu?",
+      "options": ["Po farbę, by spełnić życzenie pośredniczki.", "Po bagażnik, by wywieźć krzesła.", "Po narzędzie, by zabrać ze sobą pamiątkę.", "Po deskę, by naprawić uszkodzoną ścianę."],
+      "correct": 2,
+      "explanation": "With the crowbar he takes out the door frame with the lines.",
+      "optionNotes": ["He says „Oczywiście”, but does the opposite.", "The roof rack is needed for the door frame, and he does not have one.", null, "He is the one who damages the wall."]
+    },
+    {
+      "id": "read-c1-3-05",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["inference"],
+      "prompt": "Co brat ma na myśli, gdy mówi: „Mówiłem ci, żebyś nie siadał”?",
+      "options": ["Jest zły, że Adam nie zdążył opróżnić domu.", "Martwi się, że Adam się przemęczył.", "Rozumie, że Adam uległ wspomnieniom.", "Podejrzewa, że Adam zrezygnował ze sprzedaży."],
+      "correct": 2,
+      "explanation": "„Nie siadaj” meant: do not stop, or the memories will catch you. The request for a roof rack tells him what happened.",
+      "optionNotes": ["He does not complain about the work.", "„Nie siadaj” has nothing to do with rest.", null, "The papers are signed, and the roof rack does not suggest it."]
+    },
+    {
+      "id": "read-c1-3-06",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["word-in-context"],
+      "prompt": "„…jakby dom miał w tej sprawie własne zdanie”. Co wyraża to porównanie?",
+      "options": ["Dom jest solidniejszy, niż sądziła pośredniczka.", "Dom zdaje się bronić przed zniszczeniem.", "Narrator słyszy w domu głos rodziców.", "Narrator nie wie, co zrobić z futryną."],
+      "correct": 1,
+      "explanation": "The wood cracks and the plaster falls, as if the house did not agree to lose this part of itself.",
+      "optionNotes": ["She only tapped on the walls and praised the light.", null, "The sounds are cracking wood and falling plaster.", "He knows exactly what he wants to do."]
+    },
+    {
+      "id": "read-c1-3-07",
+      "type": "gap-fill",
+      "tags": ["unreal-comparison", "retelling"],
+      "text": "Adam zagląda do opróżnionych szaf tak, jakby {{1}} (spodziewać się) coś w nich znaleźć. Klucz czeka na swoim miejscu, jak gdyby rodzice nadal {{2}} (mieszkać) w tym domu. Pośredniczka mówi o kreskach, jakby {{3}} (być) zwykłym brudem.",
+      "gaps": [
+        { "accepted": ["spodziewał się", "się spodziewał"] },
+        { "accepted": ["mieszkali"] },
+        { "accepted": ["były"] }
+      ],
+      "explanation": "Jakby and jak gdyby already contain -by, so the verb is a plain past form, also for the present. Rodzice is masculine personal: mieszkali; kreski is not: były."
+    },
+    {
+      "id": "read-c1-3-08",
+      "type": "gap-fill",
+      "tags": ["wishes", "conditional", "retelling"],
+      "context": "What Adam, the man in the story, might think.",
+      "text": "„Obym {{1}} (zdążyć) z tą futryną przed zmrokiem! Gdybym wtedy sam do mamy {{2}} (zatelefonować), nie patrzyłbym dziś na ten kalendarz z takim żalem. Wolałbym też, żeby ta pani {{3}} (przejść) obok futryny bez słowa”.",
+      "gaps": [
+        { "accepted": ["zdążył"] },
+        { "accepted": ["zatelefonował"] },
+        { "accepted": ["przeszła"] }
+      ],
+      "explanation": "Oby, gdyby and żeby carry the -by and the personal ending (obym, gdybym), so the verb stays in the past form: zdążył, zatelefonował, przeszła."
+    },
+    {
+      "id": "read-c1-3-09",
+      "type": "gap-fill",
+      "tags": ["nominalization", "comparison", "cases", "retelling"],
+      "text": "Ołówkowymi kreskami zaznaczano kiedyś wzrost {{1}} (obaj bracia). Po {{2}} (powrót) ze szpitala ojciec okazał się {{3}} (niski) niż dawniej. Adam woli uszkodzić ścianę, niż dopuścić do {{4}} (zamalować) tych śladów.",
+      "gaps": [
+        { "accepted": ["obu braci", "obydwu braci", "obydwóch braci"] },
+        { "accepted": ["powrocie"] },
+        { "accepted": ["niższy"] },
+        { "accepted": ["zamalowania"] }
+      ],
+      "explanation": "Wzrost + genitive: obu braci. Po + locative: powrocie. Okazać się with an adjective: niższy. Dopuścić do + genitive of the verbal noun: zamalowania."
+    }
+  ]
+}
