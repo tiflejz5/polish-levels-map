@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "read-a2-3",
+  "kind": "reading",
+  "topic": null,
+  "level": "A2",
+  "title": "Biblioteka bez książek",
+  "intro": "A short article from a local newspaper about a new place in town.",
+  "focusTopics": ["a2-grammar-comparison", "a2-cases-genitive-plural-quantities"],
+  "passage": "W naszym mieście jest nowa biblioteka, ale nie ma w niej książek. Na półkach leżą wiertarki, namioty, maszyny do szycia i gry dla dzieci. To „biblioteka rzeczy”.\n\nJak to działa? Mieszkańcy płacą dziesięć złotych miesięcznie i mogą wypożyczyć na tydzień najwyżej pięć rzeczy. To dużo tańsze niż zakupy. Dobra wiertarka kosztuje trzysta złotych, a w domu używamy jej tylko kilka razy w roku.\n\n– Latem ciągle brakuje nam namiotów – mówi pani Irena, szefowa biblioteki. – Zimą nikt ich nie chce, za to wszyscy pytają o sanki.\n\nNie wszystko jest idealne. Biblioteka jest otwarta tylko trzy dni w tygodniu. Lokal jest mniejszy niż zwykłe mieszkanie i pani Irena szuka już większego.\n\n– Mam jeszcze jeden problem – mówi. – Czasem ludzie sami naprawiają nasze stare rzeczy i oddają je w lepszym stanie. Dla mnie to najlepszy problem na świecie!",
+  "glossary": [
+    { "pl": "wiertarka", "en": "drill" },
+    { "pl": "namiot", "en": "tent" },
+    { "pl": "maszyna do szycia", "form": "maszyny do szycia", "en": "sewing machine" },
+    { "pl": "mieszkaniec", "form": "mieszkańcy", "en": "resident" },
+    { "pl": "wypożyczyć", "en": "to borrow (from a library)" },
+    { "pl": "najwyżej", "en": "at most" },
+    { "pl": "sanki", "en": "sled" },
+    { "pl": "naprawiać", "en": "to repair" },
+    { "pl": "stan", "form": "stanie", "en": "condition" }
+  ],
+  "items": [
+    {
+      "id": "read-a2-3-01",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["main-idea"],
+      "prompt": "Co jest głównym tematem artykułu?",
+      "options": ["Sklep, gdzie narzędzia są bardzo tanie.", "Warsztat, gdzie ludzie naprawiają stare rzeczy.", "Miejsce, gdzie pożyczamy różne przedmioty.", "Biblioteka, gdzie jest za mało książek."],
+      "correct": 2,
+      "explanation": "The library lends things such as drills and tents.",
+      "optionNotes": ["Nothing is for sale there.", "People sometimes repair things at home, but the place is not a workshop.", null, "It has no books at all, and that is the idea."]
+    },
+    {
+      "id": "read-a2-3-02",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Ile trzeba zapłacić w tej bibliotece?",
+      "options": ["Dziesięć złotych za miesiąc.", "Dziesięć złotych za jedną rzecz.", "Pięć złotych za tydzień.", "Trzysta złotych za rok."],
+      "correct": 0,
+      "explanation": "The article says: dziesięć złotych miesięcznie.",
+      "optionNotes": [null, "The price is for a month, not for one thing.", "Five is the number of things you can take.", "300 złoty is the price of a new drill."]
+    },
+    {
+      "id": "read-a2-3-03",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Jak długo można mieć w domu wypożyczoną wiertarkę?",
+      "options": ["Trzy dni.", "Miesiąc.", "Jak długo się chce.", "Tydzień."],
+      "correct": 3,
+      "explanation": "People can borrow things na tydzień, for a week.",
+      "optionNotes": ["The library is open three days a week; that is not the time for borrowing.", "You pay every month, but you borrow for a shorter time.", "There is a limit.", null]
+    },
+    {
+      "id": "read-a2-3-04",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["cause"],
+      "prompt": "Dlaczego pani Irena szuka nowego lokalu?",
+      "options": ["Bo obecny jest za drogi.", "Bo w obecnym jest za mało miejsca.", "Bo obecny jest daleko od centrum.", "Bo obecny jest otwarty tylko trzy dni."],
+      "correct": 1,
+      "explanation": "The place is smaller than an ordinary apartment, so she needs a bigger one.",
+      "optionNotes": ["The article says nothing about the rent.", null, "The article does not say where it is.", "That is about the opening hours, not about the place."]
+    },
+    {
+      "id": "read-a2-3-05",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["inference"],
+      "prompt": "Co pani Irena myśli o swoich klientach?",
+      "options": ["Za późno oddają rzeczy.", "Dbają o wspólne rzeczy.", "Nie umieją niczego naprawić.", "Dużo wiedzą o narzędziach."],
+      "correct": 1,
+      "explanation": "People repair the things and bring them back in better condition.",
+      "optionNotes": ["She does not complain about this.", null, "They do repair things.", "Some repair things, but she praises them for something else."]
+    },
+    {
+      "id": "read-a2-3-06",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["word-in-context"],
+      "prompt": "Dlaczego pani Irena na końcu używa słowa „problem”?",
+      "options": ["Bo ktoś zepsuł jej rzeczy.", "Bo nie ma czasu naprawiać rzeczy.", "Bo żartuje i jest zadowolona.", "Bo lokal jest za mały."],
+      "correct": 2,
+      "explanation": "She calls it the best problem in the world, so it is really good news.",
+      "optionNotes": ["The things come back better, not worse.", "She does not say this.", null, "That problem comes earlier in the text."]
+    },
+    {
+      "id": "read-a2-3-07",
+      "type": "gap-fill",
+      "tags": ["genitive-plural", "retelling"],
+      "text": "W tej bibliotece jest kilka {{1}} (maszyna) do szycia, dużo {{2}} (gra) dla dzieci i parę {{3}} (dobra wiertarka).",
+      "gaps": [
+        { "accepted": ["maszyn"] },
+        { "accepted": ["gier"] },
+        { "accepted": ["dobrych wiertarek"] }
+      ],
+      "explanation": "After kilka, dużo and parę use the genitive plural. Feminine nouns lose -a; gra and wiertarka add an e: gier, wiertarek."
+    },
+    {
+      "id": "read-a2-3-08",
+      "type": "gap-fill",
+      "tags": ["comparison", "retelling"],
+      "text": "Nowe rzeczy ze sklepu są {{1}} (drogi) niż rzeczy z biblioteki. Mieszkanie jest zwykle {{2}} (duży) niż ta biblioteka. Pani Irena chce mieć dużo {{3}} (wygodny) lokal.",
+      "gaps": [
+        { "accepted": ["droższe"] },
+        { "accepted": ["większe"] },
+        { "accepted": ["wygodniejszy", "bardziej wygodny"] }
+      ],
+      "explanation": "Comparatives agree with the noun: rzeczy – droższe, mieszkanie – większe, lokal – wygodniejszy. Dużo makes the comparative stronger."
+    },
+    {
+      "id": "read-a2-3-09",
+      "type": "gap-fill",
+      "tags": ["comparison", "genitive-plural", "vocabulary", "retelling"],
+      "text": "W lipcu wiele {{1}} (osoba) jedzie na wakacje z {{2}} z biblioteki. Niektóre stare rzeczy są potem {{3}} (dobry) niż przedtem, bo ktoś je naprawił.",
+      "gaps": [
+        { "accepted": ["osób"] },
+        { "accepted": ["namiotem", "namiotami"], "hint": "a tent" },
+        { "accepted": ["lepsze"] }
+      ],
+      "explanation": "Wiele + genitive plural: osób. Z meaning with + instrumental: namiotem. The comparative of dobry: lepsze."
+    }
+  ]
+}
