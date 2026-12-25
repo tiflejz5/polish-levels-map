@@ -11,7 +11,8 @@
  *   validate-pages.js        topic pages            validate-exercises.js   sets, map, mixes, quizzes, final tests
  *   validate-tests.js        placement test         validate-decks.js       flashcard decks
  *   validate-lab.js          Case Lab data          validate-cheatsheets.js cheat sheets
- *   validate-phrases.js      writing phrase bank    validate-items.js       one item, every type (used by the others)
+ *   validate-phrases.js      writing phrase bank    validate-reading.js     reading texts (spec 14)
+ *   validate-items.js        one item, every type (used by the others)
  *   validate-lib.js          context, charset, E11 heuristics (subject pronoun, speaker gender, no-diacritics warning)
  *
  * An "available" level that is not complete, and a placement pool that is not full, are errors (STRICT_COMPLETE = true
@@ -81,12 +82,13 @@ function run(opts) {
   // ---------- modules ----------
   const pages = require("./validate-pages")(ctx);
   const ex = require("./validate-exercises")(ctx);
+  const reading = require("./validate-reading")(ctx);
   require("./validate-tests")(ctx);
   const decks = require("./validate-decks")(ctx);
   require("./validate-lab")(ctx);
   const sheets = require("./validate-cheatsheets")(ctx);
   require("./validate-phrases")(ctx);
-  out.stats = { topics: Object.keys(ctx.topics).length, pages: Object.keys(pages.pageOf).length, quizzes: Object.keys(ex.quizOf).length, sets: ex.sets, decks: decks.decks, cards: decks.cards, sheets: sheets.sheets };
+  out.stats = { topics: Object.keys(ctx.topics).length, pages: Object.keys(pages.pageOf).length, quizzes: Object.keys(ex.quizOf).length, sets: ex.sets, reading: reading.texts, decks: decks.decks, cards: decks.cards, sheets: sheets.sheets };
 
   // ---------- an available level must be complete ----------
   if (levels && syl) V.LEVELS.forEach(function (L) {
@@ -122,7 +124,7 @@ function main() {
     if (argv.indexOf("--quiet") === -1) SKIPPED.forEach(function (s) { console.log("SKIPPED  " + s[0] + " → " + s[1]); });
     const st = res.stats;
     console.log("validate" + (res.plan ? " (plan examples)" : "") + ": " + st.topics + " topics, " + st.pages + " pages, " + st.quizzes + " quizzes, " +
-      st.sets + " sets, " + st.decks + " decks (" + st.cards + " cards), " + st.sheets + " cheat sheets — " + ctx.errors.length + " error(s), " + ctx.warnings.length + " warning(s)");
+      st.sets + " sets, " + st.reading + " reading texts, " + st.decks + " decks (" + st.cards + " cards), " + st.sheets + " cheat sheets — " + ctx.errors.length + " error(s), " + ctx.warnings.length + " warning(s)");
   }
   return ctx;
 }

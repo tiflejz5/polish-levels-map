@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "read-a2-1",
+  "kind": "reading",
+  "topic": null,
+  "level": "A2",
+  "title": "Nie ten rower",
+  "intro": "A short story about a Saturday morning at the market.",
+  "focusTopics": ["a2-verbs-aspect-introduction", "a2-verbs-past-tense"],
+  "passage": "W sobotę rano Paweł pojechał rowerem na targ. Długo chodził między stoiskami, rozmawiał ze sprzedawcami i oglądał warzywa. W końcu kupił chleb i kilogram pomidorów.\n\nKiedy wracał do domu, było bardzo gorąco. Nagle coś zauważył: w koszyku na rowerze leżał duży czerwony kapelusz. Paweł nigdy nie nosi kapeluszy! Popatrzył na rower jeszcze raz. Był niebieski, stary i trochę brudny, ale to nie był jego rower.\n\nPaweł szybko wrócił na targ. Obok drugiego niebieskiego roweru stała starsza pani. Jadła jabłko i czekała.\n\n– To chyba pani kapelusz – powiedział Paweł. – Bardzo panią przepraszam!\n\n– Nic nie szkodzi – odpowiedziała. – W pana koszyku były jabłka. Pierwsze było pyszne, drugie też!\n\nPaweł się zaśmiał i dał jej jeszcze kilka pomidorów. A w niedzielę pomalował swój rower na żółto.",
+  "glossary": [
+    { "pl": "targ", "en": "market" },
+    { "pl": "stoisko", "form": "stoiskami", "en": "market stall" },
+    { "pl": "zauważyć", "en": "to notice" },
+    { "pl": "koszyk", "en": "basket" },
+    { "pl": "kapelusz", "en": "hat" },
+    { "pl": "nosić", "form": "nosi", "en": "to wear" },
+    { "pl": "pyszny", "en": "delicious" },
+    { "pl": "pomalować na żółto", "form": "pomalował na żółto", "en": "to paint yellow" }
+  ],
+  "items": [
+    {
+      "id": "read-a2-1-01",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["main-idea"],
+      "prompt": "O czym jest ten tekst?",
+      "options": ["O kradzieży na targu.", "O pomyłce na targu.", "O nowym rowerze Pawła.", "O zakupach dla starszej pani."],
+      "correct": 1,
+      "explanation": "Paweł takes the wrong bike by mistake and goes back to the market to return it.",
+      "optionNotes": ["Paweł took the wrong bike by accident and brought it back.", null, "The bike is old; Paweł only paints it.", "Paweł was shopping for himself."]
+    },
+    {
+      "id": "read-a2-1-02",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Co Paweł kupił na targu?",
+      "options": ["Jabłka i pomidory.", "Kapelusz i chleb.", "Jabłka i chleb.", "Pomidory i chleb."],
+      "correct": 3,
+      "explanation": "The text says: kupił chleb i kilogram pomidorów.",
+      "optionNotes": ["The apples were already in his basket.", "The hat belongs to the older woman.", "He did not buy the apples during this visit; they were in his basket.", null]
+    },
+    {
+      "id": "read-a2-1-03",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Co leżało w koszyku, kiedy Paweł wracał do domu?",
+      "options": ["Rzecz starszej pani.", "Jabłka Pawła.", "Kartka od starszej pani.", "Rzecz sprzedawcy."],
+      "correct": 0,
+      "explanation": "The red hat was in the basket, and later we learn that it is the woman's.",
+      "optionNotes": [null, "They stayed in the basket of his own bike, at the market.", "There is no note in the story.", "Paweł only talked to the sellers."]
+    },
+    {
+      "id": "read-a2-1-04",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["sequence"],
+      "prompt": "Co Paweł zrobił zaraz po tym, jak zobaczył kapelusz?",
+      "options": ["Zadzwonił do starszej pani.", "Pojechał prosto do domu.", "Dokładnie obejrzał rower.", "Pomalował rower."],
+      "correct": 2,
+      "explanation": "First he looked at the bike once more (popatrzył na rower jeszcze raz), then he went back.",
+      "optionNotes": ["He did not know her.", "He turned back to the market.", null, "He did that on Sunday."]
+    },
+    {
+      "id": "read-a2-1-05",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["inference"],
+      "prompt": "Dlaczego Paweł pomalował rower na żółto?",
+      "options": ["Bo jego rower był brudny.", "Bo starsza pani lubi żółty kolor.", "Bo chciał łatwo go poznać.", "Bo chciał sprzedać rower."],
+      "correct": 2,
+      "explanation": "Two old blue bikes look the same. A yellow one is easy to find.",
+      "optionNotes": ["A dirty bike needs water, not paint. The real reason is the mistake on Saturday.", "She says nothing about colors.", null, "The text does not say this."]
+    },
+    {
+      "id": "read-a2-1-06",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["word-in-context"],
+      "prompt": "Starsza pani mówi: „Pierwsze było pyszne, drugie też!”. Co to znaczy?",
+      "options": ["Zjadła owoce Pawła.", "Spróbowała pomidorów Pawła.", "Kupiła na targu dwa ciastka.", "Była na targu dwa razy."],
+      "correct": 0,
+      "explanation": "Pierwsze and drugie are the apples from Paweł's basket. When he came back, she was eating one.",
+      "optionNotes": [null, "The tomatoes come later: Paweł gives them to her.", "She bought nothing; she was waiting for her bike.", "She is not counting visits."]
+    },
+    {
+      "id": "read-a2-1-07",
+      "type": "gap-fill",
+      "tags": ["aspect", "past-tense", "retelling"],
+      "text": "Paweł {{1}} (robić / zrobić) zakupy i wziął rower, ale to był rower starszej pani. Kiedy {{2}} (jechać / pojechać) do domu, {{3}} (widzieć / zobaczyć) w koszyku kapelusz.",
+      "gaps": [
+        { "accepted": ["zrobił"] },
+        { "accepted": ["jechał"] },
+        { "accepted": ["zobaczył"] }
+      ],
+      "explanation": "Finished shopping: zrobił. An action in progress after kiedy: jechał. A sudden event: zobaczył."
+    },
+    {
+      "id": "read-a2-1-08",
+      "type": "gap-fill",
+      "tags": ["aspect", "past-tense", "retelling"],
+      "context": "On Sunday the woman tells a friend about it.",
+      "text": "Starsza pani mówi: „Wczoraj jakiś pan wziął mój rower. Długo {{1}} (czekać / poczekać) na targu. Byłam głodna, więc {{2}} (jeść / zjeść) dwa jabłka z jego koszyka. Potem on wrócił i {{3}} (oddawać / oddać) mi rower”.",
+      "gaps": [
+        { "accepted": ["czekałam"] },
+        { "accepted": ["zjadłam"] },
+        { "accepted": ["oddał"] }
+      ],
+      "explanation": "Długo shows a process: czekałam. Two whole apples and one finished action: zjadłam, oddał."
+    },
+    {
+      "id": "read-a2-1-09",
+      "type": "gap-fill",
+      "tags": ["past-tense", "vocabulary", "retelling"],
+      "text": "W sobotę te dwa rowery {{1}} (być) bardzo podobne, więc łatwo było się pomylić. Starsza pani wróciła do domu w swoim czerwonym {{2}}. W niedzielę Paweł kilka godzin {{3}} (malować / pomalować) rower.",
+      "gaps": [
+        { "accepted": ["były"] },
+        { "accepted": ["kapeluszu"], "hint": "a hat" },
+        { "accepted": ["malował"] }
+      ],
+      "explanation": "Rowery are not male persons: były. W + locative: kapeluszu. Kilka godzin shows how long it took: malował."
+    }
+  ]
+}

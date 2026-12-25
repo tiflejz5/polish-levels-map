@@ -633,7 +633,51 @@ window.LM = window.LM || {};
     }
   }
 
+  // ---------- Reading texts (spec 14) ----------
+
+  /** The lines of a passage as plain text: Markdown marks removed, a bold speaker label kept as "Name: …". */
+  function passageLines(text) {
+    return String(text || "").split("\n").map(function (l) {
+      return l.replace(/^\s*(?:#{1,6}|>|[-*+])\s+/, "").replace(/[*_`]+/g, "").trim();
+    }).filter(Boolean);
+  }
+
+  const TURN = /^\s*\*\*([^*:]+):\*\*\s*/;
+
+  /** Length of a passage in words, without speaker labels. */
+  function passageWords(text) {
+    return passageLines(String(text || "").split("\n").map(function (l) { return l.replace(TURN, ""); }).join("\n"))
+      .reduce(function (n, l) { return n + LM.lang.countWords(l); }, 0);
+  }
+
+  /**
+   * A passage for LM.speech.speakScript: one sentence per line (long utterances are cut off by some voices). Every
+   * sentence of a dialogue turn repeats the speaker label, so the voice stays; elsewhere a colon after the first word
+   * becomes a comma, because speakScript would take the word for a speaker.
+   */
+  function passageScript(text) {
+    const out = [];
+    String(text || "").split("\n").forEach(function (raw) {
+      const m = TURN.exec(raw);
+      const line = passageLines(m ? raw.slice(m[0].length) : raw)[0];
+      if (!line) return;
+      line.split(/(?<=[.!?…]["”»]?)\s+(?=[\p{Lu}–—\u201e“"])/u).reduce(function (list, s) {
+        // "ul. Name" is not the end of a sentence
+        const last = list[list.length - 1];
+        if (last && LM.lang.abbreviations.indexOf(last.split(" ").pop().toLowerCase()) !== -1) list[list.length - 1] = last + " " + s;
+        else list.push(s);
+        return list;
+      }, []).forEach(function (s) {
+        out.push(m ? m[1].trim() + ": " + s : s.replace(/^(\p{Lu}[\p{L}\p{N}]*(?: [\p{Lu}\p{N}][\p{L}\p{N}]*)?):\s/u, "$1, "));
+      });
+    });
+    return out;
+  }
+
   LM.exLogic = {
+    passageLines: passageLines,
+    passageWords: passageWords,
+    passageScript: passageScript,
     speechText: speechText,
     bestSetLabel: bestSetLabel,
     TYPES: TYPES,

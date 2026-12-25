@@ -607,7 +607,7 @@ window.LM = window.LM || {};
       if (!session || session.current !== id) return;
       if (!desc) { session.taskFallback[id] = true; paintSession(); return; } // the item is gone (a deleted set): a card with the full context
       const done = function (res) { finishExercise(id, res); };
-      LM.exercises.startSingle({ item: desc.item, back: { href: HOME, label: "Flashcards and mistakes" }, progress: progressBlock, noJournal: true, onDone: done });
+      LM.exercises.startSingle({ item: desc.item, set: desc.set, back: { href: HOME, label: "Flashcards and mistakes" }, progress: progressBlock, noJournal: true, onDone: done });
     }, function () { session.taskFallback[id] = true; paintSession(); });
   }
 

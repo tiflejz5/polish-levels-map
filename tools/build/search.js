@@ -4,7 +4,7 @@
  * Groups and sources:
  *   pages      topic pages, level summaries, cheat sheets (content/pages, summaries, cheatsheets)
  *   exams      pages of active exams in the registry (content/exams/<id>/)
- *   exercises  topic sets, mixes, decks, fixed shortcuts (flashcards, My words, writing)
+ *   exercises  topic sets, mixes, reading texts (all levels, spec 14), decks, fixed shortcuts (flashcards, My words, writing)
  *   lab        Case Lab: the lab itself, case cards, model phrases, decision trees, the aspect strip (content/lab)
  * Notes and the mistake log are private: js/search.js adds them in the browser, not this file.
  *
@@ -58,11 +58,11 @@ function clip(text, max) {
 
 module.exports = function buildSearch(ctx) {
   const records = [];
-  // Levels with status "soon" are not indexed (spec 06 E1): records with such a level are dropped
+  // Levels with status "soon" are not indexed (spec 06 E1): records with such a level are dropped, except anyLevel ones
   const status = C.readJson(C.content("levels.json"));
   let soonSkipped = 0;
   const add = function (r) {
-    if (r.level && status[String(r.level).toUpperCase()] !== "available") { soonSkipped++; return; }
+    if (r.level && !r.anyLevel && status[String(r.level).toUpperCase()] !== "available") { soonSkipped++; return; }
     records.push({
       id: r.id, group: r.group, title: r.title || "", headings: r.headings || [], summary: r.summary || "",
       text: clip(r.text || "", TEXT_MAX), level: r.level || null, category: r.category || null, route: r.route
@@ -160,6 +160,14 @@ module.exports = function buildSearch(ctx) {
   const mixFile = C.content("exercises", "mixes.json");
   if (C.exists(mixFile)) C.readJson(mixFile).mixes.forEach(function (m) {
     add({ id: "mix:" + m.id, group: "exercises", title: m.title, summary: m.description || "", text: "Mixed set. Topics: " + m.topics.map(function (t) { return topicTitle[t] || t; }).join(", "), category: "Mixed set", route: "#/practice/mix/" + m.id });
+  });
+
+  // ---------- Reading texts (spec 14): open at every level, also a "soon" one ----------
+  C.list(C.content("reading"), /^read-[abc][12]-\d+\.json$/).sort().forEach(function (f) {
+    const s = C.readJson(C.content("reading", f));
+    add({ id: "set:" + s.id, group: "exercises", title: s.title, summary: s.intro || "", level: s.level, anyLevel: true, category: "Reading",
+      text: "Reading text. Grammar: " + (s.focusTopics || []).map(function (t) { return topicTitle[t] || t; }).join(", ") + ". " + clean(s.passage),
+      route: "#/practice/set/" + s.id });
   });
 
   // ---------- Case Lab (spec 09): no level, so a card stays findable while its level is "soon" ----------

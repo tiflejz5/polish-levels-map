@@ -163,7 +163,10 @@ window.LM = window.LM || {};
     run = {
       key: cfg.key, title: cfg.title, intro: cfg.intro || "", topic: cfg.topic || null,
       saveId: cfg.saveId || null, isMix: !!cfg.isMix, isWeak: !!cfg.isWeak, repick: cfg.repick || null,
-      passage: cfg.passage || null, exam: cfg.exam || null,
+      passage: cfg.passage || null,
+      // A reading set (kind "reading", spec 14): the text stays on top, with a glossary and the grammar it shows
+      kind: cfg.kind || null, textTitle: cfg.textTitle || cfg.title, glossary: cfg.glossary || null, glossaryOpen: false, focusTopics: cfg.focusTopics || [],
+      exam: cfg.exam || null,
       // Level final test (js/final.js): its own result saving and result screen, back to the level
       hooks: cfg.hooks || null, back: cfg.back || null, final: null,
       // Shared recording of a set (exam listening parts): one play counter for all items
@@ -177,7 +180,8 @@ window.LM = window.LM || {};
       score: 0,
       journal: { added: [], reviewed: 0, limit: false } // automatic mistake log in this session
     };
-    run.source = cfg.items.slice();
+    // Retrying mistakes keeps the whole set as the source, so "Do it again" is the whole set again
+    run.source = (cfg.retry && cfg.source ? cfg.source : cfg.items).slice();
     run.items = cfg.items.map(prepare);
     return run;
   }
@@ -186,7 +190,17 @@ window.LM = window.LM || {};
     run.phase = "item";
     run.i = 0;
     render();
+    if (isReading()) { U.setScroll(0); focusLater("#ex-text-title"); return; } // first the text, then the questions
     focusLater("[data-fk='first']");
+  }
+
+  /** Is this a reading set (spec 14): text on top, item below. */
+  function isReading() { return !!run && run.kind === "reading"; }
+
+  /** Reading set: the item card at the top of the screen (the reader stays at the questions, not at the start of the text). */
+  function toItem() {
+    const card = document.querySelector(".ex-card");
+    if (card) card.scrollIntoView({ block: "start" });
   }
 
   /** Answer in the LM.exLogic.evaluate format. */
@@ -307,7 +321,7 @@ window.LM = window.LM || {};
         : wrongCells ? paradigmText(item, wrongCells, function (c) { return c.accepted[0]; }) : modelAnswer(item),
       rule: rule.trim(),
       source: "Set: " + run.title,
-      category: journalCategory(item.topic),
+      category: isReading() ? "Reading" : journalCategory(item.topic),
       itemId: item.topic || ""
     };
   }
@@ -355,7 +369,7 @@ window.LM = window.LM || {};
     if (run.i < run.items.length - 1) {
       run.i++;
       render();
-      U.setScroll(0);
+      if (isReading()) toItem(); else U.setScroll(0);
       focusLater("[data-fk='first']");
     } else {
       finish();
@@ -1283,6 +1297,7 @@ window.LM = window.LM || {};
     const t = topicInfo(run.topic);
     view.appendChild(el("section", { class: "card ex-intro" }, [
       el("p", { class: "ex-intro-count" }, [el("strong", { class: "num", text: String(run.items.length) }), " " + LM.pluralWord(run.items.length, "item", "items") + ": " + typesText(types) + "."]),
+      isReading() ? el("p", { class: "tool-note", text: "The text has " + LM.plural(X().passageWords(run.passage), "word", "words") + " and stays open above the questions." }) : null,
       score ? el("p", { class: "tool-note", text: "Best score: " + scoreText(score.best) + " · last: " + scoreText(score.last) + " (" + LM.fmt.date(score.last.date) + ")" }) : null,
       el("fieldset", { class: "ex-modes" }, [
         el("legend", { class: "field-label", text: "Mode" }),
@@ -1338,8 +1353,11 @@ window.LM = window.LM || {};
       : el("button", { type: "button", class: "btn btn-primary ex-check", "data-fk": "check", onclick: check },
         run.mode === "exam" ? (last ? "Finish and see result" : LM.ui.withIcon("arrow-right", "Next")) : "Check");
 
+    if (isReading()) {
+      view.classList.add("is-reading");
+      view.appendChild(readingText());
     // Reading text (passage): next to the items on a wide screen, folded on a narrow one
-    if (run.passage) {
+    } else if (run.passage) {
       view.classList.add("has-passage");
       view.appendChild(el("details", { class: "card ex-passage", open: true }, [
         el("summary", { class: "ex-passage-title" }, [LM.icon("file-text", { size: 18 }), " Text for the items"]),
@@ -1350,7 +1368,10 @@ window.LM = window.LM || {};
       class: "card ex-card ex-type-" + p.item.type + (done ? (p.res.correct ? " is-correct" : " is-wrong") : ""), "aria-labelledby": "ex-type",
       style: /^[ABC][12]$/.test(p.item.level || "") ? "--mark:var(--lvl-" + p.item.level.toLowerCase() + "-glow)" : null
     }, [
-      el("h2", { class: "ex-type", id: "ex-type", text: TYPE_LABEL[p.item.type] || "Item" }),
+      isReading() ? el("div", { class: "ex-type-row" }, [
+        el("h2", { class: "ex-type", id: "ex-type", text: p.item.type === "gap-fill" ? "The story again: fill the gaps" : "Question about the text" }),
+        el("button", { type: "button", class: "btn btn-link btn-small ex-to-text", onclick: toText }, LM.ui.withIcon("file-text", "Back to text"))
+      ]) : el("h2", { class: "ex-type", id: "ex-type", text: TYPE_LABEL[p.item.type] || "Item" }),
       el("div", { class: "ex-body" }, body),
       el("div", { class: "ex-status" + (done ? " lt-feedback " + (p.res.correct ? "is-ok" : "is-bad") : ""), role: "status", "aria-live": "polite" }, done ? feedback(p) : null),
       el("div", { class: "tool-actions ex-actions" }, [
@@ -1360,6 +1381,69 @@ window.LM = window.LM || {};
       ])
     ]));
   }
+
+  // ---------- Reading set: the text on top (spec 14) ----------
+
+  function passageNode() {
+    return el("div", { class: "md ex-passage-text", lang: LM.APP.targetLang }, LM.markdown.render(LM.markdown.parse(run.passage).blocks));
+  }
+
+  function toText() {
+    const title = document.getElementById("ex-text-title");
+    if (!title) return;
+    title.closest(".ex-reading-text").scrollIntoView({ block: "start" });
+    title.focus({ preventScroll: true });
+  }
+
+  /** The listen button of the text: its label changes in place, so an answer being typed keeps the focus. */
+  function textListenButton() {
+    const owner = run;
+    const label = function () { return speaking && speaking.p === owner ? LM.ui.withIcon("pause", "Stop") : LM.ui.withIcon("volume-2", "Listen to the text"); };
+    const refresh = function () { const b = document.querySelector(".ex-text-listen"); if (b) { b.replaceChildren(); U.appendChildren(b, [label()]); } };
+    return el("button", { type: "button", class: "btn btn-secondary btn-small ex-text-listen", onclick: function () {
+      if (speaking && speaking.p === owner) stopSpeaking();
+      else speakScript(owner, X().passageScript(owner.passage), refresh);
+      refresh();
+    } }, label());
+  }
+
+  function readingText() {
+    const words = run.glossary || [];
+    return el("section", { class: "card ex-reading-text", "aria-labelledby": "ex-text-title" }, [
+      el("h2", { class: "ex-text-title", id: "ex-text-title", tabindex: "-1", lang: LM.APP.targetLang, text: run.textTitle }),
+      passageNode(),
+      el("div", { class: "ex-text-tools" }, [
+        textListenButton(),
+        el("button", { type: "button", class: "btn btn-link btn-small", onclick: function () { toItem(); focusLater("[data-fk='first'], .ex-next"); } }, LM.ui.withIcon("arrow-right", "Go to the question"))
+      ]),
+      words.length ? el("details", { class: "ex-glossary", open: run.glossaryOpen, ontoggle: function (e) { run.glossaryOpen = e.target.open; } }, [
+        el("summary", null, [LM.icon("chevron-right", { size: 16 }), "Glossary (" + LM.plural(words.length, "word", "words") + ")"]),
+        el("dl", null, words.map(function (w) {
+          return el("div", null, [el("dt", { lang: LM.APP.targetLang, text: w.pl }), el("dd", { text: w.en })]);
+        }))
+      ]) : null
+    ]);
+  }
+
+  /** Result screen of a reading set: the grammar topics the text shows; no link while a topic has no page to open. */
+  function focusList() {
+    if (!isReading() || !run.focusTopics.length) return null;
+    return el("div", { class: "ex-focus" }, [
+      el("h2", { class: "ex-focus-title", text: "Grammar in this text" }),
+      el("ul", null, run.focusTopics.map(function (id) {
+        const t = LM.syllabus.topic(id), title = LM.handbook.titleOf(id);
+        const open = t && LM.syllabus.isAvailable(t.level) && LM.handbook.hasPage(id);
+        return el("li", null, open ? el("a", { href: LM.handbook.routeOf(id), text: title }) : [title, el("span", { class: "tool-note", text: " (coming soon)" })]);
+      }))
+    ]);
+  }
+
+  const READING_COMMENTS = [
+    [100, "Full marks! You understood every detail."],
+    [80, "Great – you understood the text very well."],
+    [50, "Good work. Look at the mistakes below and find the place in the text."],
+    [0, "A good start. Read the text once more with the glossary, then try again."]
+  ];
 
   const COMMENTS = [
     [100, "Full marks! You know this topic very well."],
@@ -1372,7 +1456,7 @@ window.LM = window.LM || {};
     if (run.hooks && run.hooks.renderDone) return run.hooks.renderDone(view, run, api());
     const total = run.total;
     const pct = total ? Math.round(run.score / total * 100) : 0;
-    let comment = COMMENTS.find(function (c) { return pct >= c[0]; })[1];
+    let comment = (isReading() ? READING_COMMENTS : COMMENTS).find(function (c) { return pct >= c[0]; })[1];
     if (run.isMix && pct < 50) comment = "A good start. Look at the topic marked “to review”, then retry the items you got wrong.";
     const wrong = run.items.filter(isWrong);
     view.appendChild(head(run.title + (run.retry ? " – retrying mistakes" : "")));
@@ -1381,9 +1465,10 @@ window.LM = window.LM || {};
     const mix = mixFor(run.topic);
     const actions = [
       wrong.length ? el("button", { type: "button", class: "btn btn-primary", onclick: retryWrong }, LM.ui.withIcon("rotate-ccw", "Retry mistakes only (" + wrong.length + ")")) : null,
-      el("button", { type: "button", class: "btn " + (wrong.length ? "btn-secondary" : "btn-primary"), onclick: redo }, run.isMix ? "Draw a new set" : "Do it again (new order)"),
+      el("button", { type: "button", class: "btn " + (wrong.length ? "btn-secondary" : "btn-primary"), onclick: redo }, run.isMix ? "Draw a new set" : isReading() ? "Do it again" : "Do it again (new order)"),
       t ? el("a", { class: "btn btn-secondary", href: t.href }, "Back to the topic") : null,
-      !run.isMix ? el("a", { class: "btn btn-link", href: mix ? BASE + "/mix/" + mix.id : BASE + "/mixes" }, LM.ui.withIcon("arrow-right", "Next: a mixed set")) : el("a", { class: "btn btn-link", href: BASE }, "Practice")
+      isReading() ? el("a", { class: "btn btn-link", href: BASE }, LM.ui.withIcon("arrow-right", "More reading texts"))
+        : !run.isMix ? el("a", { class: "btn btn-link", href: mix ? BASE + "/mix/" + mix.id : BASE + "/mixes" }, LM.ui.withIcon("arrow-right", "Next: a mixed set")) : el("a", { class: "btn btn-link", href: BASE }, "Practice")
     ];
 
     const saved = run.saved;
@@ -1396,11 +1481,19 @@ window.LM = window.LM || {};
       saved ? el("p", { class: "tool-note", text: saved.improved ? "New best score!" : "Best score: " + scoreText(saved.best) + "." }) : null,
       run.retry ? el("p", { class: "tool-note", text: "Retrying mistakes does not change the saved score of the set." }) : null,
       run.isMix ? topicBreakdown() : null,
+      focusList(),
       umiemBanner(),
       journalSummary(),
       el("div", { class: "tool-actions" }, actions),
       LM.ui.reportLink(run.topic || run.saveId) // E12
     ]));
+
+    // A reading set: the text at hand for the list of mistakes
+    if (isReading()) {
+      view.appendChild(el("details", { class: "card ex-passage" }, [
+        el("summary", { class: "ex-passage-title" }, [LM.icon("file-text", { size: 18 }), " Show the text"]), passageNode()
+      ]));
+    }
 
     // Shared recording of the set: the transcript only after the end (spec 09, 3.2)
     if (run.script) {
@@ -1533,7 +1626,8 @@ window.LM = window.LM || {};
 
   function redo() {
     if (run.isMix && run.repick) return run.repick();
-    const cfg = Object.assign({}, run, { items: X().shuffle(run.source), retry: false });
+    // A reading set keeps its order: the questions, then the retelling (the options are shuffled anyway)
+    const cfg = Object.assign({}, run, { items: isReading() ? run.source : X().shuffle(run.source), retry: false });
     newRun(cfg);
     begin();
   }
@@ -1568,7 +1662,8 @@ window.LM = window.LM || {};
         if (!sets.length) { run = { key: key, missing: true, profileId: profile && profile.id }; return render(); }
         const s = sets[0];
         const meta = (LM.SETS_INDEX && LM.SETS_INDEX.sets[s.id]) || {};
-        newRun({ key: key, title: s.title, intro: s.intro, items: s.items, mode: s.defaultMode, topic: s.topic, saveId: s.id, passage: s.passage || null, script: s.script || null, exam: meta.exam || null });
+        newRun({ key: key, title: s.title, intro: s.intro, items: s.items, mode: s.defaultMode, topic: s.topic, saveId: s.id, passage: s.passage || null, script: s.script || null,
+          kind: s.kind || null, glossary: s.glossary || null, focusTopics: s.focusTopics || null, exam: meta.exam || null });
         render();
       });
       return null;
@@ -1635,12 +1730,15 @@ window.LM = window.LM || {};
 
   /**
    * One item in a “Review” session (js/cards.js, pack v8): a weak-spot item in the engine's view
-   * (check, explanation, attempt log). cfg: { item, back: { href, label }, progress(), onDone({ correct, skipped }) }.
+   * (check, explanation, attempt log). cfg: { item, set, back: { href, label }, progress(), onDone({ correct, skipped }) }.
+   * set — the reading set the item comes from (spec 14): the item is shown under its text.
    * After “Next” the engine hands the result to onDone and draws no result screen of its own.
    */
   function startSingle(cfg) {
     let reported = false;
+    const text = cfg.set && cfg.set.kind === "reading" ? cfg.set : null;
     newRun({
+      kind: text && "reading", passage: text && text.passage, textTitle: text && text.title, glossary: text && text.glossary,
       key: "single:", title: cfg.back.label, items: [cfg.item], mode: "learn", isMix: true, isWeak: true, back: cfg.back,
       hooks: {
         progress: cfg.progress, nextLabel: "Next", noJournal: !!cfg.noJournal,
@@ -1754,6 +1852,7 @@ window.LM = window.LM || {};
       return;
     }
     if (e.key === "Enter") {
+      if (t && t.id === "ex-text-title") return; // the reader is at the text, not answering
       // On buttons Enter works natively; in a text field and on options = Check; Shift+Enter in a multi-line field = a new line
       if (t && t.tagName === "BUTTON" || t && t.tagName === "A") return;
       if (e.shiftKey && t && t.tagName === "TEXTAREA") return;
@@ -1798,14 +1897,18 @@ window.LM = window.LM || {};
   // “CHECK YOURSELF” ON A TOPIC PAGE
   // =====================================================================
 
-  /** Set card: title, number of items, types, best and last score, “Start”. */
+  /** Set card: title, number of items, types, best and last score, “Start”. A reading text (spec 14): its length and grammar. */
   function setCard(meta) {
     const score = pd().setScore(meta.id);
     // A set with items worth several points: the maximum points too (results are in points)
     const points = meta.points && meta.points !== meta.count ? " · " + meta.points + " points" : "";
+    const reading = meta.kind === "reading";
     return el("article", { class: "card ex-set-card lvl-" + (meta.level || "A1") }, [
-      el("h3", { class: "ex-set-title", text: meta.title }),
-      el("p", { class: "ex-set-meta", text: LM.plural(meta.count, "item", "items") + points + " · " + typesText(meta.types) }),
+      reading ? el("p", { class: "ex-set-level" }, el("span", { class: "chip is-level lvl-" + meta.level, text: meta.level })) : null,
+      el("h3", { class: "ex-set-title", lang: reading ? LM.APP.targetLang : null, text: meta.title }),
+      reading ? el("p", { class: "ex-set-meta", text: LM.plural(meta.words, "word", "words") + points })
+        : el("p", { class: "ex-set-meta", text: LM.plural(meta.count, "item", "items") + points + " · " + typesText(meta.types) }),
+      reading ? el("p", { class: "ex-set-meta" }, [el("span", { class: "review-label", text: "Grammar: " }), meta.focusTopics.map(LM.handbook.titleOf).join("; ")]) : null,
       el("p", { class: "ex-set-score" + (score ? "" : " is-empty") }, score
         ? [el("span", null, ["Best: ", el("strong", { class: "num", text: scoreText(score.best) })]), el("span", null, ["Last: ", el("span", { class: "num", text: scoreText(score.last) })])]
         : "Not done yet"),

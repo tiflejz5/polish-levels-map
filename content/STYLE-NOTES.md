@@ -39,3 +39,12 @@ The owner reviewed B2 unit 1 (Participles) and had **no corrections**. The unit 
 16. **Rule vs common usage.** A form that breaks a stated rule but is frequent in natives' speech (a dangling *-ąc* phrase: *Robiąc zakupy, ukradli mi portfel*) may be a wrong option, but its option note or explanation says what the rule is; it is not called a learner-only error.
 17. **No answer give-aways.** A set item never repeats the sentence of a quiz item of the same topic.
 18. **Feminine job titles** are described neutrally: the established forms are taught, newer ones are mentioned as spreading, without taking sides.
+
+## Reading texts: A1 calibration (25 Dec 2026)
+
+The owner reviewed the three A1 reading texts and had **no corrections**. The choices stand for all reading texts (spec 14):
+
+R1. **A small twist.** Every text has a point: a surprise, a joke or a contradiction that one inference question can use.
+R2. **Gaps:** the base form stands in brackets after the gap; a vocabulary gap has an English hint and needs a form that is not in the text.
+R3. **Distractors come from the text** (a true detail in the wrong place), so that nobody can answer by common sense.
+R4. **Aspect in questions:** one action = perfective (*Co musi zrobić najpierw?*), no need = imperfective (*nie musi kupować*).

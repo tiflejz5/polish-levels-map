@@ -3043,7 +3043,7 @@ console.log("Validators (E11)");
 console.log("strip-keys");
 (function () {
   const SK = require(path.join(__dirname, "strip-keys.js"));
-  const dirs = ["exercises", "quizzes", "tests"].map(function (d) { return path.join(__dirname, "..", "content", d); });
+  const dirs = ["exercises", "quizzes", "tests", "reading"].map(function (d) { return path.join(__dirname, "..", "content", d); });
   function filesOf(dir) {
     let out = [];
     fs.readdirSync(dir).forEach(function (f) {
@@ -3077,6 +3077,93 @@ console.log("strip-keys");
       t.cells.forEach(function (c, i) { assert.strictEqual(c.given, it.cells[i].given ? it.cells[i].accepted[0] : undefined); });
     });
     assert.deepStrictEqual(SK.stripFiles(files), tasks);
+  });
+})();
+
+// ---------- Spec 14: reading texts ----------
+console.log("Reading texts (spec 14)");
+(function () {
+  const VL = require(path.join(__dirname, "validate-lib.js"));
+  const validateReading = require(path.join(__dirname, "validate-reading.js"));
+  const dir = path.join(__dirname, "..", "content", "reading");
+  const base = JSON.parse(fs.readFileSync(path.join(dir, "read-a1-1.json"), "utf8"));
+  /** Validates one changed copy of read-a1-1; returns "errors\nwarnings". */
+  function run(change, name) {
+    const tmp = fs.mkdtempSync(path.join(require("os").tmpdir(), "plm-read-"));
+    try {
+      const d = JSON.parse(JSON.stringify(base));
+      if (change) change(d);
+      fs.mkdirSync(path.join(tmp, "reading"));
+      fs.writeFileSync(path.join(tmp, "reading", name || "read-a1-1.json"), JSON.stringify(d));
+      const ctx = VL.createContext({ root: tmp, syllabus: "" });
+      ctx.topics = { "a1-verbs-past-tense-basics": { level: "A1" }, "a2-verbs-past-tense": { level: "A2" } };
+      validateReading(ctx);
+      return { errors: ctx.errors.join("\n"), warnings: ctx.warnings.join("\n") };
+    } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+  }
+  test("passageWords skips Markdown and speaker labels; passageScript keeps the speaker on every sentence", function () {
+    const t = "**Ola:** One two. Three!\n\n**Jan K:** Four?\n\nNote: five *six*. Seven.";
+    assert.strictEqual(X.passageWords(t), 8);
+    assert.deepStrictEqual(X.passageScript(t), ["Ola: One two.", "Ola: Three!", "Jan K: Four?", "Note, five six.", "Seven."]);
+    const short = global.LM.lang.abbreviations.find(function (a) { return a.slice(-1) === "."; });
+    assert.deepStrictEqual(X.passageScript("He lives at " + short + " Long 5. Yes."), ["He lives at " + short + " Long 5.", "Yes."]);
+  });
+  test("validator: a good text passes", function () {
+    const r = run();
+    assert.strictEqual(r.errors, "");
+    assert.strictEqual(r.warnings, "");
+  });
+  test("validator: each broken rule is reported", function () {
+    const cases = [
+      [function (d) { d.id = "read-a1-2"; }, /≠ file name/],
+      [function (d) { d.topic = "a1-verbs-past-tense-basics"; }, /topic must be null/],
+      [function (d) { d.passage = "Tak."; }, /passage 1 words/],
+      [function (d) { d.focusTopics = ["a2-verbs-past-tense"]; }, /is not from A1/],
+      [function (d) { d.focusTopics = ["a1-none"]; }, /not in syllabus/],
+      [function (d) { d.glossary[0].pl = "samolot"; }, /is not in the passage/],
+      [function (d) { d.glossary.length = 3; }, /glossary: 3 entries/],
+      [function (d) { d.items.splice(5, 1); }, /8 items/],
+      [function (d) { delete d.items[0].kind; }, /kind "reading"/],
+      [function (d) { d.items[6].text = "{{1}} {{2}}"; d.items[6].gaps.length = 2; }, /3–4 gaps/],
+      [function (d) { d.items[2].id = "read-a1-1-3"; }, /item id must be read-a1-1-03/]
+    ];
+    cases.forEach(function (c) { assert.match(run(c[0]).errors, c[1]); });
+    assert.match(run(null, "text.json").errors, /file name must be/);
+  });
+  test("validator: a gap that can be copied from the text is a warning", function () {
+    const r = run(function (d) { d.items[6].text = d.items[6].text.replace("Wczoraj pogoda {{1}} (", "Obok stał {{1}} ("); d.items[6].gaps[0].accepted = ["młody"]; }); // pl-fixture: target-language test data
+    assert.match(r.warnings, /can be copied/);
+  });
+  test("index: reading sets have no topic, are outside the topics map, and keep words and focus topics", function () {
+    const before = global.LM.SETS_INDEX, file = path.join(__dirname, "..", "data", "sets-index.js");
+    try {
+      delete require.cache[require.resolve(file)];
+      require(file);
+      const ix = global.LM.SETS_INDEX;
+      const ids = Object.keys(ix.sets).filter(function (k) { return ix.sets[k].kind === "reading"; });
+      assert.strictEqual(ids.length, fs.readdirSync(dir).length);
+      const listed = [].concat.apply([], Object.keys(ix.topics).map(function (t) { return ix.topics[t]; }));
+      ids.forEach(function (k) {
+        assert.strictEqual(ix.sets[k].topic, null);
+        assert.ok(ix.sets[k].words > 0 && ix.sets[k].focusTopics.length > 0, k);
+        assert.strictEqual(listed.indexOf(k), -1);
+      });
+    } finally { global.LM.SETS_INDEX = before; }
+  });
+  test("a reading item: found through its set in the review session, never a weak spot or a mix item by topic", function () {
+    require(path.join(__dirname, "..", "js", "mistake-task.js"));
+    assert.deepStrictEqual(global.LM.mistakeTask.sourceOf("read-a1-1-01"), { kind: "set", setId: "read-a1-1" });
+    const rec = { items: [], aggregates: {} };
+    for (let i = 0; i < 9; i++) rec.items.push({ itemId: "read-a1-1-0" + (i + 1), topic: null, level: "A1", type: "multiple-choice", correct: false, day: "2026-12-01" });
+    assert.deepStrictEqual(global.LM.stats.weakTopics(rec), []);
+    assert.strictEqual(global.LM.stats.aggregate(rec, "level").A1.n, 9);
+  });
+  test("strip-keys: texts once, tasks point to them, no passage inside the tasks", function () {
+    const SK = require(path.join(__dirname, "strip-keys.js")), f = [path.join(dir, "read-a1-1.json")];
+    const tasks = SK.stripFiles(f), json = JSON.stringify(tasks);
+    assert.ok(tasks.every(function (t) { return t.set === "read-a1-1" && !t.passage; }));
+    ["correct", "accepted", "explanation", "optionNotes"].forEach(function (k) { assert.strictEqual(json.indexOf("\"" + k + "\""), -1); });
+    assert.strictEqual(SK.textsOf(f)["read-a1-1"].passage, base.passage);
   });
 })();
 

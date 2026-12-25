@@ -328,7 +328,7 @@ window.LM = window.LM || {};
 
   /**
    * Exercise sets linked to an item: sets of its topics and sets tagged with one of its set tags (the sets index
-   * lists the tags of each set's items), mixes with these topics and the topic pages. opts: topicIds, setTags, empty.
+   * lists the tags of each set's items; reading texts are left out), mixes with these topics and the topic pages. opts: topicIds, setTags, empty.
    */
   function fillPractice(box, opts) {
     if (!LM.exercises) { box.replaceChildren(); return; }
@@ -339,7 +339,7 @@ window.LM = window.LM || {};
       ids.forEach(function (n) { (index.topics[n] || []).forEach(add); });
       Object.keys(index.sets).forEach(function (s) {
         const set = index.sets[s];
-        if (!set.exam && (set.tags || []).some(function (t) { return tags.indexOf(t) !== -1; })) add(s);
+        if (!set.exam && set.kind !== "reading" && (set.tags || []).some(function (t) { return tags.indexOf(t) !== -1; })) add(s);
       });
       const mixes = index.mixes.filter(function (m) { return m.topics.some(function (x) { return ids.indexOf(x) !== -1; }); });
       const pages = ids.map(LM.exercises.topicInfo).filter(Boolean);

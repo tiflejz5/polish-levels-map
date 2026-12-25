@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "read-a1-3",
+  "kind": "reading",
+  "topic": null,
+  "level": "A1",
+  "title": "Obiad dla babci",
+  "intro": "A conversation between a sister and a brother, Ola and Bartek.",
+  "focusTopics": ["a1-cases-accusative", "a1-verbs-modal-verbs-basics"],
+  "passage": "**Ola:** Bartek, w niedzielę babcia jest u nas na obiedzie. Masz pomysł?\n\n**Bartek:** Możemy zamówić pizzę.\n\n**Ola:** Babcia nie lubi pizzy. Lubi zupę i rybę.\n\n**Bartek:** Ja umiem zrobić tylko jajecznicę.\n\n**Ola:** Trudno. Ja gotuję zupę, a ty kupujesz rybę i chleb.\n\n**Bartek:** Dobrze. A ciasto?\n\n**Ola:** Babcia zawsze ma ciasto w torbie!\n\n**Bartek:** To prawda. Coś jeszcze?\n\n**Ola:** Tak, musisz kupić kawę bez kofeiny. Babcia nie może pić normalnej kawy.\n\n**Bartek:** Dobrze: ryba, chleb i kawa. To wszystko?\n\n**Ola:** Nie. Musisz też posprzątać kuchnię.\n\n**Bartek:** Całą kuchnię? Naprawdę wolę zamówić pizzę!",
+  "glossary": [
+    { "pl": "u nas", "en": "at our place" },
+    { "pl": "pomysł", "en": "idea" },
+    { "pl": "zamówić", "en": "to order" },
+    { "pl": "jajecznica", "en": "scrambled eggs" },
+    { "pl": "trudno", "en": "too bad, never mind" },
+    { "pl": "torba", "form": "torbie", "en": "bag" },
+    { "pl": "bez kofeiny", "en": "without caffeine, decaf" },
+    { "pl": "posprzątać", "en": "to clean, to tidy up" },
+    { "pl": "woleć", "form": "wolę", "en": "to prefer" }
+  ],
+  "items": [
+    {
+      "id": "read-a1-3-01",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["main-idea"],
+      "prompt": "Co robią Ola i Bartek?",
+      "options": ["Planują obiad w domu.", "Jedzą obiad u babci.", "Zamawiają obiad w restauracji.", "Kupują ciasto dla babci."],
+      "correct": 0,
+      "explanation": "They decide who cooks, who buys the food and who cleans for Sunday lunch at their place.",
+      "optionNotes": [null, "Grandma is coming to them, and only on Sunday.", "Bartek wants to order pizza, but Ola says no.", "They do not need a cake."]
+    },
+    {
+      "id": "read-a1-3-02",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Co gotuje Ola?",
+      "options": ["Rybę.", "Jajecznicę.", "Zupę.", "Pizzę."],
+      "correct": 2,
+      "explanation": "Ola says: Ja gotuję zupę.",
+      "optionNotes": ["Bartek buys the fish; Ola does not say who cooks it.", "This is the only thing Bartek can make.", null, "Pizza was Bartek's idea, and he wanted to order it."]
+    },
+    {
+      "id": "read-a1-3-03",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Co musi kupić Bartek?",
+      "options": ["Rybę, ciasto i kawę.", "Zupę, chleb i rybę.", "Pizzę i kawę.", "Chleb, kawę i rybę."],
+      "correct": 3,
+      "explanation": "Bartek repeats his list: ryba, chleb i kawa.",
+      "optionNotes": ["Grandma always brings the cake.", "Ola makes the soup herself.", "Grandma does not like pizza.", null]
+    },
+    {
+      "id": "read-a1-3-04",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["cause"],
+      "prompt": "Dlaczego Ola nie chce zamówić pizzy?",
+      "options": ["Bo pizza jest droga.", "Bo babcia nie lubi pizzy.", "Bo Bartek nie lubi pizzy.", "Bo Ola umie zrobić pizzę."],
+      "correct": 1,
+      "explanation": "Ola answers at once: Babcia nie lubi pizzy.",
+      "optionNotes": ["Nobody talks about money.", null, "Pizza is Bartek's idea.", "Ola makes soup, not pizza."]
+    },
+    {
+      "id": "read-a1-3-05",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["inference"],
+      "prompt": "Dlaczego Bartek nie musi kupować ciasta?",
+      "options": ["Bo babcia nie je ciasta.", "Bo Ola robi ciasto.", "Bo babcia na pewno ma ciasto.", "Bo ciasto jest w kuchni."],
+      "correct": 2,
+      "explanation": "Grandma always has a cake in her bag, so she will bring one on Sunday too.",
+      "optionNotes": ["She always has cake with her.", "Ola makes the soup.", null, "The cake comes with Grandma, in her bag."]
+    },
+    {
+      "id": "read-a1-3-06",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["word-in-context"],
+      "prompt": "Bartek mówi: „Naprawdę wolę zamówić pizzę!”. Co to znaczy w tej rozmowie?",
+      "options": ["Bartek nie chce sprzątać.", "Bartek jest teraz głodny.", "Bartek nie lubi zupy.", "Bartek nie ma czasu w niedzielę."],
+      "correct": 0,
+      "explanation": "He says it right after Ola tells him to clean the whole kitchen: with pizza there is less work.",
+      "optionNotes": [null, "He talks about Sunday, not about now.", "Nobody asks him about soup.", "He does not talk about time."]
+    },
+    {
+      "id": "read-a1-3-07",
+      "type": "gap-fill",
+      "tags": ["modal-verbs", "retelling"],
+      "text": "Ola i Bartek {{1}} (musieć) zaplanować obiad. Bartek nie {{2}} (umieć) dobrze gotować, ale {{3}} (móc) iść do sklepu.",
+      "gaps": [{ "accepted": ["muszą"] }, { "accepted": ["umie"] }, { "accepted": ["może"] }],
+      "explanation": "Two people (oni): muszą. One person (on): umie, może."
+    },
+    {
+      "id": "read-a1-3-08",
+      "type": "gap-fill",
+      "tags": ["accusative", "adjectives", "retelling"],
+      "text": "W niedzielę babcia je {{1}} (ciepła zupa) i {{2}} (świeża ryba). Potem pije {{3}} (dobra kawa) bez kofeiny.",
+      "gaps": [{ "accepted": ["ciepłą zupę"] }, { "accepted": ["świeżą rybę"] }, { "accepted": ["dobrą kawę"] }],
+      "explanation": "Feminine accusative: the adjective takes -ą, the noun takes -ę."
+    },
+    {
+      "id": "read-a1-3-09",
+      "type": "gap-fill",
+      "tags": ["accusative", "vocabulary", "retelling"],
+      "text": "Pizza to {{1}} Bartka. Ola mówi „nie”, bo dobrze zna {{2}} (babcia). Babcia ma {{3}} (duża torba), a w torbie jest ciasto.",
+      "gaps": [{ "accepted": ["pomysł"], "hint": "an idea" }, { "accepted": ["babcię"] }, { "accepted": ["dużą torbę"] }],
+      "explanation": "After to use the nominative: pomysł. Zna and ma take the accusative: babcię, dużą torbę."
+    }
+  ]
+}
