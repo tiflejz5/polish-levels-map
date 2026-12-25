@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "read-a1-1",
+  "kind": "reading",
+  "topic": null,
+  "level": "A1",
+  "title": "Zielony parasol",
+  "intro": "A short story about two days: a rainy one and a dry one.",
+  "focusTopics": ["a1-verbs-past-tense-basics"],
+  "passage": "Wczoraj rano padał deszcz i było zimno. Pani Zofia czekała na przystanku. Miała ciepłą kurtkę i duży zielony parasol. Obok stał młody mężczyzna. Nie miał parasola i był bardzo mokry.\n\n– Zapraszam! Mój parasol jest duży.\n\n– Dziękuję! Jest pani bardzo miła.\n\nW autobusie mężczyzna czytał książkę, a pani Zofia słuchała muzyki.\n\nDzisiaj pani Zofia nie idzie do pracy. Musi iść do dentysty. W gabinecie jest nowy lekarz. Pani Zofia zna tego mężczyznę!\n\n– Dzień dobry! Dzisiaj nie ma deszczu, ale pani ma parasol.\n\n– Tak. Zawsze mam parasol!",
+  "glossary": [
+    { "pl": "parasol", "en": "umbrella" },
+    { "pl": "pada deszcz", "form": "padał deszcz", "en": "it is raining" },
+    { "pl": "przystanek", "form": "przystanku", "en": "bus stop" },
+    { "pl": "kurtka", "en": "jacket" },
+    { "pl": "obok", "en": "next to someone, nearby" },
+    { "pl": "mokry", "en": "wet" },
+    { "pl": "gabinet", "en": "a doctor's or dentist's office" },
+    { "pl": "zawsze", "en": "always" }
+  ],
+  "items": [
+    {
+      "id": "read-a1-1-01",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["main-idea"],
+      "prompt": "Jaki inny tytuł może mieć ten tekst?",
+      "options": ["Nowy parasol", "Książka w autobusie", "Mężczyzna z przystanku", "Pani Zofia w pracy"],
+      "correct": 2,
+      "explanation": "The man from the bus stop is in both parts of the story: yesterday in the rain and today at the dentist's.",
+      "optionNotes": ["The umbrella is big and green; nobody says it is new.", "The book is only a small detail.", null, "Today she does not go to work."]
+    },
+    {
+      "id": "read-a1-1-02",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Co robiła pani Zofia w autobusie?",
+      "options": ["Słuchała muzyki.", "Czytała książkę.", "Czytała gazetę.", "Rozmawiała z mężczyzną."],
+      "correct": 0,
+      "explanation": "The text says: W autobusie … pani Zofia słuchała muzyki.",
+      "optionNotes": [null, "The man was reading a book, not Zofia.", "There is no newspaper in the text.", "They talked at the bus stop, not on the bus."]
+    },
+    {
+      "id": "read-a1-1-03",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Jaka pogoda jest dzisiaj?",
+      "options": ["Pada deszcz i jest zimno.", "Pada deszcz, ale jest ciepło.", "Jest zimno i pada śnieg.", "Nie pada deszcz."],
+      "correct": 3,
+      "explanation": "The new doctor says: Dzisiaj nie ma deszczu.",
+      "optionNotes": ["That was yesterday.", "There is no rain today.", "There is no snow in the text.", null]
+    },
+    {
+      "id": "read-a1-1-04",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["cause"],
+      "prompt": "Dlaczego pani Zofia nie idzie dzisiaj do pracy?",
+      "options": ["Bo jest zimno.", "Bo idzie do dentysty.", "Bo pada deszcz.", "Bo nie ma autobusu."],
+      "correct": 1,
+      "explanation": "The next sentence gives the reason: Musi iść do dentysty.",
+      "optionNotes": ["It was cold yesterday, and that is not the reason.", null, "It was raining yesterday, not today.", "The bus is only in the first part of the story."]
+    },
+    {
+      "id": "read-a1-1-05",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["inference"],
+      "prompt": "Kim jest mężczyzna z przystanku?",
+      "options": ["Jest kierowcą.", "Jest dentystą.", "Jest studentem.", "Jest mężem pani Zofii."],
+      "correct": 1,
+      "explanation": "At the dentist's there is a new doctor, and Zofia knows this man: he is the one from the bus stop.",
+      "optionNotes": ["He was a passenger on the bus.", null, "He was reading a book, but the text does not call him a student.", "She did not know him before yesterday."]
+    },
+    {
+      "id": "read-a1-1-06",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["word-in-context"],
+      "prompt": "Na przystanku pani Zofia mówi: „Zapraszam!”. Co to znaczy w tym tekście?",
+      "options": ["Zapraszam pana do autobusu.", "Zapraszam pana na kawę.", "Zapraszam pana do domu.", "Zapraszam pana pod parasol."],
+      "correct": 3,
+      "explanation": "Zofia adds at once: Mój parasol jest duży. There is room under it for the wet man too.",
+      "optionNotes": ["The bus is not there yet; they are still waiting.", "Nobody talks about coffee.", "They are both waiting for the bus.", null]
+    },
+    {
+      "id": "read-a1-1-07",
+      "type": "gap-fill",
+      "tags": ["past-tense", "retelling"],
+      "text": "Wczoraj pogoda {{1}} (być) zła. Pani Zofia {{2}} (stać) pod parasolem, a młody mężczyzna {{3}} (czekać) w deszczu. Pani Zofia {{4}} (widzieć), że to problem.",
+      "gaps": [{ "accepted": ["była"] }, { "accepted": ["stała"] }, { "accepted": ["czekał"] }, { "accepted": ["widziała"] }],
+      "explanation": "Pogoda is feminine: była. A woman: stała, widziała (e changes to a). A man: czekał."
+    },
+    {
+      "id": "read-a1-1-08",
+      "type": "gap-fill",
+      "tags": ["past-tense", "retelling"],
+      "context": "The man tells the story.",
+      "text": "Mężczyzna mówi: „Wczoraj rano {{1}} (czekać) na autobus i {{2}} (być) mokry. Potem {{3}} (czytać) książkę”.",
+      "gaps": [{ "accepted": ["czekałem"] }, { "accepted": ["byłem"] }, { "accepted": ["czytałem"] }],
+      "explanation": "A man talks about himself: the ja form ends in -łem."
+    },
+    {
+      "id": "read-a1-1-09",
+      "type": "gap-fill",
+      "tags": ["past-tense", "vocabulary", "retelling"],
+      "context": "In the evening the woman tells the story.",
+      "text": "Pani Zofia mówi: „Dzisiaj rano {{1}} (być) u dentysty. To ten miły pan z {{2}}! Pogoda jest dobra, ale idę do domu z {{3}}”.",
+      "gaps": [{ "accepted": ["byłam"] }, { "accepted": ["przystanku"], "hint": "a bus stop" }, { "accepted": ["parasolem", "parasolką"], "hint": "an umbrella" }],
+      "explanation": "A woman talks about herself: byłam. Z meaning from takes the genitive: przystanku. Z meaning with takes the instrumental: parasolem."
+    }
+  ]
+}

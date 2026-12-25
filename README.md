@@ -15,6 +15,8 @@ Ported from english-levels-map (Polish UI, teaches English); the two projects ar
 | B1 | available | 26 | 26 | 26 (104 items) | 16 (160) + 7 mixes | summary, cheat sheet, final test (30 items), phrase bank |
 | B2–C2 | coming soon | 54 | — | — | — | — |
 
+Reading texts in Practice (spec 14): 3 of 18 (A1), each with 6 questions and 3 gap-fill items.
+
 Across levels: placement test 60 questions (10 per level); 24 flashcard decks with 883 cards (4 A1, 4 A2 and 3 B1 vocabulary decks; case-accusative, case-genitive, case-locative, case-instrumental with singular and plural cards, case-dative; verbs-core-100, aspect-pairs, prepositions-cases and numbers-nouns complete; motion-verbs 35 of 40; the B1 parts of verb-government, false-friends and connectors); Case Lab with all 7 case cards, 14 model phrases, 4 decision trees and the aspect strip; writing phrase bank with 149 phrases in 16 groups.
 
 ## Run
@@ -40,7 +42,7 @@ npm run validate:plan  # the same rules on docs/plan (syllabus + examples)
 npm test             # unit tests for the pure logic (no DOM)
 npm run check:lang   # fails on Polish text or language facts outside js/lang.js, js/config.js and content/
 npm run contrast     # WCAG contrast of every token pair in both themes + the accent palette check
-npm run e2e          # browser smoke tests (Playwright + Chrome/Edge; skipped when missing)
+npm run e2e          # browser smoke tests (Playwright + Chrome/Edge; skipped when missing); E2E_PART=1/4 … 4/4 split them into parallel runs
 npm run assets       # copy fonts, icons and GSAP from node_modules into assets/ (after updating those packages)
 npm run strip-keys -- <files or folders>   # items without the answer key, for the solver review (spec 10)
 node tools/cheatsheets-pdf.js            # print every cheat sheet on A4 and US Letter; fails above one page
@@ -115,6 +117,7 @@ Full formats and quality rules: `docs/plan/spec/07-content-model.md`; gold-stand
 | `summaries/<level>.md`, `cheatsheets/<level>.md` | level summary, one-page cheat sheet | `data/pages.js` |
 | `quizzes/<level>/<topic id>.json` | trail quiz: exactly 4 items, `passScore: 3` | `data/quizzes-<level>.js` (lazy) |
 | `exercises/<topic id>-<n>.json` + `exercises/topics.json` (topic → sets) + `mixes.json` | sets of 8–12 items: multiple choice, put in order, find the mistake, short answer, fill the gaps, match pairs, rewrite, translate, dictation, fill the table | `data/sets/<id>.js` (lazy), `data/sets-index.js` |
+| `reading/read-<level>-<n>.json` | reading text, 3 per level, also for “soon” levels: `{ id, kind: "reading", topic: null, level, title, intro, focusTopics, passage, glossary, items }`, 6 questions + 3 gap-fill items (spec 14) | `data/sets/<id>.js` (lazy), `data/sets-index.js` |
 | `tests/placement.json` | `{ version, questions[] }`, adaptive, skills grammar / vocabulary / reading | `data/placement.js` (lazy) |
 | `tests/final-<level>.json` | `{ id, level, draw, passPercent, items[] }`, drawn in proportion to the syllabus categories | `data/final-<level>.js` (lazy) |
 | `decks/index.json` + `decks/<id>.json` | flashcards: `basic` or `cloze` (`{{answer}} (lemma)`), `en`, `level`, `tags` | `data/decks-index.js`, `data/decks/<id>.js` (lazy) |
@@ -129,6 +132,8 @@ Markdown conventions (spec 05 §5): `*italics*` is Polish only and gets `lang="p
 **A topic page.** The topic must already be in `content/syllabus.json` (new syllabus ids need the owner's OK). Copy `docs/plan/examples/pages/a1/cases-accusative.md` to `content/pages/<level>/<category>-<slug>.md` (the topic id without the level prefix), keep the front matter `id`, `level`, `category`, `title`, `summary` and the section headings of spec 07 §1 for its category. Add the trail quiz `content/quizzes/<level>/<topic id>.json` (4 items). Run `npm run build`; the level page links the topic and the trail stop opens the quiz.
 
 **An exercise set.** Write `content/exercises/<topic id>-<n>.json` (`version: 1`, `id`, `topic`, `level`, `title`, `items` with ids `<set id>-NN`, 8–12 items, at least four item types for grammar topics), list it under its topic in `content/exercises/topics.json`, run `npm run build`. Practice, the topic page (“Check yourself”) and the Case Lab (“Practice this case”, through `tags`) pick it up.
+
+**A reading text.** Write `content/reading/read-<level>-<n>.json` (copy an existing one), run `npm run build`. Practice (“Reading”) and search pick it up; the validator checks length, glossary, questions and gaps.
 
 **A deck.** Write `content/decks/<id>.json` (`version`, `id`, `title`, `description`, `level`, `cards[]` with ids `<deck id>-NNN`) and add an entry with `file` and `count` to `content/decks/index.json`; run `npm run build`.
 
