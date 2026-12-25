@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "read-b1-2",
+  "kind": "reading",
+  "topic": null,
+  "level": "B1",
+  "title": "Trąbka za ścianą",
+  "intro": "A letter to a magazine and the editors' answer.",
+  "focusTopics": ["b1-grammar-conditionals-jesli-gdyby", "b1-grammar-zeby-clauses"],
+  "passage": "Droga Redakcjo!\n\nMieszkam w bloku od trzech lat i do tej pory było tu spokojnie. We wrześniu do mieszkania obok wprowadził się student, który uczy się grać na trąbce. Ćwiczy codziennie od osiemnastej do dwudziestej, więc nie łamie regulaminu. Problem w tym, że ja pracuję na nocną zmianę i właśnie wtedy śpię.\n\nPróbowałam spać w drugim pokoju, ale tam słychać dokładnie to samo. Raz napisałam do niego kartkę, żeby grał ciszej. Odpisał bardzo grzecznie, że na trąbce nie da się grać cicho. Gdyby był niemiły, wiedziałabym, co robić. Ale to sympatyczny chłopak! Co zrobilibyście na moim miejscu? Nie chcę, żeby przestał grać. Chcę się tylko wyspać.\n\nNiewyspana\n\nDroga Niewyspana!\n\nNa Pani miejscu zaprosilibyśmy tego studenta na herbatę. On już wie, że słychać go za ścianą. Ale czy wie, dlaczego śpi Pani o szóstej wieczorem? Jeśli mu Pani tego nie powie, będzie myślał, że Pani po prostu nie lubi muzyki. Może zgodzi się ćwiczyć wczesnym popołudniem. Mógłby też zapytać w szkole muzycznej, czy mają wolną salę.\n\nA jeśli nic nie pomoże? Cóż, proszę kupić zatyczki do uszu i bilet na jego pierwszy koncert.\n\nRedakcja",
+  "glossary": [
+    { "pl": "redakcja", "form": "redakcjo", "en": "editors, editorial office" },
+    { "pl": "trąbka", "form": "trąbce", "en": "trumpet" },
+    { "pl": "wprowadzić się", "form": "wprowadził się", "en": "to move in" },
+    { "pl": "łamać regulamin", "form": "łamie regulaminu", "en": "to break the house rules" },
+    { "pl": "nocna zmiana", "form": "nocną zmianę", "en": "night shift" },
+    { "pl": "nie da się", "en": "it is not possible" },
+    { "pl": "wyspać się", "form": "się wyspać", "en": "to get enough sleep" },
+    { "pl": "zatyczki do uszu", "en": "earplugs" }
+  ],
+  "items": [
+    {
+      "id": "read-b1-2-01",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["main-idea"],
+      "prompt": "Jaki problem ma autorka listu?",
+      "options": ["Sąsiad gra w nocy, kiedy ona śpi.", "Nie może spać, kiedy sąsiad ćwiczy.", "Sąsiad źle się do niej odnosi.", "Nie ma gdzie ćwiczyć gry na trąbce."],
+      "correct": 1,
+      "explanation": "She works at night and sleeps exactly when the student practices.",
+      "optionNotes": ["He plays from 6 to 8 p.m.; at night she works.", null, "She calls him a nice young man.", "The student plays the trumpet, not she."]
+    },
+    {
+      "id": "read-b1-2-02",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Jak student zareagował na kartkę?",
+      "options": ["Obiecał, że będzie grał wcześniej.", "Nic nie odpowiedział.", "Uprzejmie wyjaśnił, że to niemożliwe.", "Obraził się i zaczął grać głośniej."],
+      "correct": 2,
+      "explanation": "He wrote back very politely that you cannot play the trumpet quietly.",
+      "optionNotes": ["Practicing earlier in the day is the editors' idea.", "He wrote back.", null, "His answer was very polite."]
+    },
+    {
+      "id": "read-b1-2-03",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["detail"],
+      "prompt": "Co redakcja radzi zrobić na początku?",
+      "options": ["Porozmawiać z sąsiadem u siebie w domu.", "Znaleźć dla niego salę do ćwiczeń.", "Napisać do niego jeszcze jedną kartkę.", "Kupić zatyczki do uszu."],
+      "correct": 0,
+      "explanation": "The first piece of advice is to invite the student for tea.",
+      "optionNotes": [null, "The student could ask about a room himself, and that comes later.", "One note did not help; they suggest a meeting.", "That is the last idea, if nothing else helps."]
+    },
+    {
+      "id": "read-b1-2-04",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["cause"],
+      "prompt": "Dlaczego autorka nie może zabronić studentowi grać?",
+      "options": ["Bo gra w szkole muzycznej.", "Bo gra bardzo cicho.", "Bo gra tylko raz w tygodniu.", "Bo gra o dozwolonej porze."],
+      "correct": 3,
+      "explanation": "He practices from 6 to 8 p.m., so it is allowed.",
+      "optionNotes": ["He plays at home; the school is only an idea.", "He writes that this is not possible.", "He plays every day.", null]
+    },
+    {
+      "id": "read-b1-2-05",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["inference"],
+      "prompt": "Czego student prawdopodobnie nie wie?",
+      "options": ["Że słychać go w mieszkaniu obok.", "Że trąbka to głośny instrument.", "Że sąsiadka pracuje w nocy.", "Że sąsiadce przeszkadza jego granie."],
+      "correct": 2,
+      "explanation": "The editors ask if he knows why she sleeps at six in the evening. In the note she only asked him to play more quietly.",
+      "optionNotes": ["He got a note about it.", "He wrote about it himself.", null, "He knows this from the note."]
+    },
+    {
+      "id": "read-b1-2-06",
+      "type": "multiple-choice",
+      "kind": "reading",
+      "tags": ["word-in-context"],
+      "prompt": "Dlaczego redakcja pisze na końcu o bilecie na koncert?",
+      "options": ["Sądzi, że na koncercie autorka zaśnie.", "Żartuje: czasem trzeba polubić to, czego nie można zmienić.", "Wie, że student jest już znanym muzykiem.", "Proponuje prezent, który autorka może dać studentowi."],
+      "correct": 1,
+      "explanation": "The editors have no other solution, so they end with a joke.",
+      "optionNotes": ["The ticket is about accepting the music, not about sleeping.", null, "He is still learning to play.", "The ticket is for her."]
+    },
+    {
+      "id": "read-b1-2-07",
+      "type": "gap-fill",
+      "tags": ["conditional", "zeby", "retelling"],
+      "text": "Gdyby student {{1}} (ćwiczyć) o innej porze, autorka {{2}} (móc) spokojnie spać. Nie chce jednak, żeby sąsiad {{3}} (sprzedać) trąbkę.",
+      "gaps": [
+        { "accepted": ["ćwiczył"] },
+        { "accepted": ["mogłaby"] },
+        { "accepted": ["sprzedał"] }
+      ],
+      "explanation": "Gdyby already contains -by, so the verb is the plain past form: ćwiczył. The result takes the conditional: mogłaby. After żeby with a new subject: past form, sprzedał."
+    },
+    {
+      "id": "read-b1-2-08",
+      "type": "gap-fill",
+      "tags": ["conditions", "zeby", "future", "retelling"],
+      "text": "Jeśli kobieta {{1}} (zaprosić) sąsiada i {{2}} (opowiedzieć) mu o swojej pracy, może chłopak zmieni godziny ćwiczeń. Redakcji zależy na tym, żeby oboje {{3}} (być) zadowoleni.",
+      "gaps": [
+        { "accepted": ["zaprosi"] },
+        { "accepted": ["opowie"] },
+        { "accepted": ["byli"] }
+      ],
+      "explanation": "A real condition in the future: jeśli + future (zaprosi, opowie). After żeby use the past form; oboje is masculine personal: byli."
+    },
+    {
+      "id": "read-b1-2-09",
+      "type": "gap-fill",
+      "tags": ["cases", "conditional", "vocabulary", "retelling"],
+      "text": "Autorka woli rozmowę z {{1}} (sympatyczny sąsiad) niż kłótnię. Kiedy wraca z {{2}} (nocna zmiana), inni dopiero wstają. Gdyby rozmowa nic nie dała, autorka {{3}} (musieć) spać z zatyczkami w {{4}}.",
+      "gaps": [
+        { "accepted": ["sympatycznym sąsiadem"] },
+        { "accepted": ["nocnej zmiany"] },
+        { "accepted": ["musiałaby"] },
+        { "accepted": ["uszach"], "hint": "ears" }
+      ],
+      "explanation": "Z meaning with + instrumental, z meaning from + genitive. The result of an unreal condition: musiałaby. W + locative plural: uszach."
+    }
+  ]
+}
